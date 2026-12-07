@@ -30,12 +30,20 @@
 | `zhain_33322_karte_3prozent.jpg` | 9:15:22 | Karte **3,74 %**: grüner Fleck um die Station, **blauer Saum = partly cleaned** (967), gelbe Punkte = Roboter. J.O.O.N.A.S 53. |
 | `zhain_39002_karte_globus_13.jpg` | 10:50:02 | **Karte als rotierbarer Holo-Globus** über einem Tisch in der Station: 13,1 % (21.530), grüne Kappe am Nordpol, J.O.O.N.A.S 180. Toast oben „Waypoint 1 removed – Removed for the whole crew“. |
 
+| `zhain_13622_station_innen.jpg` | 3:47:02 | Station innen: orange Säulen, Sauerstoffflaschen, Warnstreifen am Boden, großes oranges Schild „VE[HICLES]“ → Räume beschriftet wie Industrie-Halle. |
+| `zhain_15282_garage_rueckruf.jpg` | 4:14:42 | Garagentor: gerufenes Fahrzeug fährt **selbst zurück** (Label „Your push sweeper“ schwebt darüber). |
+| `zhain_19572_garage_megarover_suction.jpg` | 5:26:12 | Mega-Rover Suction Control III 6.000 $, Big Hopper 1.500 $; mehrere Upgrades MAX. |
+| `zhain_36442_garage_fleet.jpg` | 10:07:22 | **Fleet-Reiter:** Liste aller eigenen Fahrzeuge mit Status (IN STORE / PARKED), Ort („354 m north“, „any garage“), gefahrene km; Detail: Where, Owner, Driven, Upgrades 6/16, Knöpfe **CALL BACK** / STORE. Tasten Enter Call back, X Store. |
+
 ## Fortschrittskurve (Solo, Zhain) aus den Kartenbildern
 | Spielzeit | gereinigt | J.O.O.N.A.S |
 |---|---|---|
 | 8:17 h | 2,05 % | 26 |
 | 9:15 h | 3,74 % | 53 |
 | 10:50 h | 13,1 % | 180 |
+| 11:13 h | 16,6 % | – |
+| 12:53 h | 32,6 % | – |
+| 13:59 h | 79,7 % | – |
 | 15:35 h | 100 % | 815 |
 
 → Die ersten 8 h bringen nur 2 %; die letzten 98 % kommen in ~7 h durch exponentiell gekaufte Roboter. Klassische Incremental-Kurve: sehr langer linearer Anlauf, dann Explosion.
