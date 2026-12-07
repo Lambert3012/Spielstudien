@@ -1,0 +1,301 @@
+{
+ "5258340": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "One Million Coins",
+   "steam_appid": 5258340,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" ><strong>One Million Coins</strong> is a short, first-person incremental game about turning a pile of coins into a fully upgraded excavation operation.</p><p class=\"bb_paragraph\" >You begin with empty pockets and your bare hands in a vault containing exactly one million coins. Collect gold directly from the enormous coin pile, carry it to a deposit station, and use your banked earnings to buy better equipment. Every upgrade makes the next haul faster, bigger, and more satisfying.</p><p class=\"bb_paragraph\" >Start by scooping coins by hand, then unlock a growing set of increasingly powerful tools. Buy pouches and backpacks to carry larger loads, invest in a <strong>250+ node skill tree</strong> that improves movement, reach, collection speed, tool strength, capacity, and deposit rate, and excavate deeper into the bunker to restore its infrastructure.</p><p class=\"bb_paragraph\" ><strong>One Million Coins is designed as a short, focused experience.</strong> Most players should be able to work their way through the vault in around <strong>2 hours</strong>.</p><h2 class=\"bb_tag\" ><strong>Bank Every Haul</strong></h2><p class=\"bb_paragraph\" >Bring your collected gold to the deposit station, turn it into spendable funds, and prepare for your next upgrade.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.poster.avif?t=1796491348\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Shape Your Excavation Build</strong></h2><p class=\"bb_paragraph\" >Spend your earnings across an 250+ node skill tree to improve speed, capacity, reach, tool power, and deposit efficiency.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.poster.avif?t=1796491348\" width=1170 height=642 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Become a Gold-Collecting Machine</strong></h2><p class=\"bb_paragraph\" >Build toward high-powered late-game tools that pull in huge waves of coins and transform the vault into your personal gold rush.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.poster.avif?t=1796491348\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >First-person, hands-on coin collecting</p></li><li><p class=\"bb_paragraph\" >A finite vault containing exactly 1,000,000 coins</p></li><li><p class=\"bb_paragraph\" >Incremental progression with increasingly powerful collection tools</p></li><li><p class=\"bb_paragraph\" >An 250+ node skill tree across seven upgrade paths</p></li><li><p class=\"bb_paragraph\" >Expand your carry capacity with bags and skill upgrades</p></li><li><p class=\"bb_paragraph\" >Restore deposit stations, cargo lifts, conveyors, and bunker infrastructure</p></li><li><p class=\"bb_paragraph\" >Dig deeper into the underground vault at your own pace</p></li><li><p class=\"bb_paragraph\" >Work toward collecting every last coin and emptying the bunker completely</p></li></ul>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><strong>One Million Coins</strong> is a short, first-person incremental game about turning a pile of coins into a fully upgraded excavation operation.</p><p class=\"bb_paragraph\" >You begin with empty pockets and your bare hands in a vault containing exactly one million coins. Collect gold directly from the enormous coin pile, carry it to a deposit station, and use your banked earnings to buy better equipment. Every upgrade makes the next haul faster, bigger, and more satisfying.</p><p class=\"bb_paragraph\" >Start by scooping coins by hand, then unlock a growing set of increasingly powerful tools. Buy pouches and backpacks to carry larger loads, invest in a <strong>250+ node skill tree</strong> that improves movement, reach, collection speed, tool strength, capacity, and deposit rate, and excavate deeper into the bunker to restore its infrastructure.</p><p class=\"bb_paragraph\" ><strong>One Million Coins is designed as a short, focused experience.</strong> Most players should be able to work their way through the vault in around <strong>2 hours</strong>.</p><h2 class=\"bb_tag\" ><strong>Bank Every Haul</strong></h2><p class=\"bb_paragraph\" >Bring your collected gold to the deposit station, turn it into spendable funds, and prepare for your next upgrade.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.poster.avif?t=1796491348\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/91a182eef6d6dc372b0b8cec62fcc0e4.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Shape Your Excavation Build</strong></h2><p class=\"bb_paragraph\" >Spend your earnings across an 250+ node skill tree to improve speed, capacity, reach, tool power, and deposit efficiency.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.poster.avif?t=1796491348\" width=1170 height=642 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/35ef15030a54cea94a033411a0ceebb9.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Become a Gold-Collecting Machine</strong></h2><p class=\"bb_paragraph\" >Build toward high-powered late-game tools that pull in huge waves of coins and transform the vault into your personal gold rush.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.poster.avif?t=1796491348\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.webm?t=1796491348\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/extras/ec6c404ff5256271e60cb03e24af045e.mp4?t=1796491348\" type=\"video/mp4\"></video></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >First-person, hands-on coin collecting</p></li><li><p class=\"bb_paragraph\" >A finite vault containing exactly 1,000,000 coins</p></li><li><p class=\"bb_paragraph\" >Incremental progression with increasingly powerful collection tools</p></li><li><p class=\"bb_paragraph\" >An 250+ node skill tree across seven upgrade paths</p></li><li><p class=\"bb_paragraph\" >Expand your carry capacity with bags and skill upgrades</p></li><li><p class=\"bb_paragraph\" >Restore deposit stations, cargo lifts, conveyors, and bunker infrastructure</p></li><li><p class=\"bb_paragraph\" >Dig deeper into the underground vault at your own pace</p></li><li><p class=\"bb_paragraph\" >Work toward collecting every last coin and emptying the bunker completely</p></li></ul>",
+   "short_description": "A short, focused first-person incremental mining game. Dig through a vault of one million coins, bank your haul, buy better tools, and build an ever-faster gold-collecting operation.",
+   "supported_languages": "Englisch, Deutsch, Russisch, Chinesisch (vereinfacht), Französisch, Spanisch – Spanien, Spanisch – Lateinamerika, Japanisch, Brasilianisches Portugiesisch",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/11ce91f7fb2c45add1b4607a0ba1c26b1c0fcd31/header.jpg?t=1796491348",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/e22a1284cc4094d8a234dd70b06383526eefe31f/capsule_231x87.jpg?t=1796491348",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/e22a1284cc4094d8a234dd70b06383526eefe31f/capsule_184x69.jpg?t=1796491348",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> Windows 10 (64-bit)<br></li><li><strong>Prozessor:</strong> Intel Core i5-8400 or AMD Ryzen 5 2600<br></li><li><strong>Arbeitsspeicher:</strong> 8 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GTX 1060 6 GB / AMD RX 580 8 GB<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Speicherplatz:</strong> 2 GB verfügbarer Speicherplatz</li></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> Windows 10 / 11 (64-bit)<br></li><li><strong>Prozessor:</strong> Intel Core i7-9700K or AMD Ryzen 5 3600<br></li><li><strong>Arbeitsspeicher:</strong> 16 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA RTX 2060 / AMD RX 6600<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Speicherplatz:</strong> 2 GB verfügbarer Speicherplatz</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "OYU Games"
+   ],
+   "publishers": [
+    "OYU Games"
+   ],
+   "price_overview": {
+    "currency": "EUR",
+    "initial": 241,
+    "final": 241,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "2,41€"
+   },
+   "packages": [
+    1818509
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "One Million Coins kaufen",
+     "description": "",
+     "selection_text": "Kaufoption auswählen",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1818509,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "One Million Coins - 2,41€",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 241
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Einzelspieler"
+    },
+    {
+     "id": 22,
+     "description": "Steam-Errungenschaften"
+    },
+    {
+     "id": 28,
+     "description": "Volle Controllerunterstützung"
+    },
+    {
+     "id": 68,
+     "description": "Benutzerdefinierte Lautstärkeregelung"
+    },
+    {
+     "id": 80,
+     "description": "#category_playable_at_your_own_pace"
+    },
+    {
+     "id": 74,
+     "description": "Spielbar ohne zeitgesteuerte Eingabe"
+    },
+    {
+     "id": 79,
+     "description": "Jederzeit speichern"
+    },
+    {
+     "id": 69,
+     "description": "Stereo-Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 25,
+     "description": "Steam-Bestenlisten"
+    },
+    {
+     "id": 62,
+     "description": "Familienbibliothek"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Gelegenheitsspiele"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/f868da7da0b8ed97770a0612e270062fe2deaf18/ss_f868da7da0b8ed97770a0612e270062fe2deaf18.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/f868da7da0b8ed97770a0612e270062fe2deaf18/ss_f868da7da0b8ed97770a0612e270062fe2deaf18.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/8c11d89984c0080eec6bf565ddda811b2633510a/ss_8c11d89984c0080eec6bf565ddda811b2633510a.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/8c11d89984c0080eec6bf565ddda811b2633510a/ss_8c11d89984c0080eec6bf565ddda811b2633510a.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/30b51418cc65bfb45b2652cee008497813ee7248/ss_30b51418cc65bfb45b2652cee008497813ee7248.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/30b51418cc65bfb45b2652cee008497813ee7248/ss_30b51418cc65bfb45b2652cee008497813ee7248.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/b6f707d47055e9a96aa8eda2a46f3a9f58cbb47b/ss_b6f707d47055e9a96aa8eda2a46f3a9f58cbb47b.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/b6f707d47055e9a96aa8eda2a46f3a9f58cbb47b/ss_b6f707d47055e9a96aa8eda2a46f3a9f58cbb47b.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/3a977504770d066286ea9ec4750fc6a1b0708cbd/ss_3a977504770d066286ea9ec4750fc6a1b0708cbd.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/3a977504770d066286ea9ec4750fc6a1b0708cbd/ss_3a977504770d066286ea9ec4750fc6a1b0708cbd.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/5daa9a88bee281fd223ff9cb05bb77a6466786d1/ss_5daa9a88bee281fd223ff9cb05bb77a6466786d1.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/5daa9a88bee281fd223ff9cb05bb77a6466786d1/ss_5daa9a88bee281fd223ff9cb05bb77a6466786d1.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/9459291e09e14e232809e1f8e54056a75371e8d6/ss_9459291e09e14e232809e1f8e54056a75371e8d6.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/9459291e09e14e232809e1f8e54056a75371e8d6/ss_9459291e09e14e232809e1f8e54056a75371e8d6.1920x1080.jpg?t=1796491348"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/42e6d3070fafcef8d109346bd6b1d9ba3b16421f/ss_42e6d3070fafcef8d109346bd6b1d9ba3b16421f.600x338.jpg?t=1796491348",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/42e6d3070fafcef8d109346bd6b1d9ba3b16421f/ss_42e6d3070fafcef8d109346bd6b1d9ba3b16421f.1920x1080.jpg?t=1796491348"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257428512,
+     "name": "One Million Coins",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257428512/e9a2b429cf019bf8dd710d2f88f8f1a1b6dc38d5/movie_600x337.jpg?t=1789808566",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5258340/176731768/1cf5afc4d7b02982e0613378377210a6652ea422/1789741855/dash_av1.mpd?t=1789808566",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5258340/176731768/1cf5afc4d7b02982e0613378377210a6652ea422/1789741855/dash_h264.mpd?t=1789808566",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5258340/176731768/1cf5afc4d7b02982e0613378377210a6652ea422/1789741855/hls_264_master.m3u8?t=1789808566",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 2347
+   },
+   "achievements": {
+    "total": 16,
+    "highlighted": [
+     {
+      "icon": "d2813daaa37de973e423b4a0b9fdd26270cbd15b.jpg",
+      "localized_name": "Pocket Change",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Pocket Change",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/d2813daaa37de973e423b4a0b9fdd26270cbd15b.jpg"
+     },
+     {
+      "icon": "ed14e033fb05afb42df6b9a8d0fc5853ce71ab1a.jpg",
+      "localized_name": "An Honest Day's Work",
+      "archived": 0,
+      "hidden": 0,
+      "name": "An Honest Day's Work",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/ed14e033fb05afb42df6b9a8d0fc5853ce71ab1a.jpg"
+     },
+     {
+      "icon": "92b9e5bd0a37ee8c35c9ebe8fdc32cc4212272b8.jpg",
+      "localized_name": "Change Management",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Change Management",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/92b9e5bd0a37ee8c35c9ebe8fdc32cc4212272b8.jpg"
+     },
+     {
+      "icon": "f75cd2f4d6dae83d092bf1f29013c234b463b3b0.jpg",
+      "localized_name": "A Small Fortune",
+      "archived": 0,
+      "hidden": 0,
+      "name": "A Small Fortune",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/f75cd2f4d6dae83d092bf1f29013c234b463b3b0.jpg"
+     },
+     {
+      "icon": "8d74c4eaf4e74fb76de9631224eae858e2d314bd.jpg",
+      "localized_name": "This Is Getting Heavy",
+      "archived": 0,
+      "hidden": 0,
+      "name": "This Is Getting Heavy",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/8d74c4eaf4e74fb76de9631224eae858e2d314bd.jpg"
+     },
+     {
+      "icon": "b90547d174e188034e3cd0211555fd690dc03c9a.jpg",
+      "localized_name": "One Million Coins",
+      "archived": 0,
+      "hidden": 0,
+      "name": "One Million Coins",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/b90547d174e188034e3cd0211555fd690dc03c9a.jpg"
+     },
+     {
+      "icon": "b2f94f7323bccf5f872b0a1d917171815a3a3073.jpg",
+      "localized_name": "Invest in Yourself",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Invest in Yourself",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/b2f94f7323bccf5f872b0a1d917171815a3a3073.jpg"
+     },
+     {
+      "icon": "6e2c78b649cdd5b56694bf7de6d7e232195b8b78.jpg",
+      "localized_name": "Can't Stop, Won't Stop",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Can't Stop, Won't Stop",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/6e2c78b649cdd5b56694bf7de6d7e232195b8b78.jpg"
+     },
+     {
+      "icon": "0a78a0525efbdf8161f90c937908e789c7c712b7.jpg",
+      "localized_name": "Emotionally Attached to Money",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Emotionally Attached to Money",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/0a78a0525efbdf8161f90c937908e789c7c712b7.jpg"
+     },
+     {
+      "icon": "42a4ff6d1ec98be186e53282bba7fc572f01ea81.jpg",
+      "localized_name": "Cash Flow",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Cash Flow",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5258340/42a4ff6d1ec98be186e53282bba7fc572f01ea81.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "13. Okt. 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "shoxx@oyugames.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5258340?t=1796491348",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/7e21a9f83e034dd8c03c26dd0f147b5df37ca117/page_bg_raw.jpg?t=1796491348",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

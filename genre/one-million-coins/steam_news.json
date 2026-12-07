@@ -1,0 +1,140 @@
+{
+ "appnews": {
+  "appid": 5258340,
+  "newsitems": [
+   {
+    "gid": "1847920302244668",
+    "title": "Brazilian Portuguese is here!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302244668",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "Thanks to our community for contributing the translation. \nEnjoy the game in PT-BR!\n\nBest,\nShoXx",
+    "feedlabel": "Community Announcements",
+    "date": 1793534085,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1847920302231844",
+    "title": "Spanish and French languages now available!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302231844",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p]Hello hoarders![/p][p]Thanks to the amazing help of our community, the game is now available in Spanish (Spain and Latin America) and French![/p][p align=\"start\"]These translations were made possible by community contributions, so if you spot any mistakes or see room for improvement, please let me know![/p][p]Thank you for the support! [/p][p]ShoXx[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1793205891,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1847286114035162",
+    "title": "Update 1.2.2",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114035162",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p]Hello hoarders![/p][p]Multiple languages have been requested a lot. Thanks to the community I could ship 3 additional languages with this patch. You can select the language directly from the main menu or settings menu.[/p][p]German and Russian have been translated by the community, please let me know if you spot any improvements. [/p][p]Find the change log below.[/p][p]Best,[/p][p]ShoXx[/p][p][/p][h1]Update 1.2.2[/h1][h3]3 save slots and 3 more languages.[/h3][list][*][p][b]Save Slots[/b][/p][list][*][p]Added [b]three independent save slots[/b] with optional names.[/p][/*][*][p]Existing save games were automatically moved to slot 1.[/p][/*][/list][h3][b]Languages & Localization[/b][/h3][list][*][p]Added [b]German, Russian and Simplified Chinese[/b] language options.[/p][/*][*][p]Switch languages from the main menu or Settings.[/p][/*][/list][h3][b]Quality of Life[/b][/h3][list][*][p]Moved [b]Unstuck[/b] away from the central pause-menu buttons to reduce accidental clicks.[/p][/*][/list][p][/p][/*][/list][p]\n[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1792736637,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340
+   },
+   {
+    "gid": "1846651706695964",
+    "title": "Added additional settings.",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706695964",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[list][*][p]You can now enable a live timer from the settings.[/p][/*][*][p]You can now enable 'Allow background play' from the settings. This way tabbing out of the game won't pause it.[/p][/*][*][p]Added additional video settings to give more performance control on different setups.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1792514061,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1846651706692730",
+    "title": "Main Menu Layout changes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706692730",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p]I just did a tiny change to the layout of the main menu. I think it fits the identity of the game better, but I'm open for feedback.[/p][p]The leaderboards are closed by default and moved to a separate tab.\nThe main menu displays all personal best times of the player.[/p][p]Best,\nShoXx[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1792443385,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1846651706688830",
+    "title": "Update 1.2",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706688830",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p][b]Hello hoarders![/b][/p][p]Let's address the elephant in the vault: Yes, there are cheaters on the leaderboards. Some of them even reached out to me to explain what they're doing. They're essentially modifying the game files in a way to evade my time validation checks.[/p][p]I have now implemented stricter checks, however, I still can not assure that there will be no cheaters on the leaderboard unfortunately. I've been working on it tirelessly, but some things are just out of my reach.[/p][p]There are also some changes to the skill tree and a fresh v1.2 leaderboard. [/p][p]Find the full changelog below.[/p][p]Best,[/p][p]ShoXx[/p][p][/p][h1][b]Update v1.2[/b]\n[/h1][p][b]Gameplay & progression[/b][/p][list][*][p]Removed the first run proficiency cap.[/p][/*][/list][p][b]Balance[/b][/p][list][*][p]Buffed some shovel proficiencies.[/p][/*][*][p]Reworked some of the pocket bank skills.[/p][/*][*][p]Fixed some scaling error in two handed grip under certain conditions.[/p][/*][/list][p][b]Settings, UI & visuals[/b][/p][list][*][p]Separate chutes volume slider.[/p][/*][*][p]Simplified tooltips.[/p][/*][/list][p][b]Leaderboards & saves[/b][/p][list][*][p]Added a dedicated [b]v1.2 speedrun leaderboard[/b]. Legacy versions retain their existing boards.[/p][/*][*][p]Existing saves retain their purchases, progress and skill version.[/p][/*][/list][p][b]Bug fixes & performance[/b][/p][list][*][p]Fixed deposit-range upgrades not extending manual hopper interaction distance.[/p][/*][*][p]Performance improvements.[/p][/*][/list][p][b]Leaderboards:[/b][/p][list][*][p]Added stronger completion checks before new speedrun results are submitted.[/p][/*][/list][p][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1792385692,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340
+   },
+   {
+    "gid": "1846651706685604",
+    "title": "Minor fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706685604",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "If you finish your run and click on Main Menu your save game will now still be stored in case you want to continue later. Only 'New Game' overrides your save game.\n\nImproved consistency when using two handed grip and magnet while coins are on a floor above the player.",
+    "feedlabel": "Community Announcements",
+    "date": 1792269828,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1846651706685128",
+    "title": "Hoarders Update 1.1.1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706685128",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p][b]Hello hoarders![/b][/p][p]I'm bringing you a small update today.[/p][p]Since you seem to like hoarding gold so much, I've added a [b]total coins banked counter[/b] in the main menu. There is also a new leaderboard in which the [b]top 1,000 hoarders[/b] can compete.[/p][p]The numbers in the leaderboard are rounded for limitation reasons on the Steam scoreboards. The hard limit is 2.147 Trillion.[/p][p]Good Luck.[/p][p][/p][h2]Update 1.1.1[/h2][h3]Lifetime Coin Counter[/h3][list][*][p]See your [b]Total banked[/b] directly on the main menu.[/p][/*][/list][h3]Top Hoarders Leaderboard[/h3][list][*][p]Switch between [b]Fastest runs[/b] and [b]Top hoarders [/b]on the main menu.[/p][/*][*][p]Compare your lifetime banked coins with the [b]top hoarders[/b].[/p][/*][*][p]Don't worry if your score doesn't update instantly, Steam does have a rate limit and will try again later.[/p][/*][/list][h3]Unstuck Option [/h3][list][*][p]Added [b]Unstuck [/b]to the pause menu.[/p][/*][*][p]Instantly return to the top.[/p][/*][*][p]Each use adds [b]60 seconds[/b] to your run time. (I know speedrunners would abuse this)[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1792257346,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340
+   },
+   {
+    "gid": "1846651706681517",
+    "title": "Rebalancing Update v.1.1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706681517",
+    "is_external_url": true,
+    "author": "ShoXx",
+    "contents": "[p]Hello gamers![/p][p]In this update I'm bringing lots of balancing changes across the skill tree.[/p][p]The chutes have been redesigned to be a supportive branch, rather than a full build.[/p][p]This will mean that some of the current leaderboard entries will likely not be beatable in the new version. Since some are still actively grinding for better times (especially for the sub 10 minute mark), I have decided to leave the old leaderboards open for a while.[/p][p]In order to make this work there will be two leaderboards. You can choose to play the current version, or play the game with the balancing from version 1.0. Your score will be added to the respective leaderboard. I will close the toggle for version 1.0 in one week.[/p][p]Additional settings have been added. You can now natively toggle window mode and invert the vertical mouse movement, if you desire.[/p][p]Find all changes of this patch below.[/p][p]Best, ShoXx[/p][p][/p][h1]v1.1 Release Notes[/h1][h3]Skill Trees & Progression[/h3][list][*][p]Added a [b]Skill tree [/b]selector with [b]v1.1 Current[/b] and [b]v1.0 Legacy[/b].[/p][/*][*][p]Every unlock now costs at most [b]3 proficiency points[/b]. [/p][/*][*][p]Removed several collected-coin requirements.[/p][/*][*][p]Upgrades now never lock other upgrade paths.[/p][/*][/list][h3]Hands[/h3][list][*][p]Reworked two handed grip.[/p][/*][*][p]Improved balancing across the branch.[/p][/*][/list][h3]Shovel & Magnet[/h3][list][*][p]Increased maximum Flow speed for Shovel and Magnet from [b]+20% to +30%[/b].[/p][/*][*][p]Increased Shovel Heavy Strike’s base chance from [b]22% to 40%[/b] and impact strength by [b]50%[/b].[/p][/*][*][p]Improved base-speed[/p][/*][*][p]Several buffs to the shovel branch.[/p][/*][/list][h3]Chutes[/h3][list][*][p]Reworked Chutes into one [b]25-point lane[/b], giving it a clearer supportive role, rather than a full build.[/p][/*][/list][h3]Interface, Visuals & Audio[/h3][list][*][p]Improved indicators and wording for several proficiencies. [/p][/*][/list][h3]Settings & Accessibility[/h3][list][*][p]Added [b]Windowed[/b], [b]Borderless windowed[/b] and [b]Fullscreen[/b] options to Settings.[/p][/*][*][p]Added vertical-look inversion for mouse and controller.[/p][/*][/list][h3]Saves & Leaderboards[/h3][list][*][p]Added separate [b]v1.1 rankings[/b] while preserving the original [b]v1.0 leaderboard[/b] and records.[/p][/*][*][p]Added leaderboard tabs for viewing both versions.[/p][/*][/list][h3]Achievements[/h3][list][*][p]The [b]15 ordinary achievements[/b] can now unlock after choosing [b]Keep Playing[/b].[/p][/*][*][p]Retired [b]Leg Day, Apparently[/b], the stair-climbing achievement.[/p][/*][/list][h3]Performance[/h3][list][*][p]Reduced hitches during large coin removals.[/p][/*][*][p]Reduced repeated coin-pile processing during Chutes drainage.[/p][/*][*][p]Improved skill-tree rendering performance.[/p][/*][/list][h3]Bug Fixes[/h3][list][*][p]Fixed Alt+Enter and Alt+keypad Enter accidentally confirming buttons or purchasing upgrades while changing display mode.[/p][/*][*][p]Fixed Windowed mode shrinking when returning from fullscreen.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1792157912,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5258340
+   }
+  ],
+  "count": 9
+ }
+}
