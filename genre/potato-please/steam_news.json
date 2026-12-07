@@ -1,0 +1,171 @@
+{
+ "appnews": {
+  "appid": 5266240,
+  "newsitems": [
+   {
+    "gid": "1849827110442691",
+    "title": "Comrades, Your Vote Is Required! | Steam Awards 2026",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110442691",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[h1]THE MINISTRY DEMANDS YOUR VOTE![/h1][p][b]ATTENTION COMRADES![/b][/p][p]Foreign powers are attempting to seize control of the [b]Steam Awards 2026[/b].[/p][p]Their massive budgets and fancy graphics are no match for the strength of our potato-producing nation.[/p][p][b]THE MINISTRY WILL NOT TOLERATE THIS.[/b][/p][p]Your next assignment is simple:[/p][p]Nominate [b]POTATO PLEASE[/b] for the [b]\"THIS IS MY JOB NOW\"[/b] award.[/p][p]Every nomination strengthens our nation. Every vote weakens the imperialists.[/p][p][b]DO YOUR DUTY. DEFEND THE POTATO.[/b][/p][p][i]— The Ministry[/i][/p][p][img src=\"{STEAM_CLAN_IMAGE}/46312313/211ecdb61171ef5f091b48fe4870e362dd990b7d.png\"][/img][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1795456852,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "steam_award_nomination_request",
+     "mod_hide_library_overview",
+     "workshop"
+    ]
+   },
+   {
+    "gid": "1849827110423280",
+    "title": "В Potato Please появился мод на сетевой кооператив - теперь чистить картошку можно вместе с друзьями",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423280",
+    "is_external_url": true,
+    "author": "",
+    "contents": "<img src=\"https://i.playground.ru/e/WhU78uAaC-1cDG9v6Whlzg.jpeg\"/>\n              <br />\n                                                                                <p>Для Potato Please выпустили неофициальный мод «Совместная смена», добавляющий в игру сетевой кооператив. Теперь игроки могут собраться на одной виртуальной кухне, вместе чистить картошку, выполнять задания и обустраивать рабочее пространство. Правда, пока мод находится на ранней стадии разработки, поэтому без технических проблем не обходится.</p>                                                        <p>Для совместной игры потребуется Steam-версия Potato Please 1.0.4. Всем участникам необходимо установить одинаковую сборку модификации, после чего открыть раздел «Кооператив» в главном меню и создать лобби. Собрать компанию друзей нужно до начала смены — затем можно приступать к работе на общей кухне.</p>                                                                                  <p>Сейчас доступна бета-версия 0.7.8. Разработчики предупреждают о возможных ошибках и рассинхронизации между игроками. Кроме того, на данный момент совместный переход в финал смены ещё не работает. Если во время игры возникнут проблемы, пользователи могут воспользоваться кнопкой «Собрать логи» в меню кооператива — она поможет подготовить данные для диагностики неполадок.</p>                                                        <p>Таким образом, даже обычная работа с картошкой в Potato Please теперь может превратиться в коллективное занятие. Пока мод сложно назвать полностью готовым решением, но он уже предлагает возможность разделить рутинные обязанности с друзьями. Тем, кто захочет попробовать кооператив, стоит учитывать бета-статус модификации и возможные технические сбои.</p>",
+    "feedlabel": "PlayGround.ru - официальная группа",
+    "date": 1794990089,
+    "feedname": "PlayGround.ru - официальная группа",
+    "feed_type": 0,
+    "appid": 5266240
+   },
+   {
+    "gid": "1848664643353843",
+    "title": "Patch 1.0.4 is live",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643353843",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][img src=\"{STEAM_CLAN_IMAGE}/46312313/436769dce622dfeb0edaa90423c4864a5a468c0c.png\"][/img][/p][h1][b]PATCH 1.0.4[/b][/h1][p]Potato Please - Update notes[/p][h2][b]01 KEEP PLAYING AFTER THE ENDING[/b][/h2][p]After the credits, choose [b]Continue Playing[/b] to return to the hangar with your finished save, or [b]Main Menu[/b].[/p][list][*][p]Order a new pile from the [b]State telephone[/b] once the old pile is mostly gone. It arrives seconds later.[/p][/*][*][p]No forced floor cleanup on finished saves. Keep peeling as long as you like.[/p][/*][*][p]A one-time developer note appears when you first return to a finished save.[/p][/*][/list][h2][b]02 SAVES & FIXES[/b][/h2][list][*][p]Safer saves with automatic backups. Damaged saves load the previous backup instead of starting over.[/p][/*][/list][p][i]Note: saves made in 1.0.4 can't be opened in older versions.[/i][/p][list][*][p]Fixed loading issues: muted audio, old items in new games, stuck black overlays, and early deaths loading another run’s save.[/p][/*][*][p]Fixed a possible crash in the final room.[/p][/*][*][p]Letters from your son now wait until the tutorial’s warm-up page is complete.[/p][/*][*][p]The second knife no longer slides behind the potato.[/p][/*][*][p][b]Spoon Catapult:[/b] corrected knob direction and switch notices.[/p][/*][*][p]A reminder appears if the Spoon Catapult switch is on but the [b]Main Switch[/b] is off.[/p][/*][*][p]Switch notices show only the latest state instead of queuing.[/p][/*][/list][h2][b]03 QUALITY OF LIFE[/b][/h2][list][*][p]Vacuum bulk intake now shows potatoes flying into the nozzle.[/p][/*][*][p]Radio tracks play once each before the playlist repeats.[/p][/*][/list][p][b]Keep peeling, comrades.[/b][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1794185837,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1848664643351342",
+    "title": "Hotfix 1.0.3 is live",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643351342",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][img src=\"{STEAM_CLAN_IMAGE}/46312313/9e5ae51d779766ed2d995144663427fd6c4c6fa2.png\"][/img][/p][h1]HOTFIX 1.0.3[/h1][p]Potato Please - Update notes[/p][h3]01 POWER & WEATHER[/h3][list][*][p]New panel controls machines and shows power status.[/p][/*][*][p]Spoon Catapult now has its own power switch.[/p][/*][*][p]Switch states save; manual tools work without power.[/p][/*][*][p]Snowstorms trip main power until they pass.[/p][/*][/list][h3]02 FACILITY & GAMEPLAY[/h3][list][*][p]Floor Drain collects shavings and ends floor cleanup.[/p][/*][*][p]Re-piling now forms a compact potato mound.[/p][/*][*][p]Claw Crane boundaries and Sack Gantry jams fixed.[/p][/*][*][p]Press E to fill the puppy bowl.[/p][/*][*][p]Potatoes keep their look inside containers.[/p][/*][*][p]Winter Coat price reduced: 400 to 200 RUB.[/p][/*][/list][h3]03 SHIFT ARCHIVES[/h3][list][*][p]Completed shifts now have a separate save slot.[/p][/*][*][p]New Game preserves them; older runs transfer.[/p][/*][/list][h3]04 TECHNICAL FIXES[/h3][list][*][p]DirectX 11 only; integrated GPUs start on Low.[/p][/*][*][p]Fixed low-FPS bucket physics and damaged saves.[/p][/*][*][p]Fixed ending bugs and Steam achievement syncing.[/p][/*][*][p]Fixed snow clipping; markers hide during interactions.[/p][/*][/list][h3]05 AUDIO & SETTINGS[/h3][list][*][p]Separate Interior and Outside ambience sliders.[/p][/*][*][p]Pet mute now silences every puppy sound.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1794110394,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1848664643339900",
+    "title": "Hotfix 1.0.2 is live",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643339900",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][img src=\"{STEAM_CLAN_IMAGE}/46312313/1d333f31ee125223d5ef1e847029ceab06af38a3.png\"][/img][/p][p][img src=\"{STEAM_CLAN_IMAGE}/46312313/2e3cd76e0a97a99ae54ecb027a992f1356c3ac94.png\"][/img][/p][h1]HOTFIX 1.0.2[/h1][p]Potato Please - Update notes[/p][p]Thank you, comrades, for your reports. This update fixes late-game slowdowns, keeps more of your work in your saves, and clears several ways a shift could get stuck.[/p][h2]PERFORMANCE[/h2][list][*][p]Fixed heavy slowdowns and crashes when peeled potatoes jammed the water channel late in the game.[/p][/*][*][p]Water now keeps potatoes moving more freely, and the last two channel speed levels are slightly faster.[/p][/*][/list][h2]SAVES[/h2][list][*][p]Machine hoppers now keep their potatoes when you save and load.[/p][/*][*][p]Potatoes in the vacuum tank are now kept in your save.[/p][/*][*][p]Potatoes in a bucket or wheelbarrow now return to the pile on load.[/p][/*][*][p]Fixed the wrong rank showing at the start of a new shift.[/p][/*][*][p]Fixed the storm's chill and the free flamethrower showing up early after starting a new game or loading a save from before the storm.[/p][/*][/list][h2]GETTING STUCK[/h2][list][*][p]Fixed an endless fall loop that could send you back into the air after a bad reset.[/p][/*][*][p]Fixed Unstuck leaving you without controls or HUD.[/p][/*][*][p]Fixed the HUD staying empty when loading a save after the ending.[/p][/*][*][p]Fixed pressing ESC during the opening black screen, which could freeze the game.[/p][/*][*][p]Master Peeler now completes with its reward once the quota is done. Saves stuck on this page recover on load.[/p][/*][*][p]The key potato now stays in place until you pick it up, so the vacuum or the puppy can't carry it off.[/p][/*][*][p]The supply drop now lands on the ground or snow and no longer gets caught on the crane.[/p][/*][/list][h2]PILE & MACHINES[/h2][list][*][p]The pile recount now starts when you buy the crane and runs every 6 minutes, or every 2.5 minutes with the autopilot.[/p][/*][*][p]The loudspeaker now announces every other recount.[/p][/*][*][p]The red \"hold R\" Repile badge has been removed. Repile is still available in the pause menu.[/p][/*][*][p]Sacks now pour into the middle of the machine hopper instead of tearing where they were caught. A full machine leaves the sack whole.[/p][/*][*][p]Holding E on a loaded villager crate now sends it instead of sacking its potatoes.[/p][/*][*][p]Fixed blocks of snow appearing inside the room after the storm.[/p][/*][/list][h2]SETTINGS & TEXT[/h2][list][*][p]New Accessibility tab with blood color and color blindness filter options.[/p][/*][*][p]Green, blue and purple blood colors are now brighter.[/p][/*][*][p]Muting the puppy now also silences its lost whine.[/p][/*][*][p]The Muscle Memory description now says that the last spots may need peeling by hand.[/p][/*][*][p]Rewrote the French T-34 bucket description.[/p][/*][/list][h2]LEADERBOARDS[/h2][list][*][p]Replaying the ending from a finished save no longer changes your shift time.[/p][/*][/list][p]The global leaderboards have also been reviewed and updated. Invalid shift times have been removed. If your run was removed by mistake, send us a recording and we'll review it.[/p][p]If you still run into problems, please use the report option on the Troubleshooting page. Keep peeling, comrades![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1793856782,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1848557880477633",
+    "title": "Hotfix 1.0.1 is live",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880477633",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[h1]Hotfix 1.0.1[/h1][p]Thanks for all the reports, comrades.[/p][p]This update focuses on the problems we saw most often after launch, along with a few quality-of-life and balance changes.[/p][h3]Saves & Ending[/h3][list][*][p]Finished saves can now replay the ending, so you don't need to start a whole new shift if you missed something.[/p][/*][*][p]A cleared yard now stays clear after loading a save, and finished saves no longer bring the snowstorm back.[/p][/*][*][p]Older saves are now backed up automatically before being updated to the new format.[/p][/*][/list][h3]Getting Stuck[/h3][list][*][p]Unstuck, Wheelbarrow, and Sack fixes in the Troubleshooting page now have a 60-second cooldown instead of 5 minutes.[/p][/*][*][p]The Repile button cooldown is also down to 60 seconds.[/p][/*][*][p]The pause menu now points you toward Troubleshooting if you get stuck.[/p][/*][*][p]Once crane autopilot starts, the pile is restacked every 3 minutes while you're not looking. This should prevent arches from forming and refusing to collapse. The loudspeaker will announce each recount.[/p][/*][*][p]Cut potatoes can no longer get stuck in the peeling machine hopper. They'll now roll back out unpeeled.[/p][/*][*][p]Fixed a couple of ways players could slip out of the room through the output channel or wall fan.[/p][/*][/list][h3]Controls[/h3][list][*][p]Fixed characters walking forward on their own, or WASD not working properly, when a steering wheel, pedals, flight stick, or virtual joystick driver was connected.[/p][/*][*][p]Fixed the duplicated controls list in Settings, which could prevent some keys from being rebound.[/p][/*][*][p]Invert Y now only affects the camera. Peeling, letters, darts, and other cursor-like controls will always follow your mouse or stick normally.[/p][/*][/list][h3]UI & Display[/h3][list][*][p]Fixed menus being cut off on ultra-wide displays.[/p][/*][*][p]Long translations now fit properly in Objective and upgrade titles.[/p][/*][*][p]If game data fails to load and menus or objectives appear blank, the game will now show a warning asking you to verify your game files through Steam.[/p][/*][*][p]Corrected the Wheelbarrow and Auto Rotate descriptions to match how they actually work.[/p][/*][/list][h3]Settings & Balance[/h3][list][*][p]Added a separate setting for hand shake intensity.[/p][/*][*][p]Added an option to mute the puppy. You'll still hear it cry if it gets lost.[/p][/*][*][p]Hard difficulty now uses Strict peeling instead of No Mercy.[/p][/*][*][p]Potatoes peeled by the puppy no longer count as machine output for quests.[/p][/*][/list][p]If you still run into problems, please use the report option on the Troubleshooting page.[/p][p]Keep peeling, comrades. 🥔[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1793764063,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1847920302242085",
+    "title": "Potato Please launches November 3! 🥔",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302242085",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][b]Potato Please launches on November 3.[/b][/p][p]Just 3 days to go.[/p][p]Wishlist Potato Please on Steam to get notified when it goes live.[/p][p]See you very soon. 🥔[/p][p]— Golden Horn Studios[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1793452278,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240
+   },
+   {
+    "gid": "1846018067926862",
+    "title": "59,154 Wishlists! 🥔",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067926862",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][b]59,154 wishlists.[/b][/p][p]Thank you, seriously.[/p][p]There are still a lot of features, systems, and weird little things in Potato Please that we haven't shown yet. We're keeping most of them under wraps for now and saving them for closer to release.[/p][p]But we wanted to share a small sign of life, so we posted a little YouTube Short:[/p][p][/p][p]🎥[dynamiclink href=\"https://www.youtube.com/shorts/F0UsR2wsCA4\"][/dynamiclink][/p][p][/p][p]Anyway, back to work. 🥔[/p][p]— Golden Horn Studios[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1791392516,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240
+   },
+   {
+    "gid": "1844115010504344",
+    "title": "10,000 Wishlists! 🥔",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010504344",
+    "is_external_url": true,
+    "author": "GOLDEN HORN STUDIOS",
+    "contents": "[p][b]10,000 wishlists.[/b][/p][p]Thank you, seriously.[/p][p]We only just showed Potato Please, so seeing this many wishlists already is kind of wild.[/p][p]We’ve been reading the comments, jokes, and theories around the trailer. Some of you noticed more than we expected :D[/p][p]Anyway, back to work. More soon. 🥔[/p][p]— Golden Horn Studios[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1790086623,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5266240,
+    "tags": [
+     "workshop"
+    ]
+   },
+   {
+    "gid": "1844115010502684",
+    "title": "Инди-разработчик обвинил студию разработчиков Potato Please в копировании игры про чистку картошки и использовании ИИ",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1844115010502684",
+    "is_external_url": true,
+    "author": "",
+    "contents": "<img src=\"https://i.playground.ru/e/nBgk_SfiLFQo3grwyClwkw.png\"/>\n              <br />\n                                                                                <p>Инди-разработчик Радо Класа обвинил студию Golden Horn Studios в том, что её игра Potato Please практически повторяет концепцию его проекта 1,000,000 Potatoes. В обеих играх игроки от первого лица чистят картошку с помощью физики, а действие происходит в стилизованной под СССР военной обстановке с элементами хоррора.</p>                                                                                  <p>Класа впервые показал 1,000,000 Potatoes ещё в июле, после чего продолжил дорабатывать механику, управление и ощущения от игрового процесса. 20 сентября консультант Indie Game Joe опубликовал трейлер Potato Please, и разработчик быстро обратил внимание на сходство проектов. По его словам, это один из худших сценариев для независимого разработчика: он долго совершенствовал свою игру, а затем увидел похожий проект, который успел выйти раньше.</p>                                                        <p>«Я создал эту концепцию для GMTK Game Jam. Я отложил страницу игры в Steam, чтобы до одержимости отполировать механики... и её просто склонировали и выпустили. Вероятно, в основном с помощью простого запроса для ИИ», — заявил Класа.</p>                                                        <p>Разработчик добавил, что не собирается отказываться от своего проекта и считает, что оригинальная версия сможет выиграть за счёт качества.</p>                                                        <p>В Steam уже появились отметки от некоторых кураторов, называющих Potato Please копией 1,000,000 Potatoes с использованием ИИ. Пользователи также поддержали Класу и пообещали добавить его игру в список желаемого.</p>                                                        <p>Golden Horn Studios, однако, полностью отрицает обвинения. Представители студии заявили, что до появления публикаций Класы вообще не видели его игру. По их словам, идея Potato Please появилась независимо — её разработку якобы вдохновили популярные в их сообществе мем и видео с картошкой.</p>                                                        <p>В студии подчеркнули, что само по себе сходство концепций не доказывает копирование. Разработчики утверждают, что над игрой работали реальные люди, занимавшиеся моделированием, программированием и другими аспектами разработки, и готовы при необходимости показать файлы проекта и историю его создания.</p>                                                        <p>Часть игроков всё же не поверила объяснениям студии. Пользователи обратили внимание на практически идентичную концепцию двух проектов, а также на то, что аккаунт Potato Please появился всего около двух месяцев назад. При этом разработчики пока не публиковали видео или скриншоты, демонстрирующие процесс создания игры, хотя само по себе отсутствие таких материалов не является доказательством копирования.</p>",
+    "feedlabel": "PlayGround.ru - официальная группа",
+    "date": 1790029284,
+    "feedname": "PlayGround.ru - официальная группа",
+    "feed_type": 0,
+    "appid": 5266240
+   },
+   {
+    "gid": "1844115010502330",
+    "title": "Анонсирован симулятор чистки картошки от первого лица Potato Please с реалистичной физикой",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1844115010502330",
+    "is_external_url": true,
+    "author": "",
+    "contents": "<img src=\"https://i.playground.ru/e/nR7Y7K0etg7AS86TfE1D5A.jpeg\"/>\n              <br />\n                                                                                <p>Инди-разработчики представили анонсирующий трейлер крайне амбициозного проекта под названием Potato Please. Игровой процесс этого медитативного симулятора предлагает пользователям с головой окунуться в суровые армейские будни. В распоряжении игроков окажутся всего три главные вещи, к которым относятся острый кухонный нож, пустое ведро и бесконечная гигантская гора немытого картофеля.</p>                                                        <p>Главная задача виртуального шеф-повара заключается в том, чтобы полностью ликвидировать всю имеющуюся в наличии кулинарную угрозу до самого основания. Разработчики внедрили в проект продвинутую физическую модель, благодаря которой срезание кожуры будет ощущаться максимально достоверно. Пользователям придётся действовать предельно аккуратно, совершать ювелирные движения лезвием, срезать исключительно тонкий верхний слой и стараться вообще не переводить ценные продукты понапрасну.</p>                                                        <p>За успешное выполнение этой работы игроки смогут зарабатывать внутриигровую валюту и приобретать более эффективные рабочие инструменты в местном магазине. Что позволит превратить некогда повторяющуюся монотонную работу в настоящую отлаженную систему. Пользователям предстоит собирать картошку партиями, обрабатывать её специальными машинами и автоматизировать всё больше производственных процессов по мере роста своего масштаба.</p>                                                        <p>Официальная страница этого картофельного приключения уже появилась в цифровом магазине Steam, где все желающие могут добавить новинку в свой личный список желаемого.</p>",
+    "feedlabel": "PlayGround.ru - официальная группа",
+    "date": 1790018010,
+    "feedname": "PlayGround.ru - официальная группа",
+    "feed_type": 0,
+    "appid": 5266240
+   }
+  ],
+  "count": 11
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "appnews": {
+  "appid": 5527800,
+  "newsitems": [
+   {
+    "gid": "1851095567577764",
+    "title": "Update 1.0.15 — Ship Guns, Heavy Charges & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577764",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and for testing the beta! These changes are now coming to the main game.\n\n[h2]New Features & Changes[/h2]\n[list]\n[*][b]More control over ship guns:[/b] assign weapons to either trigger, automatic fire or independent targeting, and switch between simultaneous and sequential fire. The gunner’s battery now drains per shot.\n[*][b]Heavy charges and new upgrades:[/b] a new explosive charge, more stock upgrades and individual charge upgrades. Basic charges unlock earlier, and part of your stock refills for free between shifts.\n[*][b]Move asteroid fragments:[/b] push detached pieces with your jetpack or attach boosters to send them on their way. Jetpack flight now uses a single mode.\n[*][b]Quicker equipment access:[/b] an equipment wheel and two customizable quick actions.\n[*][b]More modding options:[/b] custom hand tools, per-save tool and ship-gun mod selection, and finer control over custom asteroid shapes. Co-op crews use the host’s Workshop mods. Legacy standalone campaigns for gun-only mods no longer open, and their progress is not transferred to normal save slots.\n[*]Resting in bed now grants a temporary tool bonus.\n[*]Added language and country filters for open co-op sessions, more detailed timelapses, and continued growth of NG+ cash rewards after year 11.\n[/list]\n\n[h2]Fixes & Improvements[/h2]\n[list]\n[*]Improved save recovery and protected existing campaigns when copying a save fails. Fixed interrupted year changes, save-slot deletion and loading Workshop models.\n[*]Fixed co-op gunner handovers, aiming from the moving ship, connection recovery and drones failing to deploy or follow equipment switches.\n[*]Reduced interface and drone overhead, improved floor reflections and made GPU startup recovery more reliable.\n[*]Improved mouse controls, scanner behavior, cleaning completion and translations across all supported languages.\n[*]Fixed purchase and refill pricing, desktop mod sounds, sound recovery, timelapse saving and collisions around recovered objects. Improved purchases between different co-op versions and the gunner HUD.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1796386550,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1851095567567880",
+    "title": "Update 1.0.14 — Manual Ship Guns, Drones & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567880",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback, bug reports, and help testing the public beta! Here’s what’s new in Update 1.0.14.\n\n[h2]New Features & Changes[/h2]\n[list]\n[*][b]Take control of the ship’s guns:[/b] aim and fire from the gunner’s seat in solo or co-op. Stay aboard and support your crew on the asteroid, with a redesigned cabin, a zoomable sight, and new weapon sounds and feedback. Solo gun shifts run on the ship’s batteries, with solar panel upgrades available.\n[*][b]A cleaning drone for your ship:[/b] buy a helper at the Union terminal to wash the ship and lander. It returns to its dock when it needs more water.\n[*][b]More capable mining drones:[/b] drones can be directed toward deposits, and their navigation around rock has improved.\n[*][b]Custom ship guns:[/b] create weapons with your own models and effects, or try the included Arc Caster. Ship guns now have their own category in Mods.\n[*][b]Asteroid timelapses:[/b] watch your mining progress through Recordings on the ship’s computer.\n[*][b]Earlier access in NG+:[/b] equipment that unlocks on later days in the first year is available from day one in subsequent years.\n[*][b]Make things easier to find:[/b] name your save slots and choose different shapes and custom colors for scanner markers.\n[*][b]More control options:[/b] directional jetpack flight with Space + movement keys, a field-of-view limit of 120°, and tutorial tips collected in the pause menu.\n[*][b]Keep your soundtrack going:[/b] custom music continues between the ship, lander and asteroid, with shuffle and track switching aboard the ship.\n[/list]\n\n[h2]Fixes & General Improvements[/h2]\n[list]\n[*]Fixed the cleaning drone’s movement and washing effects for co-op guests, and kept it working while the host is away from the ship.\n[*]Improved co-op connection recovery during lander departures and kept crews connected when the host changes contracts.\n[*]Fixed access to manual ship guns on later contracts and when playing with bots. Bots are also less likely to head straight for the core without the crew.\n[*]Improved tether activation deep inside the asteroid and routes around landing platforms.\n[*]Closed gaps around the ship’s stairs and hatch, fixed cutting through landing-platform decks, and improved collisions with the recovered probe. Landing-pad supports can now be excavated.\n[*]Fixed missing cleaning payments and credit displays. The cleaning scanner now highlights dirt that can leave a room stuck at 99%.\n[*]Fixed accidental extra cargo sales after a double click, workshop scrolling on Steam Deck, and typing on the ship’s computer with rebound keys.\n[*]Fixed FPS remaining capped with VSync off, improved automatic graphics settings, and corrected borderless window sizing on Windows.\n[*]Improved ship reflections, fixed missing Union terminals, and prevented music from staying muffled after a pause.\n[*]Improved scanner visibility for uranium, compatibility with custom asteroid materials, and on-screen key prompts.\n[/list]\n\n[b]Playing co-op?[/b] Make sure everyone in your crew updates to 1.0.14 to play together.\n\n[h2]Save hotfix[/h2]\nIf you play on two devices, 1.0.14 could replace your newer cloud save with the older save from the other device. This happened on the title screen, before you pressed Continue. We fixed it, and we are sorry about this.\n\nIf you lost progress this way, the game now tries to bring the newer campaign back by itself. Please update the game on both devices and start it. If your progress does not come back, send a bug report from the game and write to us on Discord.\n\n[b]Also in this hotfix[/b]\n[list]\n[*]Auto-refill in the workshop. It tops up the charges before every shift.\n[*]The diggers and the sapper work deep in the rock again.\n[*]Drones work around the player again, and their reach is back at 25 m.\n[/list]\n\nThanks again for helping us improve No Asteroids!\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1796206722,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1415716708_1796206830_0",
+     "mod_require_rereview"
+    ]
+   },
+   {
+    "gid": "1850460853003496",
+    "title": "Hotfix 1.0.13: Saves and HUD",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003496",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Brings back saves that looked lost after 1.0.12 and the HUD that disappeared.\n\nWe are sorry. Update 1.0.12 broke two things for some players. This was our mistake.\n\nSaves that looked lost\n\nIn 1.0.12 each Steam account on one computer got its own save. On some computers the game gave the old save to the wrong account. So you started the game and saw a new game instead of your campaign. Your save was not deleted. It stayed on your computer, but the game did not open it.\n\nIn 1.0.13 the game gives the old save back to the account that plays it. Start the game and your campaign should be on Continue again.\n\nThe HUD that disappeared\n\nSome keyboards and devices hid the whole HUD, and it stayed hidden. This is fixed. After this update the HUD is on again. If you play without the HUD, turn off \"Show HUD\" in the settings.\n\nIf your save is still missing after 1.0.13, please write to us in the Steam discussions or on Discord. We will help you get it back.\n\nUpdates will go to a beta branch first\n\nFrom now on, new updates will go to a beta branch first. They will come to everyone only after they are tested there.\n\nThank you for your patience and for your reports.\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1796132379,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1850460852999887",
+    "title": "Update 1.0.12 — New Minerals, More Years & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999887",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports! Here’s what’s new:\n\n[h2]New Features & Changes[/h2]\n[list]\n[*][b]More to mine:[/b] discover bismuth, uranium and diamond, alongside three new rock layers and more varied caves, on asteroids generated from year 2 onward. Asteroids in existing saves keep their current layout.\n[*][b]Five more NG+ years:[/b] continue your campaign through year 16, with larger asteroids to take on.\n[*][b]More to discover on the ship’s computer:[/b] new programs, desktop customization and secrets. Administrator access also lets you replay campaign years you’ve already reached.\n[*][b]More control over your gear and cargo:[/b] enable or disable individual drone types and choose how much of each mineral to sell.\n[*][b]Your own soundtrack:[/b] play music from your own folder through headphones, and aboard the ship in solo play.\n[*][b]Separate Steam saves:[/b] different Steam accounts on the same computer now keep their campaigns separate.\n[/list]\n\n[h2]Fixes & Improvements[/h2]\n[list]\n[*]Fixed black screens and menus getting stuck when a co-op crew completes a contract while the host is aboard. Guests’ contract reports now show the correct totals.\n[*]Fixed mining bots getting stuck at the core’s metal and toppled furniture blocking the stairs.\n[*]The Slicer now fires even when no target is in range.\n[*]Improved Photo Mode controls, fixed helmet avatars, and added avatar cropping.\n[*]Added daily bonus icons, a background pause setting, and a collapsible leaderboard that starts closed.\n[*]H no longer hides the HUD by default, and the click-to-toggle setting now works with the cleaning sprayer.\n[*]The low-air warning now comes later with larger tanks. Also improved scanner settings access and Steam Input support on Mac.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1796060225,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1850460852996063",
+    "title": "Update 1.0.11 — Smoother Mining & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996063",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports! This update includes:\n\n[list]\n[*]Individual toggles for HUD elements in Settings.\n[*]Separate tool volume, quieter Slicer audio, and improved realistic headphones.\n[*]More effective cleaning across the spray, with easier cleanup of the last traces of dirt.\n[*]Better drone mining, bonus ore from the first mining drone Power upgrade, and faster travel for upgraded digging drones.\n[*]Crew bots can use the Missile Swarm, Lance and Slicer, and no longer stay in the lander after landing.\n[*]Reduced mining particle load and smoother telescope loading.\n[*]Improved co-op startup and recovery after graphics resets. Fixed pause-related movement issues and repeated anchor prompts.\n[*]New Game+ after an asteroid impact, plus the option to restart the current year from the sector.\n[*]Loading feedback for leaderboards and fixes for black screens on affected XFX RX 6950 XT systems.\n[*]The oxygen alarm now stops at zero in the mode without blackouts.\n[/list]\n\n[b]Controls for new players:[/b] Q/E for roll, Y for voice chat, and an open mic with push-to-mute. Existing controls and microphone settings are preserved. Roll bindings are now available from the start.\n\n[b]Save hotfix[/b]\n\nQuitting the game right after a shift could cause you to lose the ore you had just mined and the progress you had made on the asteroid. We fixed this and a separate issue that could roll your campaign back several days after a restart.\n\nIf the game needs a local backup after an interrupted cloud import, it restores the campaign and its asteroid together. If the backup save is unreadable, the game keeps your current campaign and asteroid.\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795969830,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_770318842_1795970040_0",
+     "mod_require_rereview"
+    ]
+   },
+   {
+    "gid": "1850460852993646",
+    "title": "Update 1.0.10 — Suit Up Together — Co-op Customization, Photo Mode & More",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852993646",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for all your feedback, screenshots and bug reports! This update gives your crew more personality, adds new ways to capture your adventures, and brings improvements across mining, Workshop and co-op.\n\n[img]{STEAM_CLAN_IMAGE}/46669689/6bb22de32f58f5a4bbf220cfc2e6fc4bfe461985.jpg[/img]\n\n[h2]Your crew, your look[/h2]\n\nMake your miner your own: choose colors for individual parts of your suit, put your Steam avatar inside the visor, and wear your name on your chest. Your crewmates can see your new look, too.\n\nCo-op also gets a refreshed crew board showing each player's mining contribution, plus password-protected sessions for your group. The workshop now reflects the rock layers discovered by the whole crew.\n\n[b]A break for the whole crew:[/b] when every player pauses, the asteroid shift and oxygen consumption now pause together.\n\n[img]{STEAM_CLAN_IMAGE}/46669689/c71179236b61aebd529fce8b740f2259920814a0.png[/img]\n\n[h2]Photo Mode — solo and co-op[/h2]\n\nStep out of first person and frame your own shots with a movable camera, zoom and camera roll. Capture your miner, your crew, and the asteroid you've been carving apart.\n\nIn co-op, the world and your oxygen keep ticking while a crewmate is still playing.\n\n[h2]Bring your gear to Workshop asteroids[/h2]\n\nCustom asteroids can now start with a copy of the equipment from your main campaign, including tools, upgrades, drones and ship weapons. Try those community creations with your favorite loadout; your main save stays untouched.\n\nWe've also improved model imports and Workshop publishing.\n\n[h2]Fixes & general improvements[/h2]\n\n[list]\n[*]Expanded leaderboards with daily, weekly, monthly and all-time rankings, plus separate boards for each New Game+ year.\n[*]More manageable daily objectives, with adjusted rewards, and twice as much time aboard outside Hard Mode.\n[*]Improved performance on Ultra and when mining large fragments; reduced scanner overhead.\n[*]Improved Steam Cloud recovery, co-op connections, startup and shutdown, and addressed freezes involving Steam and audio.\n[*]Added an option to soften cosmic events and a choice of repair highlight colors.\n[*]Fixed ship lasers stopping at fragments, lost strange matter when the cargo hold was full, and the upside-down sector view after Continue.\n[/list]\n\nShow us your crew's new look and your best Photo Mode shots!\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795887815,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1850460852991290",
+    "title": "Update 1.0.9 — Custom Asteroids Beta & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852991290",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]Custom Asteroids — Beta[/h2]\n\nTurn your own 3D models into mineable asteroids! This is an early beta: experiment, try unusual shapes, and tell us what works and what needs fixing.\n\n[list]\n[*]Start with one of four included asteroids, or open [b]Mods → New asteroid[/b] and select a [b]GLB, GLTF, OBJ or STL[/b] model.\n[*]Adjust its name, size and appearance in Properties. You can also make a copy of an included asteroid as a starting point.\n[*]For more control, edit [b]rock.json[/b]: add up to [b]16 custom materials[/b] with your own textures, colors and hardness, and customize the asteroid’s layers and mineral deposits.\n[*]Open [b]Mods folder[/b] for your files and the [b]README.txt[/b] authoring guide.\n[/list]\n\nCustom asteroids have their own saves, separate from your main campaign. Give the beta a try and share your creations and feedback with us!\n\n[h2]Steam Leaderboards[/h2]\n\nCompare your records with friends and players worldwide, right from the title screen. Leaderboards cover solo completion day and time, co-op completion in crews of 2–4 or 5–8, your best solo mining shift, and the ship’s arcade games.\n\n[h2]Fixes & Improvements[/h2]\n\n[list]\n[*]More responsive Slicer and Lance for co-op guests, with visible weapon effects for the whole crew.\n[*]Reduced mining stutters, smoother handling of large detached fragments in co-op, and lower memory use.\n[*]More stable scanner markers and ore highlights that disappear as you mine.\n[*]Less camera rotation when floating through excavated areas.\n[*]Added a HUD toggle and clearer text and voice chat indicators.\n[*]Improved Steam Deck defaults and text readability.\n[*]Fixed co-op lander departures, the Overtime achievement for guests, ship weapon visuals and bug-report feedback.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795810953,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1850460852987492",
+    "title": "Update 1.0.8 — Smoother Mining & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987492",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]Improvements & New Options[/h2]\n[list]\n[*]Reduced stuttering while mining, flying and aboard the ship, and lowered video memory use.\n[*]The jetpack now recharges in mid-air too.\n[*]The Compactor now applies to the ship’s hold, and another cargo capacity upgrade is available.\n[*]Teammate markers are now always visible in co-op.\n[*]Added a No blackouts option to No Rush mode.\n[*]Added rebindable menu confirmation with Space and right-click navigation back.\n[*]Darts can now be played together in co-op, with or without gravity.\n[*]Improved scanner markers and slicer cutting.\n[/list]\n\n[h2]Fixes[/h2]\n[list]\n[*]Fixed co-op loading black screens, premature victory, and cargo counters falling behind.\n[*]Fixed unreachable final asteroid fragments and missing contract asteroid choices.\n[*]Fixed first-aid kits being consumed too early, delayed old probe appearances, and daily objectives changing during a shift.\n[*]Improved startup and save handling to reduce freezes.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795734157,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1850460852985405",
+    "title": "Update 1.0.7 — Co-op & Performance Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852985405",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback! This update includes:\n\n[list]\n[*]Improved lance and slicer responsiveness for co-op guests.\n[*]Reduced co-op delays and improved session recovery after updating.\n[*]Improved performance aboard the ship and during mining.\n[*]Improved frame pacing and raised the default frame limit to 120 FPS.\n[*]Added rebindable left and right roll controls while airborne.\n[*]Fixed flickering museum lights and daily orders requesting unavailable minerals.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795697296,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1850460852982993",
+    "title": "Update 1.0.6 — Improvements & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852982993",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback! This small update includes:\n\n[list]\n[*]Added mining contribution statistics in Engineering.\n[*]Added two cargo upgrades and the option to sell ship modules.\n[*]Expanded New Game+ availability and increased rewards in later years.\n[*]Days no longer advance automatically in No Rush mode or after an ending.\n[*]Fixed severe co-op slowdowns, guest achievements, and pausing when playing with bots only.\n[*]Improved bot returns and anchoring to detached asteroid pieces.\n[*]Moved the ore health bar below the crosshair and prevented accidental ship-gun toggles.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795642476,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1850460852982479",
+    "title": "New Game+ Bonuses, Mining & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852982479",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]New Features & Changes[/h2]\n\n[list]\n[*][b]New Game+ bonuses:[/b] choose two of three permanent bonuses when starting the next year.\n[*][b]Visible suit upgrades:[/b] your equipment upgrades now appear on crewmates’ suits and your shadow.\n[*][b]Clearer workshop upgrades:[/b] a separate upgrade panel highlights all the tools and charges affected.\n[/list]\n\n[h2]Mining & Co-op[/h2]\n\n[list]\n[*]The Slicer now cuts three times as often, with greatly improved responsiveness for co-op guests.\n[*]Firing the Lance no longer pushes you backward.\n[*]Selling the Lance or Slicer no longer locks it again in the workshop.\n[*]The scanner now highlights ore on either press of its toggle, whenever recharged.\n[*]Fixed bots choosing a pickaxe when a better supported tool is available.\n[*]Fixed co-op world synchronization when the host starts a new campaign. Incompatible versions now show a version warning instead of failing after joining.\n[/list]\n\n[h2]Fixes & General Improvements[/h2]\n\n[list]\n[*]Fixed unreachable repair spots and spots moving between sessions. Cleaning now works on Potato settings, with a new visual guide for the sprayer.\n[*]Completed asteroid shapes are marked in the sector map, and uncompleted shapes are offered first.\n[*]Fixed unstable gravity around the Flying Saucer asteroid.\n[*]Fixed station screens appearing mirrored when approached from the side.\n[*]Improved frame pacing and reduced hitches when large pieces break away, mineral finds appear, and players board the lander.\n[/list]\n\nUnruled Games Team\n",
+    "feedlabel": "Community Announcements",
+    "date": 1795630876,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1850460852981056",
+    "title": "Gear, Progression & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852981056",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]New Features & Changes[/h2]\n\n[list]\n[*][b]Sell your tools:[/b] sell unwanted hand tools back at the workshop.\n[*][b]Copy save slots:[/b] create a separate copy of your campaign from the Load Game menu.\n[*][b]Boots anchor:[/b] upgraded boots can anchor you to the asteroid while you mine.\n[*][b]Improved jetpacks:[/b] late upgrades provide much longer flight time, and upward thrust now matches directional flight.\n[*][b]More forgiving market:[/b] mineral prices recover faster overnight, with smaller losses from large sales.\n[*][b]Strange Matter:[/b] a new asteroid heart awaits in new campaigns and new years. Existing asteroids remain unchanged.\n[*][b]More co-op options:[/b] open mic and push-to-mute, Steam friend requests from the crew panel, and an option for hosts to let kicked players rejoin.\n[/list]\n\n[h2]Fixes & Improvements[/h2]\n\n[list]\n[*]Improved missile swarm responsiveness and fixed missiles passing through nearby rock.\n[*]Fixed singularities failing to destroy detached asteroid pieces.\n[*]Tool toggle controls now work with the Lance and Slicer.\n[*]Greatly reduced Lance dust and updated its firing sound.\n[*]Ore collected by ship weapons now counts toward daily delivery objectives.\n[*]Fixed overlapping rows in the trade terminal and cleaning highlights remaining after completion.\n[*]Improved performance when large asteroid pieces break away, including in co-op.\n[/list]\n\nUnruled Games Team\n",
+    "feedlabel": "Community Announcements",
+    "date": 1795610826,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1894626024_1795612001_0",
+     "mod_require_rereview"
+    ]
+   },
+   {
+    "gid": "1850460852980504",
+    "title": "Balance & Progression — Fixes and Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980504",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]Balance & Progression[/h2]\n\n[list]\n[*]Strengthened ship weapons and improved the upgrade progression.\n[*]Adjusted core mining restrictions and neutronium market prices.\n[*]Added ship weapon objectives and improved daily objectives.\n[/list]\n\n[h2]Fixes & Improvements[/h2]\n\n[list]\n[*]Added a clearer confirmation before starting a new year.\n[*]Fixed cleaning completion and made the Spring Cleaning achievement easier to unlock.\n[*]Fixed sleeping and day progression after the first asteroid.\n[*]Improved tether return paths.\n[*]Reduced noise and screen shake during continuous Lance fire.\n[*]Enabled crew chat while seated in the lander.\n[*]Improved co-op compatibility between patch versions.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795600278,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1850460852979281",
+    "title": "Update 1.0.2 — Rock Sales, a Stronger Lance & Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979281",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for all your feedback since launch! This update brings more ways to earn money, new options, and fixes based on your reports.\n\n[h2]Mining & Progression[/h2]\n\n[list]\n[*][b]Sell ordinary rock:[/b] from day 35, mined rock can fill spare cargo space and be sold for $2 per unit. Mineral cargo takes priority.\n[*][b]A stronger Lance:[/b] substantially increased mining power, faster charging and a shorter cooldown. Right-click switches between charged shots and continuous fire.\n[*][b]Late-game tools:[/b] the Lance and Slicer now unlock after purchasing an Orbital Strike or Collapsar. Tools you already own remain available.\n[*][b]Daily objectives:[/b] layer-mining targets now account for how much of that layer remains, avoiding impossible requests when it is nearly depleted.\n[/list]\n\n[h2]Scanner & Drones[/h2]\n\n[list]\n[*]Choose a separate scanner color for each discovered mineral, or hide individual minerals from the scanner. Dark matter's glow is now visible.\n[*]Drones stay farther from your face and try to keep out of your view. You can also switch them off from the ship controls.\n[*]Drones avoid opening gas pockets near you, and knockback from gas and antimatter explosions now fades with distance.\n[*]Scanners, drones, Shaker charges and drilling rigs now work on large detached asteroid pieces. Gas pockets on those pieces also react when opened.\n[/list]\n\n[h2]Ship & General Improvements[/h2]\n\n[list]\n[*]Removed unreachable dirt and damage from cleaning progress and corrected restoration percentages, making 100% completion achievable.\n[*]Earn $5 per restored damage spot and $100 per completed room, once per campaign. Existing saves receive rewards already earned.\n[*]Cleaned surfaces stay clean for 35 days before dust starts returning, and accumulate it more slowly afterward.\n[*]Added [b]Flight cutscenes[/b] in Settings, so you can automatically skip landing and return sequences.\n[*]Added recovery for cases where mouse look stops responding after switching windows or leaving menus.\n[*]Improved ship rendering performance and softened drone shadows.\n[/list]\n\nKeep the feedback coming, and thank you for playing!\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795568021,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110447955",
+    "title": "Co-op Chat & Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447955",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports!\n\n[h2]New Options[/h2]\n\n[list]\n[*]Added co-op text chat. Press T to chat with your crew; the key can be changed in Settings.\n[*]Added a resolution selector with explicit screen sizes.\n[*]Added an option to hide the ore health bar under the crosshair.\n[/list]\n\n[h2]Fixes & Improvements[/h2]\n\n[list]\n[*]Improved jetpack activation during jumps, including when looking down.\n[*]Players now automatically duck under low ceilings.\n[*]Fixed co-op washing progress falling behind on the host and leaving seemingly clean areas dirty.\n[*]Empty landers now return much sooner, and the bot controls no longer overlap the main button in the co-op menu.\n[*]Improved nearby ore marker visibility through rock.\n[*]Daily delivery orders now account for how much of each mineral remains in the asteroid.\n[*]Fixed the cursor escaping the game window during mouse capture on Windows.\n[*]Fixed placeholder synthesized sounds playing when recorded audio had not loaded.\n[*]Reduced unnecessary Steam Cloud writes during play.\n[*]Fixed ship flickering on the title screen and the door-opening animation in the day-15 message.\n[*]Moved the foosball table to prevent it overlapping the recovered car.\n[*]The No Rush mode now shows the day without a ticking ship clock.\n[/list]\n\nUnruled Games Team\n",
+    "feedlabel": "Community Announcements",
+    "date": 1795557017,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1849827110447290",
+    "title": "No Asteroids is out now!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447290",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "[b]No Asteroids is out now on Steam![/b]\n\nFive million cubic metres of asteroid. One planet counting on you. A very questionable government contract.\n\nPlay solo or bring up to seven friends. The full game is available on Windows and macOS, with a [b]20% launch discount until December 8[/b].\n\nThank you to everyone who sent bug reports, shared clips, and helped us get here. You made this game better.\n\nCome share your first shift, your best finds, or anything that went wrong on [url=https://discord.gg/H22BtcrTEg]Discord[/url] or the Steam forums.\n\nGrab your pickaxe. Earth is waiting.\n\n— Unruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795543211,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110441597",
+    "title": "100,000 wishlists. Tomorrow, we save Earth.",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110441597",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "No Asteroids has reached 100,000 wishlists. Thank you for making this happen.\n\nThank you to everyone who played the demo, sent bug reports and feedback, shared videos, or told friends about the game. I’m so glad that so many of you are looking forward to the release.\n\n[b]The full game launches tomorrow, November 24.[/b] Head to the asteroid on your own or bring a crew of up to eight players.\n\nUnfortunately, the asteroid hasn’t stopped for the celebrations.\n\nSee you tomorrow!",
+    "feedlabel": "Community Announcements",
+    "date": 1795438663,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110438849",
+    "title": "Personal Co-op Gear, Shaker Charges & Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110438849",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports! Here’s a roundup of the latest improvements since yesterday’s update.\n\n[h2]New Features & Changes[/h2]\n\n[list]\n[*][b]Personal co-op gear:[/b] hosts can now choose whether crewmates share equipment or keep their own loadouts. Personal loadouts are saved between sessions, while the crew’s money remains shared. Laser, plasma cutter and missile swarm purchases use solo prices when personal gear is enabled.\n[*][b]Five save slots:[/b] keep up to five campaigns, with a clearer Load Game menu and automatic selection of an empty slot when starting a new game.\n[*][b]Reworked Shaker charges:[/b] shake ore loose and pull it toward you, while cracks spread through the surrounding rock. Prices are unchanged.\n[*][b]Finer mouse sensitivity:[/b] lower the setting to 0.05 and type an exact value directly into the settings field.\n[*][b]Reworked telescope:[/b] a unified sky view, easier navigation between celestial objects, and improved targeting of the Moon and asteroid.\n[/list]\n\n[h2]Fixes & General Improvements[/h2]\n\n[list]\n[*]Fixed co-op bots standing by the lander instead of mining.\n[*]Improved mouse response after closing menus with Esc. In solo play, time and oxygen pause while mouse control is being restored.\n[*]Improved tether routes through tunnels and the final approach to the lander. You can now board while still being pulled toward it.\n[*]Co-op delivery and travel objectives now show the whole crew’s progress and target. Cargo amounts use clearer units, and the last-shift results list every crewmate.\n[*]Fixed the day getting stuck at 06:59; the next morning now starts automatically.\n[*]Fixed finds and their rewards remaining after an unfinished shift was rolled back.\n[*]Improved performance aboard the ship and responsiveness when changing graphics presets.\n[*]Dirt now washes off in the shower, and its daily bonus is granted once you are clean. Fixed shower water disappearing against the window and objects drawing incorrectly over the workshop screen.\n[*]Improved several interaction labels and the message shown when co-op players have different game versions.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795363955,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110436541",
+    "title": "Stronger Drones, Tunnel Mode & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110436541",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your feedback and bug reports! Here’s what’s changed since yesterday.\n\n[h2]Tools & Drones[/h2]\n\n[list]\n[*][b]Missile swarm tunnel mode:[/b] right-click to switch between spread fire and a focused salvo that digs deeper into the rock. Your selected mode appears on the HUD and is saved between sessions.\n[*][b]Stronger explosives:[/b] carry 12 standard charges by default and up to 24 with upgrades. Blast-radius upgrades are also more powerful.\n[*][b]Stronger, longer-range drones:[/b] Digger and Prospector power upgrades now grant 25% per level. The Digger excavates larger areas and independently seeks nearby rock, while the Prospector and Sapper can reach farther.\n[*][b]Prospector fix:[/b] the drone keeps working when your backpack is full, as long as the ship’s hold has room.\n[/list]\n\n[h2]Balance Changes[/h2]\n\n[list]\n[*][b]Reworked Hard difficulty:[/b] new Hard campaigns have roughly 25% less ore, ore income at 90% of normal, and 50% higher ship-gun prices. Existing Hard saves keep their previous rules.\n[*][b]Co-op progression:[/b] ore sales now pay 90% of their normal value after multiplayer shifts. Laser, plasma cutter and missile swarm prices increase by 50% for two-player crews and 100% for crews of three or more. Solo prices remain unchanged.\n[/list]\n\n[h2]Fixes & General Improvements[/h2]\n\n[list]\n[*]Fixed several co-op return issues involving an unconscious host, disconnected players and downed bots, including a launch countdown that could get stuck.\n[*]Fixed crew objectives failing to receive credit while the host was unconscious. Mining detached rock now also counts toward layer-mining objectives.\n[*]Teammates’ tether lines are now visible.\n[*]Tutorial cards can now be dismissed without accidentally using an item.\n[*]Extended the wash hose from 15 to 25 metres.\n[*]Compactor tooltips now show your current bonuses alongside the next upgrade.\n[*]Added a confirmation when returning immediately from a solo landing without mining or collecting cargo.\n[*]Improved recovery from graphics errors and added more useful performance information to bug reports.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795287739,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110431994",
+    "title": "Save Slots, Hard Mode & Co-op Improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110431994",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for all your feedback and bug reports! Here’s what has changed since our November 19 update.\n\n[h2]New Features[/h2]\n\n[list]\n[*]Three save slots: keep separate campaigns, with achievements and settings shared between them. Existing saves remain in slot 1.\n[*]New difficulty: The hard way joins the mode selection, with lower income and reduced bonuses from selected upgrades. By the contract is highlighted as the recommended mode.\n[*]Find your crew: show teammates’ names, distances and outlines through rock. The default binding is the middle mouse button; it can be changed in Settings, along with how teammates are displayed.\n[*]More control options: bind actions to the right, middle and side mouse buttons, arrow keys, numpad digits, Enter and Numpad Enter. Existing custom bindings are preserved when new actions are added.\n[/list]\n\n[h2]General Improvements[/h2]\n\n[list]\n[*]Co-op fixes: players staying aboard or recovering from a blackout can no longer interrupt the crew’s active shift by launching the lander separately.\n[*]Upper-deck stairs: fixed a bug that could prevent players from climbing the stairs to the upper deck, especially at high frame rates.\n[*]Smoother movement: fixed sudden camera flips when flying through the asteroid’s core, and clipping through ceilings or the edges of an excavated landing platform.\n[*]Clearer mining: the combo now shows an ore icon and multiplier; the misleading cash counter beside the crosshair has been removed.\n[*]Antimatter is worth more: its base sale price has increased from $56 to $150.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795177266,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110429803",
+    "title": "Fixes and Improvements — November 19",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110429803",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for your bug reports! This update includes:\n\n• Co-op guests now have their own mining drones, and joining a session causes much shorter freezes.\n• Fixed invited players being unable to rejoin after being kicked, and the title menu appearing over an active co-op game.\n• Addressed missing telescope controls after reopening the telescope.\n• Fixed furniture pushing players through the ship’s walls, and added recovery if a player falls outside the lower deck.\n• Fixed jumping through the upper deck’s glass dome and getting stuck behind the engine room railing.\n• Improved tether return paths from deep shafts and pits.\n• Restored a movable, resizable window when leaving borderless fullscreen.\n• Fixed movement keys getting stuck after Command shortcuts on Mac and made trackpad scrolling easier to control.\n• Improved lighting on loose objects when they are turned over.\n• Improved wording across 27 languages and fixed text clipping in several menus and ship displays.\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795119527,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1849827110427640",
+    "title": "Keyboard Rebinding & Co-op Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110427640",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Thanks for all your feedback and bug reports! This update includes:\n\n[list]\n[*]Keyboard rebinding: customize your keyboard controls in Settings. On-screen key prompts follow your chosen bindings.\n[*]Co-op: fixed an issue when hosting after another session ended that could make teammates invisible, prevent them from mining, and stop the new host’s progress from saving.\n[*]Workshop: removed an invisible obstacle in front of the workbench and fixed clipping into workshop furniture when jumping.\n[/list]\n\nUnruled Games Team",
+    "feedlabel": "Community Announcements",
+    "date": 1795079581,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849827110425185",
+    "title": "50,000 wishlists! Join us on Discord",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425185",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Hi everyone!\n\nNo Asteroids has reached [b]50,000 wishlists on Steam[/b]. Thank you!\n\nWhether you’ve played the demo, shared the game with a friend, or sent us feedback — thank you for helping the game get here.\n\nWe’ve also set up a [b]Discord server for No Asteroids[/b]. Come chat about the game, share screenshots, report bugs, or tell us what you think. We’re there too, and we’d love to hear from you.\n\n👉 [b][url=https://discord.gg/H22BtcrTEg]Join the No Asteroids Discord[/url][/b]\n\nThanks again for being here!\n\n[b]Unruled Games Team[/b]",
+    "feedlabel": "Community Announcements",
+    "date": 1795021917,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1847323374_1795022619_0",
+     "mod_require_rereview"
+    ]
+   },
+   {
+    "gid": "1849458702682958",
+    "title": "25,000 wishlists! Thank you so much for your support!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702682958",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Hi everyone,\n\nNo Asteroids has reached 25,000 wishlists. Thank you for adding the game and sharing it with your friends!\n\nThank you also to everyone playing the demo and sending feedback. Your bug reports help us get the game ready for release.\n\n[img]https://clan.fastly.steamstatic.com/images/46669689/3cebfe913315cfac6981f3296e9bdceef2ed9f49.gif[/img]\n\nThe full game comes out on [b]November 24[/b]. If you want to try it before then, the free demo is available now on [url=https://store.steampowered.com/app/5527800/No_Asteroids/]Steam[/url].",
+    "feedlabel": "Community Announcements",
+    "date": 1794651646,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1849192144183924",
+    "title": "The No Asteroids demo now supports controllers",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144183924",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "Grab a controller and take a shift on the asteroid. You can swing your pickaxe with the right trigger, then head back to the ship and use the right stick to sell your haul at the trade terminal.\n\nOpen the gamepad settings to adjust stick sensitivity, invert the vertical look axis, or toggle rumble.\n\nWe’d love to hear how your first shift feels. Which controller did you use? If a button prompt was confusing or you reached for the mouse, tell us where it happened.",
+    "feedlabel": "Community Announcements",
+    "date": 1794505359,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   },
+   {
+    "gid": "1848664643360661",
+    "title": "The No Asteroids demo is out now",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643360661",
+    "is_external_url": true,
+    "author": "Unruled Games",
+    "contents": "[b]The free No Asteroids demo is available now![/b]\n\nFive million cubic metres of asteroid are heading for Earth. You have a pickaxe, a spaceship, and a job to do.\n\nPlay the first 15 days: mine the asteroid, sell what you bring back, upgrade your equipment, and explore your ship between shifts. Your save carries over to the full game on the same computer.\n\nThe demo is available for Windows and Apple Silicon Macs. Download it from the Steam store page:\n\nhttps://store.steampowered.com/app/5527800/No_Asteroids/\n\n[b]The full game launches November 24.[/b] Add No Asteroids to your wishlist if you would like to keep going.\n\nI would love to hear how your first shifts go. Leave your feedback or report a bug in the Steam discussions — thank you for playing!",
+    "feedlabel": "Community Announcements",
+    "date": 1794333722,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5527800
+   }
+  ],
+  "count": 26
+ }
+}
