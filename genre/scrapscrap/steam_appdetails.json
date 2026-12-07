@@ -1,0 +1,349 @@
+{
+ "5279840": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "SCRAPSCRAP",
+   "steam_appid": 5279840,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >Die Menschen haben den Planeten vor langer Zeit verlassen und ihre Müllberge zurückgelassen. Ein einsamer Roboter wird eingeschaltet – mit einer einzigen Aufgabe: alles aufzuräumen.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>ZERTRÜMMERE DEN SCHROTT</strong><br>Ausgebrannte Autos, rostige Panzer, alte Herde, tote Computer, Fernseher, die nie wieder angehen werden. Alles läuft mit echter Physik, und alles geht kaputt.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>BAU DEINEN MÜLLTURM</strong><br>Füttere die Presse mit Schrott, verdichte ihn zu Müllblöcken und staple sie auf der Energiepresse. Jeder Block lässt deinen Turm wachsen und bringt dir Materialien für Upgrades. Je höher er wird, desto sauberer die Welt unter ihm.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>RÜSTE ALLES AUF</strong><br>Von Tragekapazität und Abrisskraft bis hin zu Wellen purer kinetischer Energie, der Steuerung eines schweren Schrottplatz-Magneten und dem Aufbau einer ganzen Armee von Schrott-Robotern. In SCRAPSCRAP warten über 100 Upgrades darauf, gefunden und freigeschaltet zu werden.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>SPIEL ALLEIN ODER MIT FREUNDEN</strong></p><p class=\"bb_paragraph\" >Spiel allein oder lade bis zu zwei Freunde ein, um den Planeten gemeinsam im Online-Koop aufzuräumen.</p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Die Menschen haben den Planeten vor langer Zeit verlassen und ihre Müllberge zurückgelassen. Ein einsamer Roboter wird eingeschaltet – mit einer einzigen Aufgabe: alles aufzuräumen.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>ZERTRÜMMERE DEN SCHROTT</strong><br>Ausgebrannte Autos, rostige Panzer, alte Herde, tote Computer, Fernseher, die nie wieder angehen werden. Alles läuft mit echter Physik, und alles geht kaputt.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>BAU DEINEN MÜLLTURM</strong><br>Füttere die Presse mit Schrott, verdichte ihn zu Müllblöcken und staple sie auf der Energiepresse. Jeder Block lässt deinen Turm wachsen und bringt dir Materialien für Upgrades. Je höher er wird, desto sauberer die Welt unter ihm.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>RÜSTE ALLES AUF</strong><br>Von Tragekapazität und Abrisskraft bis hin zu Wellen purer kinetischer Energie, der Steuerung eines schweren Schrottplatz-Magneten und dem Aufbau einer ganzen Armee von Schrott-Robotern. In SCRAPSCRAP warten über 100 Upgrades darauf, gefunden und freigeschaltet zu werden.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>SPIEL ALLEIN ODER MIT FREUNDEN</strong></p><p class=\"bb_paragraph\" >Spiel allein oder lade bis zu zwei Freunde ein, um den Planeten gemeinsam im Online-Koop aufzuräumen.</p>",
+   "short_description": "Du bist ein Roboter, der zurückblieb, um den Müll der Menschheit zu beseitigen. Zerlege ihn Stück für Stück und recycle ihn zu Werkzeugen, Upgrades und einer Crew von Helfer-Bots. Staple den Müll und rette den Planeten in diesem physikbasierten Incremental-Spiel. Allein oder mit bis zu 2 Freunden.",
+   "supported_languages": "Englisch, Französisch, Spanisch – Spanien, Brasilianisches Portugiesisch, Deutsch, Japanisch, Koreanisch, Chinesisch (vereinfacht), Russisch",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796264987",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796264987",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_184x69.jpg?t=1796264987",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li>Setzt 64-Bit-Prozessor und -Betriebssystem voraus<br></li><li><strong>Betriebssystem:</strong> Windows 10 64-Bit<br></li><li><strong>Prozessor:</strong> CPU mit 6 Kernen / 12 Threads, Intel Core i5-10400 oder AMD Ryzen 5 3600<br></li><li><strong>Arbeitsspeicher:</strong> 8 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GeForce GTX 1660 oder AMD Radeon RX 5600 XT (6 GB VRAM)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz</li></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"><li>Setzt 64-Bit-Prozessor und -Betriebssystem voraus<br></li><li><strong>Betriebssystem:</strong> Windows 10/11 64-Bit<br></li><li><strong>Prozessor:</strong> CPU mit 8 Kernen / 16 Threads, Intel Core i7-12700 oder AMD Ryzen 7 5800X<br></li><li><strong>Arbeitsspeicher:</strong> 16 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GeForce RTX 3060 oder AMD Radeon RX 6700 XT (8 GB VRAM)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> macOS 12 Monterey oder neuer<br></li><li><strong>Prozessor:</strong> Apple M1 oder Intel Core i5 (8. Gen.)<br></li><li><strong>Arbeitsspeicher:</strong> 8 GB RAM<br></li><li><strong>Grafik:</strong> Apple M1 GPU oder Intel Iris Plus / AMD Radeon Pro 555X (Metal)<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz</li></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> macOS 13 Ventura oder neuer<br></li><li><strong>Prozessor:</strong> Apple M1 Pro / M2 Pro oder Intel Core i7 (9. Gen.)<br></li><li><strong>Arbeitsspeicher:</strong> 16 GB RAM<br></li><li><strong>Grafik:</strong> Apple M1 Pro / M2 Pro GPU oder AMD Radeon Pro 5500M (Metal)<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> Ubuntu 22.04 64-Bit oder vergleichbar<br></li><li><strong>Prozessor:</strong> CPU mit 6 Kernen / 12 Threads, Intel Core i5-10400 oder AMD Ryzen 5 3600<br></li><li><strong>Arbeitsspeicher:</strong> 8 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GeForce GTX 1660 oder AMD Radeon RX 5600 XT (6 GB VRAM), Vulkan 1.2<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz<br></li><li><strong>Zusätzliche Anmerkungen:</strong> Erfordert aktuelle Vulkan-Treiber (Mesa 23+ oder NVIDIA 535+). Die Anzahl der CPU-Kerne hat großen Einfluss auf die Leistung.</li></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> Ubuntu 22.04 64-Bit oder vergleichbar<br></li><li><strong>Prozessor:</strong> CPU mit 8 Kernen / 16 Threads, Intel Core i7-12700 oder AMD Ryzen 7 5800X<br></li><li><strong>Arbeitsspeicher:</strong> 16 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GeForce RTX 3060 oder AMD Radeon RX 6700 XT (8 GB VRAM), Vulkan 1.2<br></li><li><strong>Speicherplatz:</strong> 4 GB verfügbarer Speicherplatz<br></li><li><strong>Zusätzliche Anmerkungen:</strong> Erfordert aktuelle Vulkan-Treiber (Mesa 23+ oder NVIDIA 535+).</li></ul>"
+   },
+   "developers": [
+    "Maison Bap"
+   ],
+   "publishers": [
+    "Maison Bap"
+   ],
+   "price_overview": {
+    "currency": "EUR",
+    "initial": 779,
+    "final": 623,
+    "discount_percent": 20,
+    "initial_formatted": "7,79€",
+    "final_formatted": "6,23€"
+   },
+   "packages": [
+    1825524
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "SCRAPSCRAP kaufen",
+     "description": "",
+     "selection_text": "Kaufoption auswählen",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1825524,
+       "percent_savings_text": "-20% ",
+       "percent_savings": 0,
+       "option_text": "SCRAPSCRAP - <span class=\"discount_original_price\">7,79€</span> 6,23€",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 623
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+   },
+   "categories": [
+    {
+     "id": 1,
+     "description": "Mehrspieler"
+    },
+    {
+     "id": 9,
+     "description": "Koop"
+    },
+    {
+     "id": 38,
+     "description": "Online-Koop"
+    },
+    {
+     "id": 22,
+     "description": "Steam-Errungenschaften"
+    },
+    {
+     "id": 28,
+     "description": "Volle Controllerunterstützung"
+    },
+    {
+     "id": 64,
+     "description": "Anpassbare Textgröße"
+    },
+    {
+     "id": 67,
+     "description": "Kamerakomfort"
+    },
+    {
+     "id": 68,
+     "description": "Benutzerdefinierte Lautstärkeregelung"
+    },
+    {
+     "id": 78,
+     "description": "Einstellbarer Schwierigkeitsgrad"
+    },
+    {
+     "id": 74,
+     "description": "Spielbar ohne zeitgesteuerte Eingabe"
+    },
+    {
+     "id": 79,
+     "description": "Jederzeit speichern"
+    },
+    {
+     "id": 69,
+     "description": "Stereo-Sound"
+    },
+    {
+     "id": 70,
+     "description": "Surround-Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Familienbibliothek"
+    }
+   ],
+   "genres": [
+    {
+     "id": "28",
+     "description": "Simulationen"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/64ec5a3e424ecee539b353b65be3254f3eba7a65/ss_64ec5a3e424ecee539b353b65be3254f3eba7a65.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/64ec5a3e424ecee539b353b65be3254f3eba7a65/ss_64ec5a3e424ecee539b353b65be3254f3eba7a65.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/13877760ac23af89b0ba591a576bf407a0a8fa40/ss_13877760ac23af89b0ba591a576bf407a0a8fa40.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/13877760ac23af89b0ba591a576bf407a0a8fa40/ss_13877760ac23af89b0ba591a576bf407a0a8fa40.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/b03d7b4e83969201e1d65310f6a87ade75b35c1e/ss_b03d7b4e83969201e1d65310f6a87ade75b35c1e.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/b03d7b4e83969201e1d65310f6a87ade75b35c1e/ss_b03d7b4e83969201e1d65310f6a87ade75b35c1e.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/4f60b565a28aa05fea77e827d61bf6b02be15f28/ss_4f60b565a28aa05fea77e827d61bf6b02be15f28.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/4f60b565a28aa05fea77e827d61bf6b02be15f28/ss_4f60b565a28aa05fea77e827d61bf6b02be15f28.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/d61ee477662492a4fc1fb4511319cb76a3055915/ss_d61ee477662492a4fc1fb4511319cb76a3055915.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/d61ee477662492a4fc1fb4511319cb76a3055915/ss_d61ee477662492a4fc1fb4511319cb76a3055915.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/37cfde7aa67f39df03f32d8bfb766043f5b07e4d/ss_37cfde7aa67f39df03f32d8bfb766043f5b07e4d.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/37cfde7aa67f39df03f32d8bfb766043f5b07e4d/ss_37cfde7aa67f39df03f32d8bfb766043f5b07e4d.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/38b01052107ef91c4b64cb38b0852f7b120434a8/ss_38b01052107ef91c4b64cb38b0852f7b120434a8.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/38b01052107ef91c4b64cb38b0852f7b120434a8/ss_38b01052107ef91c4b64cb38b0852f7b120434a8.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/cb38eca0223278f4f726f24d293da7be622fbb37/ss_cb38eca0223278f4f726f24d293da7be622fbb37.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/cb38eca0223278f4f726f24d293da7be622fbb37/ss_cb38eca0223278f4f726f24d293da7be622fbb37.1920x1080.jpg?t=1796264987"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/9be984c67dc9ae6c9550317c35fc78066751b52f/ss_9be984c67dc9ae6c9550317c35fc78066751b52f.600x338.jpg?t=1796264987",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/9be984c67dc9ae6c9550317c35fc78066751b52f/ss_9be984c67dc9ae6c9550317c35fc78066751b52f.1920x1080.jpg?t=1796264987"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257499976,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257499976/72e1b08a6a8003e2bb2bf1cd16763f27dbcf713a/movie_600x337.jpg?t=1794372899",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5279840/1112497070/8541c4166f218daff859ea871b07f6c90d4fadc1/1794372232/dash_av1.mpd?t=1794372899",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5279840/1112497070/8541c4166f218daff859ea871b07f6c90d4fadc1/1794372232/dash_h264.mpd?t=1794372899",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5279840/1112497070/8541c4166f218daff859ea871b07f6c90d4fadc1/1794372232/hls_264_master.m3u8?t=1794372899",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 3459
+   },
+   "achievements": {
+    "total": 14,
+    "highlighted": [
+     {
+      "icon": "af825354fa3190661a738949a3cbaff8957f8851.jpg",
+      "localized_name": "Signal gesendet",
+      "archived": 0,
+      "hidden": 1,
+      "name": "Signal gesendet",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/af825354fa3190661a738949a3cbaff8957f8851.jpg"
+     },
+     {
+      "icon": "d2bf0122e434c159aedf928a5063da6e8d4f1458.jpg",
+      "localized_name": "Glänzendes Ding",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Glänzendes Ding",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/d2bf0122e434c159aedf928a5063da6e8d4f1458.jpg"
+     },
+     {
+      "icon": "0be59f22c3f3389b36d564d106cee591d19dcecc.jpg",
+      "localized_name": "Sammelwütig",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Sammelwütig",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/0be59f22c3f3389b36d564d106cee591d19dcecc.jpg"
+     },
+     {
+      "icon": "c442105e989df08d71065a67baf70d25bc36c516.jpg",
+      "localized_name": "Neustart",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Neustart",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/c442105e989df08d71065a67baf70d25bc36c516.jpg"
+     },
+     {
+      "icon": "4e73ad21cd9a7bde1fb8acd37742c8b7b01f9632.jpg",
+      "localized_name": "Roboterflüsterer",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Roboterflüsterer",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/4e73ad21cd9a7bde1fb8acd37742c8b7b01f9632.jpg"
+     },
+     {
+      "icon": "da9ce334b0575bab8869e09ba18933303bb8060e.jpg",
+      "localized_name": "10 verschrottet",
+      "archived": 0,
+      "hidden": 0,
+      "name": "10 verschrottet",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/da9ce334b0575bab8869e09ba18933303bb8060e.jpg"
+     },
+     {
+      "icon": "7317ec81821d5523a1e0ad9fae4349cee4305e4b.jpg",
+      "localized_name": "100 verschrottet",
+      "archived": 0,
+      "hidden": 0,
+      "name": "100 verschrottet",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/7317ec81821d5523a1e0ad9fae4349cee4305e4b.jpg"
+     },
+     {
+      "icon": "274c34ed29e52f03608aff257c7e6eea5fe2ff16.jpg",
+      "localized_name": "Müllhalden-Legende",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Müllhalden-Legende",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/274c34ed29e52f03608aff257c7e6eea5fe2ff16.jpg"
+     },
+     {
+      "icon": "56cf528856668d9e3c0154e78dea89ae15de9451.jpg",
+      "localized_name": "Aufgerüstet",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Aufgerüstet",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/56cf528856668d9e3c0154e78dea89ae15de9451.jpg"
+     },
+     {
+      "icon": "36100dd8e5f5b9f0316525b678b8b8b059332bea.jpg",
+      "localized_name": "Voll ausgestattet",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Voll ausgestattet",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5279840/36100dd8e5f5b9f0316525b678b8b8b059332bea.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "1. Dez. 2026"
+   },
+   "support_info": {
+    "url": "https://discord.com/invite/B4H3SsmpH4",
+    "email": "scrap@bapbap.gg"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5279840?t=1796264987",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/38b313d9064f371221b12333763b9243879326af/page_bg_raw.jpg?t=1796264987",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

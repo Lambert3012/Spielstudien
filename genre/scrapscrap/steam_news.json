@@ -1,0 +1,37 @@
+{
+ "appnews": {
+  "appid": 5279840,
+  "newsitems": [
+   {
+    "gid": "1851095567566333",
+    "title": "Launch and Hotfix 1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566333",
+    "is_external_url": true,
+    "author": "Boccato",
+    "contents": "[p]Hey everyone![/p][p]Thank you so much for such a great reception on our launch day![/p][p]Everything has been pretty smooth so far! We wanted to do a brief patch to quickly respond to some immediate feedback![/p][p]Main topic, [b]minigame/puzzle[/b] adjustments:[/p][p]We have added two additional gameplay settings:[/p][list][*][p]No battery loss while doing puzzles: for players who want to do the puzzles but without the pressure of losing battery[/p][/*][*][p]Auto Puzzle: Press E and it will charge it for 5 seconds to solve the puzzle, for players who want to skip a puzzle[/p][/*][/list][p]- We now hide pieces of scrap and trash cubes on the floor when interacting with a puzzle; pieces of trash will still be shown, so you still need to scrap around a puzzle to interact with it[/p][p]- Some of our UI used to overlap with puzzles depending on the size, this was fixed[/p][p]- Made the arcade shooter puzzle slightly easier[/p][p][/p][p]In other tweaks:[/p][p]- Fixed a bug where using the battery gameplay setting would cause players to no be able to use the Teleport skill[/p][p]- Changed the crane icon on the compass[/p][p][/p][p]That's it for now, we'll keep an eye on any additional changes and tweaks needed![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1796169530,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5279840,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1849827110447013",
+    "title": "25000 wishlists and a development update",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447013",
+    "is_external_url": true,
+    "author": "Boccato",
+    "contents": "[p][b]SCRAPSCRAP recently reached 25000 wishlists![/b] [/p][p]We opened our Steam page with just three weeks before launch; with so little time to get the word out, we were a bit nervous about how it would go[/p][p]We're very grateful for the interest in SCRAPSCRAP in such a short time so we decided to push through and add in one big feature[/p][p][/p][p][b]Co-op is coming at launch[/b][/p][p]Our plan was to launch as a single-player game and add multiplayer in a later update, however, we managed to get it ready in time, so co-op will be in on day one! You'll be able to clean up the planet with up to 3 players[/p][p][/p][p][b]We're looking for more playtesters[/b][/p][p]Before launch, we'd love a few more people to help us catch any last-minute surprises[/p][p]Bonus points if you play in a language other than english![/p][p][/p][p]If you're interested in playtesting, join our Discord for next steps[/p][p][url=\"https://discord.com/invite/B4H3SsmpH4\"]https://discord.com/invite/B4H3SsmpH4[/url][/p][p][/p][p][b]For content creators[/b][/p][p]If you're interested in getting a key, you can join our Discord and send us a DM, or email us at scrap@bapbap.gg[/p][p]Please make sure we can verify that you own the channel, for example by emailing us from the address listed on it[/p][p][/p][p]See you on December 1![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1795539656,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5279840
+   }
+  ],
+  "count": 2
+ }
+}
