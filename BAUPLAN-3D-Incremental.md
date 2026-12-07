@@ -1,0 +1,74 @@
+# Bauplan: 3D-Koop-Incremental mit Monument-Ziel
+
+Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein eigenes Spiel baut, füllt die Platzhalter mit eigenem Thema, eigenen Figuren und eigener Kunst. Ziel ist Qualität auf dem Niveau des Vorbilds, nicht eine Kopie.
+
+## 1. Fundament (vor jeder Zeile Code entscheiden)
+
+| Frage | Vorbild | Eigenes Spiel |
+|---|---|---|
+| **Was ist das eine große, sichtbare Ziel?** | Pyramide, 23.426 Steine, 65 m | ______ (muss in der Welt stehen und wachsen) |
+| Grundeinheit, die man setzt | Ziegel | ______ |
+| Rohstoff → Einheit | Lehm → Form → trocknen | ______ (2–3 Handgriffe) |
+| Wertstufen der Einheit | normal → poliert → glasiert → Gold → graviert | ______ (4–5 Stufen, je ×2–×6) |
+| Zweite Rohstoffkette (Mitte) | Goldsplitter | ______ |
+| Helfer-Figuren | Shabti | ______ (Sammelfiguren mit Werten + Merkmalen) |
+| Dauerhafte Multiplikatoren | Monumente, gebaut aus Einheiten | ______ |
+| Zeitfenster-Ereignis | Nil-Händler | ______ |
+| Pointe am Ende | Aliens | ______ (Titel als Frage, Ende als Antwort) |
+
+## 2. Systeme in Bau-Reihenfolge (Vertical Slice zuerst)
+
+1. **Handschleife** (Tag 1 spielbar): Rohstoff holen, verarbeiten, Wartezeit, Einheit nehmen, tragen, setzen, Münzen. HUD-Fortschrittszeile + Geld. Geist-Vorschau + „+N“-Zahl + Klang.
+2. **Ziel-Gitter:** Lagen mit Zellen, nächste Lage öffnet erst, wenn die aktuelle voll ist; Außenring markieren; Lagenwert steigt. Formel Zellen je Lage festlegen (Vorbild: (53−2·L)²).
+3. **Körper:** 2 Werte (Stärke = Traglast, Tempo = Laufen), Training als Timing-/Tipp-Minispiel mit Combo, Level-Deckel ankündigen.
+4. **Upgrades am Objekt + Basar:** persönlich vs. Team getrennt; gesperrte Karten mit Abstand; Taste U am Gebäude.
+5. **Baumenü (Hammer):** Kategorien + Suche, Karten, Teamkasse, Feed mit Name + Betrag, 60 s volle Rückgabe, danach 50 %.
+6. **Halbautomaten:** je Handgriff eine Maschine (Füllen, Trocknen, Leeren, Tragen).
+7. **Helfer-Figuren:** Markt, 4 Werte, Job-Gewichtung (Tabelle wie in `pyramids/02-systeme.md` §8), Merkmal-Gegenpaare, Arbeitsposten mit Radius, Kopfschild „TÄTIGKEIT 62 m“, sagen was sie blockiert.
+8. **Logistik:** Band (Stück, Rampe, Zusammenführer, Verteiler, Sortierer, Stapler), Karren, Lager, Wurfmaschine(n), eine lustige Methode (Schleuder).
+9. **Energie:** Quellen mit Last, Verbraucher mit Last je Drehzahl, Überlast = langsamer statt kaputt.
+10. **Wertstufen-Gebäude** und zweite Rohstoffkette mit Schwellen-Belohnung (Weißglut).
+11. **Monumente** aus Einheiten, Materialfaktor des Segens, Beten/Besetzen als Verstärker.
+12. **Zeitfenster-Händler** mit Waren-Bezahlung, Segen, exklusiven Figuren.
+13. **Komfort-/Humor-Systeme:** Umweltreibung (Hitze), Getränke mit Nebenwirkung, Sprachzeilen, Witz-Gegenstände.
+14. **Finale:** Krönung → Wertung mit Rohpunkten + Faktoren → Rang → persönlicher Abspann → Pointe → Aufräumauftrag → Weltkarte → New Game+ mit größerem Ziel und allem frei.
+15. **Koop:** Host/Mitglied/Gast, Chat, TAB-Liste, Topverdiener-Ehrung, Awards.
+
+## 3. Zahlen-Startwerte (Vorbild als Kalibrierung)
+
+| Größe | Vorbild | Faustregel |
+|---|---|---|
+| Ziel-Einheiten | 23.426 (Classic), 105.995 (NG+) | NG+ ≈ 4,5× |
+| Lagen | 26 / 43 | ~47 % der Einheiten in den unteren 20 % der Lagen |
+| Erste Belohnung | 2 Münzen nach < 60 s | erstes Upgrade nach 10–30 Einheiten |
+| Freischaltdichte | alle 50–100 Einheiten bis 600, dann alle 500–1.000 | an Lagengrenzen koppeln |
+| Preisfaktor je Exemplar | 1,05–1,5 (Spaß-Objekte bis 2,0) | Limit pro Gebäude 16 |
+| Wertstufen | ×1, ×2, ×5, ×30 | letzte Stufe ≥ 10× der vorletzten |
+| Monument-Segen | normal +12–25 %, Topmaterial ×11 | Material des Monuments = Fabrikstand |
+| Ereignis-Takt | Goldstein alle 150–300 s, 90 s Zeit | erst ab ~1 % Fortschritt |
+| Händler-Fenster | ~6–10 min Liegezeit, 3–5 Karten | Bezahlung teils in Waren |
+| Laufzeit | 4–10 h Classic, 11–15 h NG+ | Zeitbonus-Faktor für schnelle Läufe |
+| Wertungsfaktoren | ×2 / ×1,5 / ×1,15 / ×1,15 / ×1,1 | Faktoren widersprechen sich teilweise (Tempo vs. Handarbeit) |
+
+## 4. Pflicht-Qualitätsmerkmale (Checkliste vor Release)
+
+- [ ] Das Ziel ist von fast überall in der Welt sichtbar und wächst sichtbar.
+- [ ] Fortschrittszeile oben Mitte: Lage X von N · gesetzt/Lagengröße · Wert pro Einheit · Höhe.
+- [ ] Jede Handlung: Bild + Zahl + Ton am Ort; große Ereignisse: Banner + Feed.
+- [ ] Jede Maschine hat ein bewegtes Teil und einen Dashboard-Tooltip mit Durchsatz und „[U] (n bezahlbar)“.
+- [ ] Jede Fehlermeldung nennt die Lösung.
+- [ ] Gesperrtes ist sichtbar mit Abstand in Zahlen.
+- [ ] Jede Automatisierung ersetzt einen Handgriff, den der Spieler vorher selbst gemacht hat.
+- [ ] Mindestens drei verschiedene, körperlich-lustige Wege, eine Einheit ans Ziel zu bringen.
+- [ ] Helfer haben Namen, Persönlichkeit, Stimmen, Witzzeile im Abspann.
+- [ ] Mittelphase-Tal entschärft (neue Wertstufe oder Ereignis genau dort, wo das Tempo einbricht).
+- [ ] Ende mit Abspann, Rang, Pointe; danach NG+ mit Rangliste.
+- [ ] Belohnungsklang variiert und dämpft sich bei hoher Frequenz.
+- [ ] Gast-Rechte, Rückgabefrist und Sammelbehälter von Anfang an.
+- [ ] Läuft auf schwacher Hardware (Stil statt Polygone).
+
+## 5. Übertragung auf andere Themen (Ideen, alle eigenständig)
+- **Leuchtturm/Turm** aus Steinen an einer Steilküste (Wertstufen: Bruchstein → behauen → Marmor → Kristall).
+- **Riesiges Schiff** in einer Werft (Planken → geteert → Kupferbeschlag → Gold).
+- **Staudamm** in einem Bergtal, **Kathedrale**, **Weltraumaufzug**, **Riesenstatue**.
+- Bei Kieselwerk: siehe `transfer/kieselwerk.md`.

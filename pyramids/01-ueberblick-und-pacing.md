@@ -1,0 +1,66 @@
+# 01 – Überblick, Kernschleife, Pacing
+
+## Steckbrief
+
+| | |
+|---|---|
+| Titel | How They Built the Pyramids |
+| Studio | Pattez Games (Indie, Türkei; Teeküchen-Humor „Çay“ kommt daher) |
+| Release | 13. Nov. 2026, Steam, 5,79 € |
+| Genre | Ego-Perspektive, Koop-Aufbau-Incremental mit Fabrik-Teil (1–8 Spieler, Grand bis 16) |
+| Technik | niedrige Anforderungen (GTX 960, 4 GB RAM, 2 GB) – Stil statt Technik |
+| Länge | Classic 4–10 h (Profis < 8 h solo), Grand 11–15 h; 61 % aller Käufer bauen fertig |
+| Updates | 0.42 (2 Tage nach Release: Grand Pyramid, Chat, Sortierer, Gamepad) → 0.42.1 (Gäste-Rolle gegen Griefing) → 0.43 (Architect's Table) → 0.44 (Stacker, Händler-Upgrades, DLC kosmetisch) |
+
+**Ein Satz:** Ein einziges, riesiges, immer sichtbares Ziel (23.426 Steine) wird Stein für Stein mit den eigenen Händen gebaut, und alles andere im Spiel existiert nur, damit der nächste Stein schneller, wertvoller oder lustiger dort landet.
+
+## Warum es als neuer Maßstab gilt (aus 9 Videos, ~20 h Material)
+
+1. **Das Ziel ist ein Bauwerk, kein Zähler.** Der Fortschritt steht als 65-m-Pyramide in der Welt. Jede Zahl im HUD bezieht sich auf dieses Bauwerk (Schicht X von 26, Steine dieser Schicht, Höhe).
+2. **Jede Automatisierung ersetzt einen Handgriff, den man vorher selbst gemacht hat.** Schöpfen → Trichter, Formen leeren → Kiste/Greifer, Tragen → Band/Karren, Setzen → Tauben. Man versteht jede Maschine sofort.
+3. **Körperlichkeit und Slapstick.** Werfen, Schleudern, Palmenschleuder, Tribok, Peitsche, Conga, Ohnmacht in der Sonne. Streamer lachen in jeder Minute.
+4. **Endlich ein Ende.** Klares Finale mit Kino-Abspann, Rang, Weltkarte und einer Pointe (Aliens). Danach New Game+ als Optimierungsspiel mit Rangliste.
+5. **Koop ohne Zwang.** Jeder findet eine Rolle (Bauen, Fabrik, Tee, Trainer). Teamkasse + Feed mit Namen machen jede Tat sichtbar.
+6. **Tiefe hinter Charme.** Hinter dem Cartoon-Look stecken Wellen-Last, Verhältnisse, Prestige-Faktoren – Stoff für Guides und Speedruns.
+
+## Kernschleifen (drei Zeitebenen)
+
+| Ebene | Dauer | Schleife |
+|---|---|---|
+| Sekunde | 5–30 s | Lehm schöpfen → Form füllen → warten/trainieren → Steine nehmen → tragen → setzen (+Münzen fliegen) |
+| Minute | 2–10 min | Geld sammeln → Basar-Karte/Gebäude kaufen → Engpass lösen → nächster Engpass wird sichtbar |
+| Stunde | 30–90 min | Schicht fertig → Freischaltung (Gebäude, Shop, Monument) → neue Wertstufe (poliert → glasiert → Gold → graviert) |
+| Lauf | 4–15 h | Pyramide fertig → Wertung/Rang → Grand (alles frei, Optimierung, Rangliste) |
+
+## Phasen eines Classic-Laufs (aus Trymacs Folge 1+2, Frame-Kopfzeilen)
+
+| Videozeit | Steine gesetzt | Phase | Was passiert |
+|---|---|---|---|
+| 0–3 min | 0–10 | **Hände** | Tutorial-Liste „Dein erster Ziegel“, Bodenpfeile, erster Stein = 2 Münzen, erstes Training |
+| 3–15 min | 10–400 | **Formen** | Basar, Vierer-Formen, Fächer, Eimer; erster Goldstein (ab 200), erster Shabti |
+| 15–35 min | 400–3.000 | **Helfer** | Shabti am Arbeitsposten, Lehmtrichter, Lagerhaus, Bänder, Karren; Schicht 1 fertig |
+| 35–60 min | 3.000–5.300 | **Bänder** | Wasserräder, Wellen, Veredeln (Polieren, Glasur), Monumente Obelisk/Anubis |
+| 60–110 min | 5.000–10.000 | **Gold** | Tiegel (frei ab 5.002), Sieb, Sphinx, Wiege (9.236), Händler am Nil |
+| 110–170 min | 10.000–23.426 | **Endspurt** | Presse, goldene Monumente, Tribok/Tauben; die oberen Schichten fliegen nur so hin (letzte 10 Schichten = 4 % der Steine) |
+| Ende | 23.426 | **Finale** | Schlussstein, Abspann, Mutterschiff, Weltkarte, Grand frei |
+
+Gemessene Kurve (Trymacs, 2 Spieler, Spielzeit laut Abspann 7 h 8 min, Video geschnitten):
+
+| Video | 2:30 | 7:00 | 13:00 | 19:10 | 26:00 | 33:00 | 47:30 | 55:00 | F2 5:00 | 18:00 | 31:40 | 53:00 | 61:30 | ~68:00 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Steine | 3 | 88 | 407 | 680 | 1.464 | 2.893 | 4.927 | 5.284 | 5.988 | 6.224 | 7.032 | 10.791 | 16.022 | 23.426 |
+
+**Form der Kurve:** schnell (Freude) → zäh um 5.000–7.000 (Umbau auf Gold/Fabrik, „das Tal“) → explosiv am Ende (Goldfabrik + kleine obere Schichten). Das Tal ist die Stelle mit den meisten Beschwerden in den Videos; der Grand-Modus entschärft sie, indem dort alles von Anfang an frei ist.
+
+## Freischaltungen nach gesetzten Steinen (Classic)
+
+60 Vierer-Form · 100 Laufband/Peitsche · 120 Extra Hands · 150 Kiste, Rampe, Sonnensegel · 200 Conga, **Goldstein-Event** · 250 Karren, Herd, Wasserkrug, Katze · 300 Polierstein, Meißel, Kleiderschrank · 350 Bänder · 400 Trichter, Lehmhaufen, Arbeitsposten, Gong, Sänfte, Liege · 500 Lagerhaus, Obelisk, Horn · 600 Gerüst, Verteiler/Zusammenführer · 800 Ofen, Schlittenaufzug, Palmenschleuder · 1.000 Katapult · 1.200 Tribok, Sortierer, Stapler · 1.500 Schlammrad, Polierrad, Schreibtisch, Anubis · 2.000 Nil-Kai · 2.500 Wellen, Kurbel, Getriebe · 2.601 Glasurofen, Pavian · 2.800 Tretrad · 3.000 Tempel, Taubenschlag · 3.200 Greifer, Übersetzung · 3.500 Wasserrad · 3.600 Blasebalg · **5.002 Gold** (Sieb, Tiegel, Truhe) · 6.000 Sphinx, Presse, Bagger · 7.211 Topverdiener-Sphinx · 9.236 Wiege · 10.000 Koloss.
+
+Muster: **dicht am Anfang** (alle 50–100 Steine etwas Neues), dann alle ~500–1.000. Ungerade Schwellen (2.601, 5.002, 7.211, 9.236) sind Schichtgrenzen – Freischaltung fällt mit „Schicht fertig“-Banner zusammen.
+
+## Geldkurve
+
+- Erster Stein 1–2 Münzen, Gebäudepreise beginnen bei 12–60 → nach 10–30 Steinen das erste Upgrade.
+- Meilenstein-Boni (solo): 160 / 240 / 320 Münzen bei 100 / 250 / 450 Steinen – bezahlen den Start.
+- Preisfaktor je weiterem Exemplar 1,02 (Rampe) bis 2,0 (Katze); typisch 1,2–1,4. Monumente einmalig.
+- Einnahme-Multiplikatoren stapeln: Lagenwert (1→10) × Sorte (1/2/5/30) × Sphinx (bis ×3,3) × Gravur (bis ×3). Ein Endspiel-Goldstein zahlt ~270–300 Münzen statt 2 → 150-facher Zuwachs, Spielergeld bis 11 Mio.

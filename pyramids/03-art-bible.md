@@ -1,0 +1,47 @@
+# 03 – Art Bible (Grafikstil zum Nachbauen)
+
+## Stil in einem Satz
+Weiche, leicht klobige Stylized-Formen mit sauberen, handgemalt wirkenden Texturen, warme Sandwelt mit kühlem Türkis als Gegenpol, und Gold als einzige wirklich leuchtende Farbe – Gold ist die Belohnung, also darf nur Gold glänzen.
+
+## Palette (gemessen per k-Means aus den Frames, `frames/`)
+
+| Rolle | Hex | Wo |
+|---|---|---|
+| Sand hell | `#d7c082` / `#decb8e` | Boden, Pyramidenflächen in Sonne |
+| Sand mittel | `#ba986c` / `#c3a860` | Lehmziegel, Dünen |
+| Lehm dunkel | `#906848` / `#764f37` | Schlamm, Formen, Holz |
+| Schattenbraun | `#462e1b` / `#3b2e2a` | Fugen, Schatten, Panel-Rahmen |
+| Himmel/Dunst | `#c4c3c2` / `#b6b7ae` | Horizont, Ferne (entsättigt, nie knallblau im Bildmittel) |
+| Gold satt | `#c29f21` / `#bd9d20` | Goldsteine, Lichtsäule |
+| Gold hell | `#e7d140` | Glanzlichter, „+Münzen“-Zahlen |
+| Türkis (geschätzt) | `#3fb6b0` | Nil, Glasurblöcke, Shabti-Akzente |
+| Ägyptisch Blau (geschätzt) | `#2c5d9a` | Töpfe, Shabti-Bemalung, Bandschienen |
+| UI-Papyrus | `#d7ba92` / `#dfc5a3` | HUD-Platten |
+| UI-Rand/Text | `#49311a` / `#543517` | Rahmen, Schrift |
+| Fenster-Hintergrund | `#352b1d` (abgedunkelt) | Menüs (Basar, Baupläne) |
+
+Verteilung im Bild: ~70 % Sand/Lehm-Töne, ~15 % helles Dunst-Grau, ~10 % Gold (Spätspiel bis 30 %), ~5 % Türkis/Blau. **Regel:** Je weiter das Spiel, desto mehr Gold im Bild – der Bildschirm selbst ist die Fortschrittsanzeige.
+
+## Formen
+- **Großblöcke statt Ziegel-Mikroebene:** Ein Pyramidenstein ist ein ~1,25-m-Würfel mit abgerundeten Kanten, Sprenkeln und flachen Rissen. Viele davon ergeben eine ruhige, große Fläche mit sichtbaren dunklen Fugen.
+- **Abgerundet, leicht übertrieben:** Palmen mit gebogenen Stämmen, Lehmhaufen als weiche Buckel, Kuppelöfen, dicke Holzbalken. Keine scharfen Kanten außer an Steinen.
+- **Figuren:** Spieler als einfache Stylized-Figur (Streamer: „sehen aus wie bei Roblox“), Fäustlings-Hände ohne Finger in Ego-Sicht. Shabti = bemalte Tonfiguren mit großen Cartoon-Augen, Material zeigt Stufe (Ton, Lapis, Gold).
+- **Maschinen aus Holz, Seil, Ton, Bronze:** jede Maschine hat ein bewegtes Teil (Rad, Kurbel, Pumpe, Wiege, Fächer) – die Fabrik ist nie still.
+
+## Material und Licht
+- Flache, warme Sonne von schräg oben, weiche Schatten, kräftiges Umgebungslicht aus dem Himmel → nirgends schwarze Ecken.
+- Leichter atmosphärischer Dunst in der Ferne (Dünen verblassen nach hellgrau); Horizont bleibt ruhig.
+- **Gold ist das einzige stark spiegelnde Material**; gravierte Goldsteine bekommen zusätzlich leuchtende Fugen/Gravuren (Emission). Glasur: türkis, glatt, leicht glänzend. Poliert: heller, feiner.
+- Ofenglut orange, Tiegel weißglühend – Wärmeschwellen haben eine Farbe (Hitze 85 % = Weißglut).
+
+## Welt-Layout
+- Riesige leere Bauplatte (Grundriss 51 × 51 Steine) in der Mitte, Nil an einer Seite (Lehm, Wasserräder, Kai), Basar/Markt/Werkstätten am Rand.
+- Ferne: Dünen, Palmengruppen, Geier/Möwen am Himmel – wenig, aber lebendig.
+- Spieler bauen die Fabrik selbst um die Pyramide; die Welt wird dadurch von allein dicht.
+
+## Wiederverwendbare Regeln (Stil auf eigene Themen übertragen)
+1. Eine dominante Materialfamilie (hier Sand/Lehm) + eine kühle Gegenfarbe (Wasser) + eine einzige „Belohnungsfarbe“ (Gold).
+2. Fortschritt verändert die Farbe der Welt (Lehm → Türkis-Muster → Gold).
+3. Große ruhige Flächen mit klaren Fugen, Details an Rändern und Maschinen.
+4. Jedes Gerät hat Bewegung; jedes Endprodukt hat Glanz.
+5. Low-Spec freundlich: wenige Shader, Stil statt Polygone.

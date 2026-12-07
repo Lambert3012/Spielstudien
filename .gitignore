@@ -1,0 +1,4 @@
+pyramids/transkripte/
+*.png
+__pycache__/
+.venv/
