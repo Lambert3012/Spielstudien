@@ -35,8 +35,9 @@
 | Ziegelbasar | E am Stand | 2 Gruppen (Team / Persönlich), Karten: Icon, Name, Typ+Stufe, 1 Satz, Preis-Knopf; gesperrt: „Freigeschaltet bei 100 Ziegeln · 88/100“ |
 | Baupläne (Hammer) | B | links 11 Kategorien + Suche [F], rechts nummerierte Karten (Icon, Name, 1 Satz, „BAUEN 20“), unten Tasten „LMB bauen · R drehen · G abreißen“, Untertitel „paid from the team wallet“ |
 | Gebäude-Tooltip | anvisieren | Mini-Dashboard: Zustand (Hitze %, Füllstand), Durchsatz (/s), Bonus durch Crew mit Namen, Schwellen-Tipp („White-hot at 95 % saves 25 % gold“), Aktionen, „[U] Upgrades (1 bezahlbar)“ |
-| Upgrades je Gebäude | U | 2–5 Achsen mit Stufenpunkten und Preis |
-| Shabti-Markt | an Figur | Name, Material, Stufe, 4 Werte, Merkmale, Preis, „Neu würfeln“ |
+| Upgrades je Gebäude | U/F | Titel + „LEVEL 3/5 · paid from the team wallet“ + Kontostand; je Achse eine dunkle Karte: Stufenbalken, Erklärsatz, **Vorher → Nachher grün** („×1.5 → ×2.2“), Kaufknopf gold oder grau mit „Team wallet short (312 more)“; Fuß „Each stat levels up on its own · [F] or [Esc] closes“ (Bild `borg_2320_upgrade_presse`) |
+| Shabti-Profil | an Figur | Porträt, Name, „TON SCHABTI · IM ANGEBOT“, Zustandssatz („Auf der Theke …, voller Hoffnung.“), 4 Werte mit XP-Balken und Herkunft („trainiert an der Hantelbank“), Eigenschaften farbig, **„AM BESTEN IN: Pusten 83 % · Schüren 78 %“**, KAUFEN/SCHLIESSEN (Bild `trymacs1_1253_shabtiprofil`). Über den Köpfen am Markt: Name, Material + Preis, Merkmale grün/rot |
+| Bau-Modus (Hammer) | B, Karte wählen | Geist am Zielort (orange = Bauteil, grün = getragenes Gebäude), Bodenpfeile für Richtung, Leiste unten: Kategorie, Icon, Name, „90 each“, eine Zeile mit allen Tasten (LMB, R, Ctrl+R, Mausrad = Ebene, Q halten = entfernen) |
 | Händler | am Kai | Kopf „THE NILE TRADER · Auntie Meritamun · leaves in 6:10“, 3–5 Karten, Status „DELIVERING… 0/300 glazed · ACCEPTED by X“, Erklärsatz in einer Zeile |
 | Sortierer | F | 3 Ausgänge, je eine Regel |
 | Architect's Table | E | Live-Wertung Zeile für Zeile + Abstand zu jedem Faktor |
