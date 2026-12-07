@@ -1,0 +1,17 @@
+{
+  "_hinweis": "Prestige = Rohpunkte × Zeit × Golden Skin × Golden Tip × Platzierung (nur einer) × Mirror Finish. Rohpunkte: Stein 10/25/60/300 (Lehm/poliert/glasiert/Gold), Gravur 3 × Qualität, Ring 500 + 15/45/160 je Feld, Fries 120 je Feld, Frieze Master 250 je Stein, Zebra 2.500 je Schicht, Gilded Cap 7.500. Ränge Classic D 0 / C 300k / B 450k / A 700k / S 1,5 Mio (Grand × 4,52). Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["name", "typ", "bedingung", "faktor", "bonuspunkte"],
+  "faktoren": [
+    ["Hand-Made (Artisanal)", "Platzierung", ">=90 % Hand und Trolley", 1.15, 0],
+    ["Siege Engineering", "Platzierung", ">=25 % per Trebuchet", 1.1, 0],
+    ["The Shabti Did Everything", "Platzierung", ">=70 % Shabti", 1.05, 0],
+    ["Pigeon Post", "Platzierung", ">=15 % per Taube", 1.05, 0],
+    ["Golden Skin", "Bonus", "alle Außensteine Gold", 2.0, 100000],
+    ["Mirror Finish", "Bonus", "kein Lehmstein außen", 1.1, 40000],
+    ["Golden Tip", "Bonus", "oberste 5 Schichten Gold", 1.15, 40000],
+    ["Pharaoh's Rush", "Zeit", "Classic <=4 h, Grand <=18,1 h (4 Spieler; Zeit × (Spieler/4)^0,5)", 1.5, 0],
+    ["Brisk Dynasty", "Zeit", "Classic <=8 h, Grand <=36,2 h", 1.25, 0],
+    ["Right On Schedule", "Zeit", "Classic <=15 h, Grand <=67,9 h", 1.0, 0],
+    ["Took A Dynasty", "Zeit", "länger", 0.9, 0]
+  ]
+}

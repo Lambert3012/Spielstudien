@@ -1,0 +1,24 @@
+{
+  "_hinweis": "Alle 18 Steam-Erfolge mit Anteil der Besitzer (Steam-Statistik 07.12.2026; null = versteckt, kein Wert). Ergibt den Spieler-Trichter. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["name", "bedingung", "gruppe", "besitzer_prozent"],
+  "erfolge": [
+    ["Brick One", "ersten Stein in die Pyramide setzen", "Story", 99.4],
+    ["Brick by Brick", "1.000 Steine setzen", "Story", 83.1],
+    ["Touched by Ra", "ersten Goldstein setzen", "Story", 91.6],
+    ["Foundations", "erste Schicht fertigstellen", "Story", 87.0],
+    ["Ten Courses Up", "10 Schichten fertig", "Story", 64.3],
+    ["Above the Palms", "20 Schichten fertig", "Story", 61.7],
+    ["Capstone", "fertige Pyramide krönen", "Story", 61.2],
+    ["Now You Know", "mit der Crew die Erde verlassen (versteckt)", "Story", null],
+    ["Hired Help", "ersten Shabti anheuern", "Handel", 75.2],
+    ["Worth Its Weight", "goldenen Shabti besitzen (Markt oder Tausch)", "Handel", 53.4],
+    ["Down the Nile", "Geschäft mit dem Händler (Quay nötig)", "Handel", 51.8],
+    ["Scribe", "erste Gravur am Scribe's Bench", "Bauen", 47.5],
+    ["Steady Chisel", "perfekten Block (Qualität 100) von Hand gravieren", "Bauen", 18.2],
+    ["Blessed", "ein Monument errichten", "Bauen", 73.9],
+    ["Gold Fever", "Goldsplitter von Hand aufheben", "Bauen", 55.1],
+    ["Reed Highway", "100 Förderband-Felder", "Bauen", 77.9],
+    ["Spin Doctor", "Welle auf 32 rpm", "Bauen", 55.8],
+    ["Too Much Sun", "vor Hitze ohnmächtig werden (versteckt)", "Bauen", null]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_hinweis": "End-Awards je Disziplin (zusammen 15.001 Rohpunkte), jeweils an den besten Spieler. Disziplin-Spalte sinngemäß aus dem Namen abgeleitet, nur Punkte und Namen sind belegt. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["award", "punkte", "disziplin"],
+  "awards": [
+    ["Chief Architect", 2500, "meiste gesetzte Steine"],
+    ["Midas", 2500, "meiste Goldsteine"],
+    ["The Scribe", 2000, "meiste Gravuren"],
+    ["Mudslinger", 1500, "meister Lehm geschöpft"],
+    ["Middle Manager", 1500, "meiste Shabti angeheuert"],
+    ["Trebuchet Enthusiast", 1500, "meiste Steine per Trebuchet"],
+    ["Best Çaycı", 1500, "meiste servierte Teegläser"],
+    ["Bazaar Tycoon", 1000, "meiste Ausgaben im Basar"],
+    ["Trolley Captain", 1000, "meiste Steine per Trolley"],
+    ["Professional Napper", 1, "wenigste Steine"]
+  ]
+}

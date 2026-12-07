@@ -6,7 +6,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 
 | Ordner | Spiel | Stand |
 |---|---|---|
-| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | v0.44, 9 Videos (~20 h), 41 Frames, Steam-Guide, Patchnotes |
+| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | v0.44, 9 Videos (~20 h), 41 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.
@@ -19,6 +19,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
   03-art-bible.md               Palette (gemessen), Formen, Material, Licht, Layout
   04-ui-hud.md                  Layout, Fenster, Texte, Regeln
   05-feedback-audio-humor.md    Juice-Katalog, Audio, Humor, Onboarding, Meta, Schwächen
+  06-technik-steuerung-markt.md Minispiele, Steuerung, Technik, Markt/Trichter, Forum-Lehren
   daten/                        maschinenlesbare Tabellen (Bauteile, Werte)
   frames/                       Standbilder aus Videos (JPG), Protokoll in notizen/
   notizen/                      Bildprotokolle je Video

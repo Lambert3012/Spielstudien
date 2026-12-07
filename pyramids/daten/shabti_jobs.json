@@ -1,0 +1,16 @@
+{
+  "_hinweis": "Gewichtung der vier Shabti-Werte je Job in Prozent. Effizienz = 60 % + 4 % je Level; Sitzplatz-Abfall 1 / 0,6 / 0,4 / 0,3 / 0,25 / 0,2. Stufen: Clay 45 % (Lv 2-6), Faience 37 % (4-8), Lapis 14 % (6-10), Gold 4 % (8-12); Preis n-te Anheuerung 350 × 1,18^(n-1) × Stufenfaktor (1 / 1,5 / 2,5 / 4). Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["job", "kraft", "tempo", "ausdauer", "geschick"],
+  "jobs": [
+    ["Beten", 0, 0, 40, 60],
+    ["Wiege schaukeln", 70, 0, 30, 0],
+    ["Sieben", 70, 0, 0, 30],
+    ["Glaze Kiln heizen", 20, 0, 20, 60],
+    ["Tiegel blasen", 0, 0, 70, 30],
+    ["Polieren", 30, 0, 0, 70],
+    ["Handkurbel", 70, 0, 30, 0],
+    ["Schleppen, Lehm tragen", 50, 50, 0, 0],
+    ["Laufrad, Mud Wheel", 0, 70, 30, 0],
+    ["Wasserrad pflegen", 0, 70, 0, 30]
+  ]
+}

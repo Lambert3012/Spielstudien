@@ -1,0 +1,30 @@
+{
+  "_hinweis": "Shabti-Merkmale mit Gegenpaaren (schliesst_aus). Dazu 7 Legenden: Merer, Hemiunu, Imhotep, Amennakht, Sennedjem, Ankhhaf, Senenmut. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["name", "art", "wirkung", "schliesst_aus"],
+  "traits": [
+    ["Ox Shoulders", "+", "+2 Steine (oder 300 g Lehm) am Work Post; Schleifen, Kurbeln, Schaukeln, Sieben, Laden +10 %", ""],
+    ["Swift Feet", "+", "geht 30 % schneller; Laufräder und Wasserrad +15 %", "Short Legs"],
+    ["Tireless", "+", "schläft seltener; Blasen und Schüren +10 %", "Sun-Dozer"],
+    ["Eats Like a Sparrow", "+", "halbe Ration", "Bread-Belly"],
+    ["Eye of Horus", "+", "feuert Belagerungswaffen 25 % schneller", "Gun-Shy"],
+    ["Scarab-Kissed", "+", "20 % mehr Goldsplitter an Tray und Cradle", ""],
+    ["Fine Hands", "+", "Polieren, Schleifen, Schüren, Blasen +25 %", ""],
+    ["Sure-Footed", "+", "stolpert nie, Rampen 30 % schneller", "Butterfingers"],
+    ["Scribe-Taught", "+", "lernt 50 % schneller", "Thick-Headed"],
+    ["Work-Song Leader", "+", "alle anderen am selben Platz +10 %", "Grumbler"],
+    ["Heavy-Boned", "+", "Kurbeln und Schleifen +10 %", "Featherweight"],
+    ["Thoth's Hand", "+", "graviert doppelt so schnell und etwas feiner (+4 Qualität)", ""],
+    ["Pharaoh's Favourite", "+ (nur Händler)", "+20 % bei allem, isst nichts", ""],
+    ["Featherweight", "+ (ausgemustert)", "zählt beim Tragen als halber Shabti", "Heavy-Boned"],
+    ["Sun-Dozer", "-", "schläft oft; Blasen und Schüren -10 %", "Tireless"],
+    ["Bread-Belly", "-", "doppelte Ration", "Eats Like a Sparrow"],
+    ["Short Legs", "-", "geht 25 % langsamer; Laufräder -15 %", "Swift Feet"],
+    ["Gun-Shy", "-", "geht nicht an Trebuchet oder Katapult", "Eye of Horus"],
+    ["Butterfingers", "-", "stolpert dreimal so oft, der Korb fällt", "Sure-Footed"],
+    ["Grumbler", "-", "alle anderen am selben Platz -10 %", "Work-Song Leader"],
+    ["Forgetful", "-", "hält alle paar Minuten inne ('Where was I?'), -8 % an Maschinen", ""],
+    ["Afraid of Heights", "-", "verweigert hohe Plätze, baut nicht über der dritten Rampe", ""],
+    ["Hates Getting Wet", "-", "-40 % an Wasserrad, Mud Wheel, Tray, Cradle; trägt weniger Schlamm", ""],
+    ["Thick-Headed", "-", "lernt halb so schnell", "Scribe-Taught"]
+  ]
+}

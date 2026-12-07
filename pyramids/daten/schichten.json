@@ -1,0 +1,32 @@
+{
+  "_hinweis": "Classic-Pyramide Schicht für Schicht (2,5 m je Schicht, 65 m gesamt). Grand: 43 Schichten, 85×85, 105.995 Steine; Schicht 27 'TALLER THAN THE FIRST ONE!', Schicht 40 'A HUNDRED METRES UP!'. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["schicht", "seite", "steine", "kumuliert", "anteil_prozent", "muenzen_je_stein", "banner", "freischaltungen"],
+  "schichten": [
+    [1, 51, 2601, 2601, 11.1, 1, "THE FOUNDATION IS LAID!", "51 Freischaltungen von Mold Rack (60) bis Glaze Kiln (2.601)"],
+    [2, 49, 2401, 5002, 21.4, 1, "TALLER THAN A GIRAFFE!", "Treadwheel, Pigeon Loft, Temple of Ptah, Water Wheel, Pot Bellows, Crucible, Sifting Tray"],
+    [3, 47, 2209, 7211, 30.8, 1, "", "Clay Dredge, Great Sphinx, Printing Press, Extra Hands III, Long Arms IV, Top-Earner-Sphinx"],
+    [4, 45, 2025, 9236, 39.4, 1, "", "Rocker Cradle, Sphinx-Grade Gear"],
+    [5, 43, 1849, 11085, 47.3, 1, "TALLER THAN THE PALMS!", "Colossus of Ramesses"],
+    [6, 41, 1681, 12766, 54.5, 2, "", "Great Pithos (Eimer)"],
+    [7, 39, 1521, 14287, 61.0, 2, "", "Extra Hands IV"],
+    [8, 37, 1369, 15656, 66.8, 2, "", ""],
+    [9, 35, 1225, 16881, 72.1, 2, "ABOVE THE DUNES!", "Pharaoh's Golden Urn"],
+    [10, 33, 1089, 17970, 76.7, 2, "", ""],
+    [11, 31, 961, 18931, 80.8, 3, "", ""],
+    [12, 29, 841, 19772, 84.4, 3, "", ""],
+    [13, 27, 729, 20501, 87.5, 3, "HALFWAY TO THE SKY!", ""],
+    [14, 25, 625, 21126, 90.2, 3, "", ""],
+    [15, 23, 529, 21655, 92.4, 4, "", ""],
+    [16, 21, 441, 22096, 94.3, 4, "", ""],
+    [17, 19, 361, 22457, 95.9, 5, "FORTY METRES UP!", ""],
+    [18, 17, 289, 22746, 97.1, 5, "", ""],
+    [19, 15, 225, 22971, 98.1, 6, "", ""],
+    [20, 13, 169, 23140, 98.8, 6, "", ""],
+    [21, 11, 121, 23261, 99.3, 7, "", ""],
+    [22, 9, 81, 23342, 99.6, 7, "", ""],
+    [23, 7, 49, 23391, 99.9, 8, "", ""],
+    [24, 5, 25, 23416, 100.0, 9, "", ""],
+    [25, 3, 9, 23425, 100.0, 10, "", ""],
+    [26, 1, 1, 23426, 100.0, 100, "THE CAPSTONE! The Great Pyramid stands", ""]
+  ]
+}

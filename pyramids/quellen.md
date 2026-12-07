@@ -9,7 +9,7 @@
 - Guide 0.44 (DE) von F4llen: `quellen/g_3841867248.md` – Wertung, Fabrikwerte, Shabti-Tabellen, Bauablauf, Awards
 - Guide 0.44 (EN): `quellen/g_3841863942.md`
 - Host-offline-Guide: `quellen/g_3845091696.md`
-- Eigene frühere Analyse: Artefakt „Pyramiden-Spielanalyse“ (https://claude.ai/artifact/W7d5Ve5hXiEwVqdFiwCrgh) – 80 Bauteile, 102 Upgrades, Merkmale, Erfolgsquoten
+- Eigene frühere Analyse: Artefakt „Pyramiden-Spielanalyse“ (https://claude.ai/artifact/W7d5Ve5hXiEwVqdFiwCrgh) – 80 Bauteile, 102 Upgrades, Merkmale, Erfolgsquoten; komplett nach `daten/*.json` übernommen (07.12.)
 
 ## Videos (YouTube, Transkripte lokal in `transkripte/<ID>.txt`)
 

@@ -1,0 +1,15 @@
+{
+  "_hinweis": "Lunch Hearth: Getränke/Gerichte, je Segen + Nebenwirkung. Ausschenk-Minispiel: Farbverhältnis bis 80-%-Linie, ±20 % Farbe, ±18 % Füllung, 25 s; Qualität skaliert Stärke ×0,5-1,25 und Dauer ×0,7-1,3; max. 2 Getränke-Segen gleichzeitig; Servieren an Mitspieler = 4 Münzen Trinkgeld. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "spalten": ["rezept", "zutaten", "segen", "nebenwirkung", "brauzeit", "dauer", "glaeser", "crew_bonus"],
+  "rezepte": [
+    ["Çay", "Flusswasser + Teeblätter", "keine Ohnmacht, Setzen +15 %", "kurz zu heiß zum Trinken", "14 s", "3 min", 6, "+15 %"],
+    ["Payday Beer", "Gerste + Datteln", "+1 Stein tragen", "leicht beschwipst", "24 s", "4 min", 4, "+20 %"],
+    ["Ayran", "Flusswasser + Ziegenmilch", "sofort kühl, Hitze ×0,5", "döst im Stehen ein", "10 s", "3 min", 5, "+10 %"],
+    ["Herodotus Lunch", "Zwiebeln & Rettich + Datteln", "Shabti in 8 m +20 %", "du stinkst", "16 s", "3 min", 4, "+30 %"],
+    ["Ra Bull", "Honig + gelber Sirup", "Springen +35 %, Gehen +10 %", "Einbruch danach", "20 s", "2 min", 4, "+25 %"],
+    ["Sarı Kola", "nur Händler, Kiste 700", "Tempo mit Steinen +25 %, Schöpfen +25 %", "Rülpser", "18 s", "3 min", 6, "+20 %"],
+    ["Mystery Sludge", "unbekannte Mischung", "irgendwas, 50 % Glück", "Glücksspiel", "12 s", "2 min", 4, "+10 %"],
+    ["Tiny Steps", "Sludge-Pech", "", "Trippelschritte", "18 s", "40 s", 5, ""],
+    ["Hiccups", "Sludge-Pech", "", "*hic*", "18 s", "40 s", 5, ""]
+  ]
+}
