@@ -15,6 +15,10 @@ Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein ei
 | Dauerhafte Multiplikatoren | Monumente, gebaut aus Einheiten | ______ |
 | Zeitfenster-Ereignis | Nil-Händler | ______ |
 | Pointe am Ende | Aliens | ______ (Titel als Frage, Ende als Antwort) |
+| Richtung | aufbauen (Pyramids) ↔ abtragen (Mond, Asteroid, Berg, Haufen) | ______ (Abtragen braucht Plan für verstreute Reste) |
+| Frist / Run-Struktur | keine ↔ 90 Tage mit Luft-Timer je Schicht (No Asteroids) | ______ |
+| Zweites Ziel, das am ersten zieht | Gold-Ziegel ↔ Handarbeit; Nadeln ↔ Aufträge (Needle) | ______ |
+| Rahmen im Nebenmedium | Papier-Comic, Staatsformulare, Nachrichten-TV, Briefe | ______ (wie wird erzählt, ohne das 3D-Spiel zu stören?) |
 
 ## 2. Systeme in Bau-Reihenfolge (Vertical Slice zuerst)
 
@@ -71,4 +75,25 @@ Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein ei
 - **Leuchtturm/Turm** aus Steinen an einer Steilküste (Wertstufen: Bruchstein → behauen → Marmor → Kristall).
 - **Riesiges Schiff** in einer Werft (Planken → geteert → Kupferbeschlag → Gold).
 - **Staudamm** in einem Bergtal, **Kathedrale**, **Weltraumaufzug**, **Riesenstatue**.
-- Bei Kieselwerk: siehe `transfer/kieselwerk.md`.
+- Bei Kieselwerk: siehe `transfer/kieselwerk.md` (Archiv, Kieselwerk derzeit nicht anfassen).
+
+## 6. Ergänzungen aus dem Genre „Riesenaufgabe“ (`genre/`, 07.12.2026)
+
+**Zähler-Ebenen (Pflicht):** Großzähler des Ziels (Rollziffern, oben) · Rate ($/min oder Einheiten/Schicht) · Kurzziel (Tagesauftrag, Kapitelkarte, „Next Tool – $X to go“). Die frühe Phase bewegt den Großzähler kaum (< 5 % in der ersten Hälfte der Spielzeit in allen gemessenen Spielen) – sie lebt von Kurzzielen.
+
+**Phasenplan:** Hand (lehrt, Minispiel mit Qualitätswertung) → Werkzeug/Fabrik (Breite × Kapazität × Tempo; Veredelung) → Agenten mit Zinseszins (Roboter, Schiffswaffen, Kran-Autopilot). Phase 3 bewusst explosiv: ~50 % des Ziels in den letzten ~15 % der Zeit. Automation sichtbar machen (Anteil im Tagesbericht/Endbericht), sonst wirkt sie wertlos (No Asteroids).
+
+**Zusätzliche Checkliste:**
+- [ ] Drei Zähler-Ebenen (Ziel, Rate, Kurzziel) jederzeit im HUD.
+- [ ] Immer sichtbares nächstes Kaufziel („$X to go“, „CAN AFFORD“-Badge, „Pin as goal“).
+- [ ] Menüs am Ort in der Welt (Werkzeugwand, Terminal, Tafel), ein einheitliches Fensterlayout (Liste links, NOW → NEXT rechts).
+- [ ] Endbericht als Urkunde mit Produktions- **und** Charakter-Statistik (Treffer, von Hand vs. Maschine, Moralwerte) → Thumbnail.
+- [ ] Weiterspielen nach dem Ende ab Release (größeres/absurderes Ziel, Vertragswahl, neuer Haufen).
+- [ ] Sammelziele immer mit Detektor/Hinweis; Fundstücke als Popkultur-Gags mit Set-Boni.
+- [ ] Hub-Rituale mit kleinen Boni (Kaffee, Pflanze, Dusche, Haustier füttern) statt reiner Menüs.
+- [ ] Physik-Massen: Notfall-Werkzeuge (Unstuck, Restapeln, Sammelbehälter) und Entity-Budget (Agenten als leichte Simulation).
+- [ ] Keine Zähl-Erfolge, die gegen die Automation arbeiten („1.000 von Hand“, „Depot 10.000×“).
+- [ ] Woche 1 einplanen: tägliche Balance-Patches der Geldkurve, Tutorial für das unklarste System, Koop-Rechte + geteilte Upgrades.
+
+**Rahmen-Baukasten:** Behörden-Satire (billig: Texte, Zettel, Ticker) · Mystery (Countdown, verschlossene Türen, Enthüllung) · Emotionale Fallhöhe (Briefe, Wahlen, mehrere Enden). Präsentation in einem Nebenmedium, das sich vom 3D-Look abhebt.
+
