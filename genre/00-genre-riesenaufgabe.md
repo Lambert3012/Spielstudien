@@ -80,6 +80,9 @@ Grundlage: `moon-sweepers/`, `no-asteroids/`, `potato-please/`, `find-the-needle
 | Potato Please | 2:47 h → 14 % · 3:12 → 45 % · 3:25 → 71 % · 3:40 → 100 % |
 | Find The Needle | Standard 13,6 Mio.: erst nach Stunden unter 10 Mio., Rest per Arm-Kreis in der letzten Stunde (9:34 h gesamt) |
 | Pyramids | Schichten werden oben kleiner → Endspurt eingebaut |
+| SCRAPSCRAP | 0:40 h → 0,3 % · 1:32 → 2,7 % · 2:14 → 16 % · 2:52 → 70 % · 3:07 → 100 % |
+| Every Last Grain | 1,6 Bio. Körner: bis ~45 min praktisch 1,6T, dann Sand Barge/Desert Eater → 0 in ~25 min |
+| Chopping Trees | Gegenbeispiel: je Hain linear (13 → 56 → 85 → 100 % in 15 min), Kapitel statt Explosion |
 **Regel:** Die Hand-Phase bewegt das Ziel kaum (< 5 %), sie lehrt nur. Der Zähler explodiert erst mit Zinseszins-Automation. Das ist gewollt: Das Finale fühlt sich wie ein Rausch an. Damit die frühe Phase nicht frustriert, braucht sie **eigene kleine Zähler** (Sektor-Ring, Tagesauftrag, Rang, Kapitel, $/min).
 
 ### 7.2 Drei Zähler-Ebenen (alle fünf Spiele)
@@ -110,3 +113,20 @@ Allen gemeinsam: Präsentation in einem **Nebenmedium** (Papier-Comic, Staatsfor
 
 ### 7.6 Was Woche 1 nach Release immer brauchte
 Balancing der Geldkurve (Needle +25–70 % Preise, −40 % Aufträge), Tutorial für das unklarste System (Needle: Strom/Depot), Notfall-Werkzeuge für Physik (Potato: Unstuck/Repile), Koop-Rechte und geteilte Upgrades (Moon Sweepers, No Asteroids), Performance (alle), **Weiterspielen nach dem Ende** (Potato neuer Berg, No Asteroids Jahr 2, Needle größere Haufen, Pyramids Grand).
+
+### 7.7 Neu aufgenommen (07.12. abends): drei weitere Spiele
+| | Every Last Grain | SCRAPSCRAP | A Game About Chopping Trees |
+|---|---|---|---|
+| Ziel | 1,6 Bio. Sandkörner einer Wüste | Müll eines ganzen Planeten (Planet cleanup %) | Haine zu 100 % fällen (3 → 6 Gebiete) |
+| Format | **Gratis-Browserspiel** (Mana), 1–4 Koop, 60–90 min | Steam 6 €, 1–3 Koop, ~3 h | Steam 6,5 €, 1–2 Koop, ~1 h (vor Update) |
+| Leiter | Finger → Teelöffel → Kelle → Schaufel → Sauger → Buggy → Dune Sucker → Sand Barge → Desert Eater | Fäuste → Magnet → Energiestoß → Schwarzes Loch + Bots, Kran, Pressen | Axt → Kettensäge, Draisine, Chain fall |
+| Besonderheit | ein Material, ein Ofen, ein Shop; Funde werden mit sinkendem Sand größer bis zum Tempel; Sandwurm | Müllturm = Fortschritt **und** Funkmast für den nächsten Akt (Scrap OS v1–v7); Welt wird grün | Gebiets-Prozent unter der Minimap, Domino-Upgrade, Ausdauer mit Geldventil, Fototafel aus Community-Screenshots |
+| Ende | „Take the last grain to the furnace“, Tempel | HUD-Glitch, Blumenwiese, Overcharged-NG+ | 3 Öfen füllen (Update), Boss im Geheimgebiet |
+| Schwäche | alles gekauft vor dem Ende | Mittelphase „never-ending“ | alles maxed 10 min vor Schluss |
+
+**Neue Regeln daraus:**
+- Das Endprodukt kann die Infrastruktur für den nächsten Akt sein (Turm → Signal), dann ist Fortschritt doppelt spürbar.
+- Freilegen als Belohnung: Je weiter das Material sinkt, desto größer die Funde (Spielzeug → Truhe → Tempel).
+- Weltfarbe als Fortschritt (grau/staubig → grün/blühend, ungeputzt → sauber, Wald → Stümpfe).
+- **Die letzten Käufe müssen das Ende tragen** – drei von drei Spielen hatten „alles gekauft, Geld sinnlos“ vor dem Abschluss.
+- Ein Gratis-Browserspiel von 60–90 min erreicht dieselben YouTuber (1,7 Mio. Aufrufe) – gutes Format zum Testen eines Konzepts.

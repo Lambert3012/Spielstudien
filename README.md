@@ -12,6 +12,9 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |
 | [`genre/potato-please/`](genre/potato-please/00-studie.md) | Potato Please (Golden Horn Studios) | 3 Läufe inkl. aller Enden, 18 Frames, Studie |
 | [`genre/find-the-needle/`](genre/find-the-needle/00-studie.md) | Find The Needle (Needless Games, EA) | Demo + EA-Komplettlauf, 17 Frames, Studie |
+| [`genre/every-last-grain/`](genre/every-last-grain/00-studie.md) | Every Last Grain (Browser, Mana) | 100-%-Lauf, 15 Frames, Studie |
+| [`genre/scrapscrap/`](genre/scrapscrap/00-studie.md) | SCRAPSCRAP (Maison Bap) | 100-%-Lauf, 15 Frames, Studie |
+| [`genre/chopping-trees/`](genre/chopping-trees/00-studie.md) | A Game About Chopping Trees (Space Raccoon) | 100-%-Lauf, 36 Patchnotes, 10 Frames, Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.
@@ -38,7 +41,7 @@ tools/                          Hilfsskripte
 ## Methode
 1. Steam-Seite und Patchnotes per öffentlicher API (`tools/steam_fetch.py <appid> <ordner>`; Review-Endpunkt leitet ohne Browser um) (`store.steampowered.com/api/appdetails`, `ISteamNews/GetNewsForApp`).
 2. Community-Guides von Steam als Text (curl `--compressed`, Abschnitte geparst).
-3. YouTube-Untertitel mit `tools/fetch_transcripts.py` (youtube-transcript-api) → Stichwortsuche.
+3. YouTube-Untertitel mit `tools/fetch_transcripts.py` (youtube-transcript-api) → Stichwortsuche. Bei IP-Sperre: Transkript-Panel im Browser öffnen und Segmente (`transcript-segment-view-model`) per JS minutenweise zusammenfassen und nach Stichworten filtern.
 4. Storyboard-Scan (`tools/storyboard.py <video_id> <ordner>`): YouTube-Vorschaubögen laden, Menü-/Kartenbilder per Farbmerkmal finden, dann gezielt springen. Videosuche ohne Browser: `tools/yt_search.py`. Lange Transkripte minutenweise verdichtet: `tools/kompakt.py`.
 5. Frames per Claude in Chrome: Theatermodus, Masthead und Player-Chrome per JS ausblenden, `video.currentTime` setzen, Videobereich zoomen und speichern, PNG → JPG.
 6. Farben per k-Means (PIL + numpy) aus Bildbereichen ohne Facecam.
