@@ -12,9 +12,11 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |
 | [`genre/potato-please/`](genre/potato-please/00-studie.md) | Potato Please (Golden Horn Studios) | 3 Läufe inkl. aller Enden, 18 Frames, Studie |
 | [`genre/find-the-needle/`](genre/find-the-needle/00-studie.md) | Find The Needle (Needless Games, EA) | Demo + EA-Komplettlauf, 17 Frames, Studie |
+| [`genre/markt-ueberblick.md`](genre/markt-ueberblick.md) | Marktüberblick: 21 Spiele des Genres mit Empfehlungen, Preis, Koop, Pitch | Muster + Lücken |
 | [`genre/every-last-grain/`](genre/every-last-grain/00-studie.md) | Every Last Grain (Browser, Mana) | 100-%-Lauf, 15 Frames, Studie |
 | [`genre/scrapscrap/`](genre/scrapscrap/00-studie.md) | SCRAPSCRAP (Maison Bap) | 100-%-Lauf, 15 Frames, Studie |
 | [`genre/chopping-trees/`](genre/chopping-trees/00-studie.md) | A Game About Chopping Trees (Space Raccoon) | 100-%-Lauf, 36 Patchnotes, 10 Frames, Studie |
+| [`genre/digging-a-hole/`](genre/digging-a-hole/00-studie.md) | A Game About Digging A Hole (DoubleBee) | 100-%-Lauf + Speedrun, 17 Ankündigungen, 10 Frames, Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.
