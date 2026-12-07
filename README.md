@@ -7,8 +7,11 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | Ordner | Spiel | Stand |
 |---|---|---|
 | [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | v0.44, 9 Videos (~20 h), 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
-
-| [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“: Moon Sweepers, No Asteroids, Potato Please, Find The Needle (+ Pyramids) | Genre-Formel, Vergleich, Steam-Rohdaten je Spiel |
+| [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“ – Vergleich, Formel, Querschnitt | Genre-Formel, Fortschrittskurven, UI-Muster, Enden |
+| [`genre/moon-sweepers/`](genre/moon-sweepers/00-studie.md) | Moon Sweepers (DragDrop Games) | 3 Komplettläufe, 31 Frames, Studie |
+| [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |
+| [`genre/potato-please/`](genre/potato-please/00-studie.md) | Potato Please (Golden Horn Studios) | 3 Läufe inkl. aller Enden, 18 Frames, Studie |
+| [`genre/find-the-needle/`](genre/find-the-needle/00-studie.md) | Find The Needle (Needless Games, EA) | Demo + EA-Komplettlauf, 17 Frames, Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.
@@ -36,7 +39,8 @@ tools/                          Hilfsskripte
 1. Steam-Seite und Patchnotes per öffentlicher API (`tools/steam_fetch.py <appid> <ordner>`; Review-Endpunkt leitet ohne Browser um) (`store.steampowered.com/api/appdetails`, `ISteamNews/GetNewsForApp`).
 2. Community-Guides von Steam als Text (curl `--compressed`, Abschnitte geparst).
 3. YouTube-Untertitel mit `tools/fetch_transcripts.py` (youtube-transcript-api) → Stichwortsuche.
-4. Frames per Claude in Chrome: Theatermodus, Masthead und Player-Chrome per JS ausblenden, `video.currentTime` setzen, Videobereich zoomen und speichern, PNG → JPG.
-5. Farben per k-Means (PIL + numpy) aus Bildbereichen ohne Facecam.
+4. Storyboard-Scan (`tools/storyboard.py <video_id> <ordner>`): YouTube-Vorschaubögen laden, Menü-/Kartenbilder per Farbmerkmal finden, dann gezielt springen. Videosuche ohne Browser: `tools/yt_search.py`. Lange Transkripte minutenweise verdichtet: `tools/kompakt.py`.
+5. Frames per Claude in Chrome: Theatermodus, Masthead und Player-Chrome per JS ausblenden, `video.currentTime` setzen, Videobereich zoomen und speichern, PNG → JPG.
+6. Farben per k-Means (PIL + numpy) aus Bildbereichen ohne Facecam.
 
 Transkripte und Frames sind Analysematerial für die private Studie; die Rechte an Spiel, Videos und Bildern liegen bei den jeweiligen Urhebern.

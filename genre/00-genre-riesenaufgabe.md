@@ -16,7 +16,7 @@ Zwischen Oktober und Dezember 2026 erschienen auf Steam mindestens fünf erfolgr
 | Endwerkzeug | goldene Fabrik, Trebuchets, Tauben | Reinigungsfahrzeuge, J.O.O.N.A.S-Roboter | Lenkraketen-Schwarm, Schwarzes-Loch-Kanone | Maschinen-Straße | Bagger, Roboterarme, Drohnen, Seilkran |
 | Koop | 1–8 (Grand 16) | **bis 16** | bis 8, Crossplay | nur Solo | nur Solo |
 | Weiterverarbeitung | Lehm → poliert → glasiert → Gold → graviert | (Fabrik ab 1.1 ausgebaut) | Erz verkaufen, Minerale | schälen → Wasser | 5 Stufen: Ballen → Papier → Bioplastik → Carbon |
-| Pointe/Ende | Aliens („Now You Know“) | – | Erde gerettet, NG+, eigene Asteroiden | Armee satt | „Was passiert am Ende? Das weiß keiner.“ |
+| Pointe/Ende | Aliens („Now You Know“) | Erde zerbricht | Urkunde mit Statistik, Vertragswahl Jahr 2 (Würfel, Burger, Gummiente) | 3 Enden je nach Moral (Widerstand / Rettung durch Sohn / loyal) | man ist Versuchsobjekt unter vielen, Fabrik wird abgerissen, Kreislauf |
 | Ton | Ironie (Ränge „Mud Hut“) | Bürosatire (Behörde „LSD“) | Politsatire (Regierung streitet, Wetten auf dich) | Sowjet-Satire („Genosse“) | Mystery (Lagerhaus, Türen zu) |
 
 Moon Sweepers: **600.000 Spieler in der ersten Woche, Spitze 70.000 gleichzeitig** (Entwickler-Post 30.10.). Find The Needle war vor Release **die meistgespielte Demo weltweit**. No Asteroids sammelte vor Release 100.000 Wunschlisten und brachte in 10 Tagen 15 Updates.
@@ -67,3 +67,46 @@ Moon Sweepers: **600.000 Spieler in der ersten Woche, Spitze 70.000 gleichzeitig
 6. Ein zweites Ziel, das am ersten zieht (Nadeln ↔ Aufträge, Gold ↔ Hand-Made, Frist ↔ Werkzeug).
 7. Satirischer Rahmen mit Fundstücken, Nebentexten und einer Pointe am Ende.
 8. Demo vor Release, Patch-Takt in Woche 1 täglich, NG+ / größeres Ziel als erstes großes Update.
+
+## 7. Querschnitt aus den Einzelstudien (07.12.2026)
+
+Grundlage: `moon-sweepers/`, `no-asteroids/`, `potato-please/`, `find-the-needle/` (je `00-studie.md`, `frames-log.md`, `notizen-transkripte.md`) und `../pyramids/`.
+
+### 7.1 Fortschrittskurve: Die letzten ~50 % fallen in die letzten ~15 % der Zeit
+| Spiel | Messpunkte (Spielzeit → Anteil) |
+|---|---|
+| Moon Sweepers | 8:17 h → 2 % · 10:50 → 13 % · 13:59 → 80 % · 15:35 → 100 % |
+| No Asteroids | Tag 25 → 3 % · Tag 37 → 10 % · Tag 52 → 48 % · Tag 59 → 100 % |
+| Potato Please | 2:47 h → 14 % · 3:12 → 45 % · 3:25 → 71 % · 3:40 → 100 % |
+| Find The Needle | Standard 13,6 Mio.: erst nach Stunden unter 10 Mio., Rest per Arm-Kreis in der letzten Stunde (9:34 h gesamt) |
+| Pyramids | Schichten werden oben kleiner → Endspurt eingebaut |
+**Regel:** Die Hand-Phase bewegt das Ziel kaum (< 5 %), sie lehrt nur. Der Zähler explodiert erst mit Zinseszins-Automation. Das ist gewollt: Das Finale fühlt sich wie ein Rausch an. Damit die frühe Phase nicht frustriert, braucht sie **eigene kleine Zähler** (Sektor-Ring, Tagesauftrag, Rang, Kapitel, $/min).
+
+### 7.2 Drei Zähler-Ebenen (alle fünf Spiele)
+1. **Großzähler des Ziels** (m³ left, HAY LEFT, Quota %, Ziegel x/23.426, Mond-%) – oben Mitte/rechts, oft Rollziffern.
+2. **Rate** ($/min, m³ this shift, Kartoffeln pro Minute) – zeigt Automation.
+3. **Kurzziel** (Order of the Day, Kapitelkarte, Auftrag x/24, Sektor 99 %, „Next Tool – $X to go“).
+
+### 7.3 Ein Ziel, ein Weg, mehrere Phasen
+| Phase | Moon Sweepers | No Asteroids | Potato Please | Find The Needle |
+|---|---|---|---|---|
+| Hand | Zahnbürste → Besen | Spitzhacke → Bohrer | Messer, Rang D–S | Hand → Schubkarre |
+| Fabrik/Werkzeug | Bänder, Veredelung, Solar | Laser, Plasma, Ladungen | Schältrommeln, Säcke | 5 Produktionsstufen, Strom, Wasser |
+| Agenten | Roboter J.O.O.N.A.S (815) | Schiffswaffen + Drohnen (57 % der Masse) | Kran-Autopilot | Arme, Bagger, Skyline-Kran |
+| Endspurt-Problem | verstreute Restsektoren | Reste/lose Brocken | Berg-Bögen, Säcke | Arme erreichen Rest nicht |
+
+### 7.4 Rahmen-Varianten (Ton)
+- **Satire der Behörde** (Moon Sweepers: Vertrag; No Asteroids: UN-Rat vertagt; Potato: Ministerium) – billig zu bauen, über Texte/Zettel/Nachrichten.
+- **Mystery** (Needle: verschlossene Türen, Countdown, Experiment-Enthüllung).
+- **Emotionale Fallhöhe** (Potato: Briefe des Sohnes, Moralwahlen, 3 Enden) – stärkste Bindung pro Aufwand.
+Allen gemeinsam: Präsentation in einem **Nebenmedium** (Papier-Comic, Staatsformulare, Nachrichten-TV, Tafeln), das sich vom 3D-Spiel abhebt.
+
+### 7.5 Wiederkehrende UI-Bausteine
+- Liste links + Detailkarte rechts mit NOW → NEXT und großem Kaufknopf (alle).
+- Menüs am Ort im 3D-Raum (No Asteroids Werkstattwand, Needle Hammer-Display, Potato Werkbank-Leiste).
+- „Next Tool – $X to go“ / „CAN AFFORD“ / „Pin as goal“ / „3 cards ready to buy“: ständiger Hinweis auf das nächste Kaufziel.
+- Warnbanner oben Mitte für Störungen (Strom, Area Cleanup, Sturm).
+- **Endbericht als Urkunde** (No Asteroids Certificate, Potato Shift Report, Needle Run-Sheet, Pyramids Awards) → teilbares Bild für Videos.
+
+### 7.6 Was Woche 1 nach Release immer brauchte
+Balancing der Geldkurve (Needle +25–70 % Preise, −40 % Aufträge), Tutorial für das unklarste System (Needle: Strom/Depot), Notfall-Werkzeuge für Physik (Potato: Unstuck/Repile), Koop-Rechte und geteilte Upgrades (Moon Sweepers, No Asteroids), Performance (alle), **Weiterspielen nach dem Ende** (Potato neuer Berg, No Asteroids Jahr 2, Needle größere Haufen, Pyramids Grand).
