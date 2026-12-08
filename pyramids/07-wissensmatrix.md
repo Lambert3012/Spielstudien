@@ -1,0 +1,171 @@
+# 07 – Wissensmatrix: Wie viel von „How They Built the Pyramids“ kenne ich?
+
+> Ziel (Nutzer, 08.12.2026): **auf 100 % hinarbeiten**. Diese Matrix macht „%“ messbar.
+> Bewertung je Punkt: **✔ = 1** (belegt aus ≥ 1 verlässlicher Quelle: Spieldaten, Guide, Frame, Patchnote) · **◐ = 0,5** (teilweise oder nur abgeleitet/vermutet) · **✗ = 0** (unbekannt).
+> Grenze: Ich kann das Spiel nicht selbst spielen und sehe keinen Code. „Umsetzung“ bleibt deshalb teilweise Rekonstruktion; solche Punkte sind höchstens ◐, bis ein Prototyp sie bestätigt.
+> Nicht verlässliche Quellen: SEO-„Wiki“-Seiten (howtheybuiltthepyramids.wiki u. ä.) widersprechen sich und enthalten erfundene Werte → nur als Hinweis, nie als Beleg.
+
+## Stand: 08.12.2026 abends (2. Runde)
+
+Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielerstimmen.md`), 10 weitere Transkripte (`notizen/transkripte-2026-12-08.md`), Speicherstruktur aus dem Host-Guide und alle 18 Erfolgsquoten neu.
+
+| Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
+|---|---|---|---|---|---|
+| A Ziel, Struktur, Ende | 9 | 6 | 3 | 0 | 83 % |
+| B Wirtschaft und Zahlenkurven | 8 | 5 | 3 | 0 | 81 % |
+| C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
+| D Shabti (Arbeiter) | 9 | 4 | 3 | 2 | 61 % |
+| E Spielerfigur | 6 | 2 | 2 | 2 | 50 % |
+| F Monumente, Küche, Ausrüstung | 5 | 3 | 2 | 0 | 80 % |
+| G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
+| H Koop und Netz | 5 | 3 | 1 | 1 | 70 % |
+| I Technische Umsetzung | 6 | 1 | 4 | 1 | 50 % |
+| J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
+| K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
+| L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
+| M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
+| **Gesamt** | **83** | **47** | **30** | **6** | **74,7 %** |
+
+(Gesamt = (✔ + ½·◐) / Punkte.)
+
+## A Ziel, Struktur, Ende
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Classic: 26 Lagen, Formel (53−2L)², 23.426 Steine | ✔ | `daten/schichten.json` |
+| Grand: 43 Lagen, 85×85, 105.995 | ✔ | Patch 0.42, Frames |
+| Lagenregeln (nur oberste offen, rote Zellen, Meißel) | ✔ | 02 §1 |
+| Banner je Höhe | ◐ | 7 von 26 + Grand 27/40 bekannt; **offen: gibt es weitere?** |
+| Freischaltungen je Schicht | ◐ | Schicht 1–5 vollständig, 6–9 teilweise; ab 10 vermutlich keine – **zu bestätigen** |
+| Finale-Ablauf (Schlussstein → Wertung → Abspann → Mutterschiff → Weltkarte) | ✔ | Frames + Transkripte |
+| Alien-Ende / versteckter Erfolg | ✔ | 5K57kWshz3Y |
+| Grand / New Game+ Regeln | ◐ | „alles frei, Rangliste, ×4,52“; **offen: übernimmt NG+ etwas?** |
+| Phasen eines Laufs | ✔ | 01 Phasen-Tabelle |
+
+## B Wirtschaft und Zahlenkurven
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Münzformel (Lagenwert × Sorte × Sphinx × Gravur) | ✔ | 02 §0 |
+| Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen |
+| 102 Upgrades mit Kosten | ✔ | `daten/upgrades.json` |
+| Meilenstein-Boni | ◐ | nur solo 100/250/450; **Koop-Skalierung offen** |
+| Händler (32 Angebote, Preisfaktor nach Steinen) | ✔ | `daten/haendler.json` |
+| Goldstein-Event | ✔ | 02 §4 |
+| Gemessene Fortschrittskurve | ◐ | nur 1 Lauf (Trymacs, 2 Spieler); **solo-Kurve fehlt** |
+| Rückerstattung, Team-Kasse | ✔ | 02 §15 |
+
+## C Produktion und Fabrik
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Lehm, Formen, Trocknung (alle Beschleuniger) | ✔ | 02 §2 |
+| Veredeln (poliert/glasiert/Gold/Gravur) | ✔ | 02 §3 |
+| Gold-Kette (Sieb, Wiege, Tiegel, Weißglut) | ✔ | 02 §4 |
+| Gravur: Qualität → Faktor, Presse, Shabti-Graveur | ✔ | ×0,5/0,9/1,6/3 bei schlampig/47/72/100; Presse Platte 3 = 95–100; Shabti 56–97 nach Geschick (notizen/transkripte-2026-12-08) |
+| Energie: Quellen, Lastmodell, Überlast | ✔ | 02 §5 |
+| Lastwerte **aller** Verbraucher | ◐ | nur Presse, Blasebalg, Kurbel, Rad bekannt |
+| Logistik (Bänder, Sortierer, Stapler, Fernlieferung) | ✔ | 02 §6 |
+| Crew-Plätze je Gebäude | ◐ | 37 von 80 Bauteilen ohne Angabe |
+| Endfabrik-Rechnung | ✔ | 02 §4 |
+| Minispiele aller Stationen | ✔ | 06 §1 |
+
+## D Shabti
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| 4 Werte + Job-Gewichtung | ✔ | `daten/shabti_jobs.json` |
+| Effizienzformel (60 % + 4 %/Level), Sitzplatz-Abfall | ✔ | ebd. |
+| Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
+| 7 Legenden | ◐ | Namen bekannt, **Wirkungen fehlen** |
+| Preisformel / Neuwürfeln | ◐ | Stufen Ton/Fayence/Lapis/Gold; Ton ~620, Gold ~3.200 (Mitte Solo); Neuwurf 60→90 (×1,5), Auto-Neuwurf alle paar min; Kaufpreis-Formel offen |
+| XP- und Level-Kurve der Shabti | ✗ | |
+| Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
+| Peitsche: Dauer, Streik-Schwelle | ✗ | nur „+50 % für Sekunden“ |
+| Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
+
+## E Spielerfigur
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Werte und Wirkung (Stärke, Tempo …) | ◐ | Stärke 10 → 14 Steine (Start 3), Tempo 14 → 9 m/s; Kurve dazwischen offen |
+| Level-/XP-Kurve (bis 100) | ✗ | |
+| Training-Minispiele | ✔ | 06 §1 |
+| Hitze: Aufheizrate, Ohnmacht-Schwelle, Kühlwerte | ✗ | nur qualitativ |
+| Ausrüstung: vollständige Liste | ◐ | Kategorien bekannt, Einzelteile nicht |
+| Bewegung (Sprung eine Stufe, Sprint, Leitern) | ✔ | 06 §2 |
+
+## F Monumente, Küche, Ausrüstung
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| 5 Monumente: Steine, Segen, Materialfaktor | ✔ | 02 §9 |
+| Beten (Plätze, Abfall) | ✔ | 02 §9 |
+| Rezepte (9) | ✔ | vollständig; die 2 Leerstellen sind Sludge-Pech (Tiny Steps, Hiccups) ohne Segen |
+| Getränke-Minispiel | ◐ | Grundregeln bekannt, Qualitätsformel teilweise |
+| Kosmetik/DLC | ◐ | Umfang offen |
+
+## G Wertung
+| Punkt | Stand | Beleg |
+|---|---|---|
+| Rohpunkte | ✔ | 02 §14 |
+| Faktoren + Zeitstufen | ✔ | `daten/wertung_faktoren.json` |
+| Ränge | ✔ | 02 §14 |
+| Awards (10) | ✔ | `daten/awards.json` |
+
+## H Koop und Netz
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Rollen Host/Freund/Gast, Rechte | ✔ | 06 §3 |
+| Lobby, Chat, Sprachchat | ✔ | 06 §3 |
+| Speichern beim Host, Host-offline-Workaround | ✔ | `LocalLow/PattezGames/.../Saves/Worlds/slot_N.json` je Pyramide, `slots.json` = Cache, `.bak`-Rückfall; Name erst nach Krönung |
+| Netz-Architektur (wer simuliert was) | ◐ | Host-autoritativ vermutet |
+| Synchronisation großer Welten / Bandbreite | ✗ | |
+
+## I Technische Umsetzung
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Engine Unity 6 (6000.4.10f1), DX12 | ✔ | Absturzmeldung |
+| Pyramide als Datenraster + Instancing | ◐ | Rekonstruktion |
+| Physik nur im Übergang (Wurf, Stapel) | ◐ | Rekonstruktion |
+| Simulation der Fabrik (Tick, Wellen-Lastverteilung) | ◐ | Verhalten bekannt, Algorithmus vermutet |
+| Datenmodell (Speicherstand) | ◐ | eine JSON-Datei je Welt (Slot), Backups; Inhalt nicht gesehen. Geld liegt unverschlüsselt im Speicher (Cheat-Video Qg5wjI51_W4) |
+| Performance-Budget (Steine, Maschinen, Shabti) | ✗ | |
+
+## J Präsentation
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Palette (k-Means) | ✔ | 03 |
+| Formsprache, Material, Licht | ◐ | Licht/Tageszeit nur qualitativ |
+| Welt-Layout (Karte: Nil, Basar, Bauplatz) | ◐ | keine Karte gezeichnet |
+| HUD-Layout | ✔ | 04 |
+| Alle Fenster/Menüs | ◐ | Hauptfenster da, nicht alle |
+| Texte/Tonfall | ✔ | 04 |
+| Animationen (Shabti, Steine, Kamera am Ende) | ◐ | beschrieben, nicht vermessen |
+
+## K Audio und Humor
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Humor-Systeme | ✔ | 05 |
+| Musik (Stücke, Wechsel) | ◐ | |
+| SFX-Katalog | ◐ | |
+| Sprachzeilen Shabti/Händler | ◐ | |
+
+## L Onboarding, Steuerung, Optionen
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Steuerung | ✔ | 06 §2 |
+| Optionen | ✔ | 06 §3 |
+| Tutorial-Schritte exakt (erste 15 min) | ◐ | „Dein erster Ziegel“ + Bodenpfeile; komplette Schrittliste fehlt |
+| Hinweis-System (Karten „NEW GEAR“, gesperrte Karten) | ◐ | |
+
+## M Markt und Spielerverhalten
+| Punkt | Stand | Beleg / was fehlt |
+|---|---|---|
+| Preis, Verkäufe, Spielerzahlen | ✔ | 06 §5 |
+| Trichter aus Erfolgen | ✔ | `daten/erfolge.json` |
+| Forum-Lehren | ✔ | 06 §6 |
+| Speedruns | ✔ | 06 §5 |
+| Review-Auswertung (Lob/Kritik gewichtet) | ✔ | `08-spielerstimmen.md` |
+| Creator-Verteilung | ◐ | 7,2 Mio. / 104 Videos; Liste nicht gespeichert |
+
+## Arbeitsreihenfolge zu 100 %
+1. ~~Schnell: Review-Auswertung, Speicherstruktur, Rezepte/Merkmale~~ erledigt 08.12.
+2. **Frames gezielt** (je Tab 2 Screenshots): Shabti-Markt (Preise, Legenden), Spieler-Level-Fenster, Hitzeanzeige, Ausrüstung, Gebäude-Upgradefenster mit Crew/Last, Schicht-Banner.
+3. **Transkripte durchsuchen:** Streamer lesen Zahlen vor (Level, Preise, Hitze).
+4. **Solo-Kurve messen:** Kopfzeile „Steine gesetzt“ in einem Solo-Durchlauf alle 5 min (Storyboard).
+5. **Umsetzung (I):** Rekonstruktion als kleines Datenmodell + Lastverteilungs-Simulation (Python) – prüft, ob die beobachteten Werte aus dem vermuteten Algorithmus folgen. Kein spielbarer Nachbau.

@@ -51,7 +51,7 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 | Poliert | Polierstein (Maus schrubben, Minispiel) / Polierrad | ×2 | 25 |
 | Glasiert | Glasurofen 3 s/Stein (Stufe 4: 0,9 s) | ×5 | 60 |
 | Gold | Tiegel: Ziegel + 20/16/12 Splitter (normal/poliert/glasiert), Weißglut ab 85 %: 15/12/9 | ×30 | 300 |
-| Graviert | Schreibtisch (Hieroglyphe nachzeichnen) oder Druckerpresse (Qualität zufällig zwischen Plattenwert und 100) | ×bis 3 | 3 × Qualität |
+| Graviert | Schreibtisch (Hieroglyphe nachzeichnen; Faktor schlampig ×0,5 · 47 % ×0,9 · 72 % ×1,6 · 100 ×3) oder Druckerpresse (Qualität zufällig zwischen Plattenwert und 100) | ×0,5 bis 3 | 3 × Qualität |
 
 - *Absicht:* Jede Stufe **multipliziert** den Wert, sodass Qualität irgendwann wichtiger als Menge wird. Wechsel von „mehr Steine“ zu „bessere Steine“ ist der zweite Spielabschnitt.
 - Gold-Tipp (Spielerwissen): immer glasierte Steine vergolden und Ofen auf Weißglut – senkt Splitter von 20 auf 9.
@@ -171,5 +171,5 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 
 ## 16. Erfolge (18) mit Abschlussquoten
 
-Brick One 99,4 % · Touched by Ra 91,6 % · Foundations 87,0 % · Brick by Brick 83,1 % · Reed Highway 77,9 % · Hired Help 75,2 % · Blessed 73,9 % · Ten Courses Up 64,3 % · Above the Palms 61,7 % · Capstone 61,2 % · Spin Doctor 55,8 % · Gold Fever 55,1 % · Worth Its Weight 53,4 % · Down the Nile 51,8 % · Scribe 47,5 % · Steady Chisel 18,2 % · versteckt: Now You Know (Mutterschiff), Too Much Sun (Ohnmacht).
-→ 61 % aller Käufer beenden das Spiel. Für ein Incremental extrem hoch.
+Stand Steam-API 08.12.2026: Brick One 99,4 % · Touched by Ra 91,6 % · Foundations 87,0 % · Brick by Brick 83,1 % · Reed Highway 78,0 % · Hired Help 75,2 % · Blessed 74,1 % · Ten Courses Up 64,5 % · Above the Palms 61,9 % · Capstone 61,4 % · versteckt Now You Know (Mutterschiff) 60,2 % · Spin Doctor 56,0 % · Gold Fever 55,2 % · Worth Its Weight 53,9 % · Down the Nile 52,0 % · Scribe 47,8 % · versteckt Too Much Sun (Ohnmacht) 44,4 % · Steady Chisel 18,4 %.
+→ 61 % aller Käufer beenden das Spiel, für ein Incremental extrem hoch. 98 % der Krönenden sehen auch das Ende mit dem Mutterschiff. Fast jeder Zweite fällt einmal in Ohnmacht: Die Hitze ist spürbar, aber nicht tödlich.

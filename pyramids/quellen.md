@@ -24,3 +24,13 @@
 | mmKJI_LIy1E | TheBorgGaming (EN), 105.995 Goldblöcke | ~55 min | Händler-UI, Schluss, 4 Frames |
 | s9tnORyvLQc | Maxims Zweitkanal | ~40 min | Ersteindruck |
 | 5K57kWshz3Y | Rumathandrial „Theorien sind WAHR“ | ~2 h | Alien-Ende (~1:51:12) |
+| opBA0sC8-kA | Indie Wishlist „10 Things It Doesn't Tell You“ (EN) | 6 min | Gravurkurve, Händler, Rückerstattung, Architektentisch |
+| E2oV5dU2-os | Let's Get Miserable 100 % solo (EN) | 1:20 h | Training ohne Grenze, Merkmal-Texte, Ende, Rang S in 10,5 h |
+| HMlOe4Uk3bA | Rizzoli 100 % (EN, Transkript übersetzt) | 1:16 h | Shabti-Markt: Stufen, Neuwurf-Preise, Gold-Shabti 3.200 |
+| TAY5Pn2Ujjs | TheBorgGaming Golden Pyramid in 11 h (EN) | 20 min | Rang #35 weltweit, Gold-Strategie |
+| 03NzRQAt0g0 | Ramses303 Speedrun solo 2:03 (EN) | 2:06 h | Route |
+| Qg5wjI51_W4 | HeroGaming „HACKED … World Record“ | 34 min | Geld per Speicher-Editor: keine Absicherung |
+| 76ohvliLpF4 | kAN Gaming (übersetzt) | 54 min | Ersteindruck |
+| 1JZmwPrQKkg | JeromeACE (übersetzt) | 1:01 h | Ersteindruck |
+| YQlSjIETp3E | Titan100 100 % (DE) | 8:18 h | kompletter Lauf (noch nicht ausgewertet) |
+| NRO195K4lTs | Tiller4363 3-Spieler-Rekord 1:40 (EN) | 29 min | Koop-Speedrun |

@@ -6,7 +6,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 
 | Ordner | Spiel | Stand |
 |---|---|---|
-| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | v0.44, 9 Videos (~20 h), 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
+| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie, Ziel 100 % – Stand 74,7 % (`07-wissensmatrix.md`)**; v0.44, 19 Videos, Review-Auswertung, 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
 | [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“ – Vergleich, Formel, Querschnitt | Genre-Formel, Fortschrittskurven, UI-Muster, Enden |
 | [`genre/moon-sweepers/`](genre/moon-sweepers/00-studie.md) | Moon Sweepers (DragDrop Games) | 3 Komplettläufe, 31 Frames, Studie |
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |
@@ -37,6 +37,8 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
   04-ui-hud.md                  Layout, Fenster, Texte, Regeln
   05-feedback-audio-humor.md    Juice-Katalog, Audio, Humor, Onboarding, Meta, Schwächen
   06-technik-steuerung-markt.md Minispiele, Steuerung, Technik, Markt/Trichter, Forum-Lehren
+  07-wissensmatrix.md           (nur pyramids) was ist belegt, was fehlt – messbares Kenntnis-%
+  08-spielerstimmen.md          (nur pyramids) Steam-Reviews gewichtet: Lob, Kritik, Spielzeit, Käufertypen
   daten/                        maschinenlesbare Tabellen (Bauteile, Werte)
   frames/                       Standbilder aus Videos (JPG), Protokoll in notizen/
   notizen/                      Bildprotokolle je Video
