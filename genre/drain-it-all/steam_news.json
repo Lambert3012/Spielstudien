@@ -1,0 +1,47 @@
+{
+ "appnews": {
+  "appid": 5538810,
+  "newsitems": [
+   {
+    "gid": "1850460852997864",
+    "title": "🔧Demo update: smoother building, a radio, and remote storage",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852997864",
+    "is_external_url": true,
+    "author": "flygogo",
+    "contents": "[p]Thank you for all the feedback since the last update! [url=\"https://discord.com/invite/v8AfGSeNDv\"]Join the Discord[/url][/p][p][dynamiclink href=\"https://store.steampowered.com/app/5561170\"][/dynamiclink][/p][h2]🔧 Building without the hitch[/h2][p]Every time you placed a pipe, a panel or a tank, the game rebuilt a whole chunk of your plant behind the scenes, and in a big yard you felt it as a short freeze.[/p][list][*][p][b]Placing and picking things up hitches far less[/b][/p][/*][*][p][b]No more stutter when switching hotbar slots[/b][/p][/*][*][p][b]Smoother play in built-up saves[/b][/p][/*][/list][h2]📻 New in the yard[/h2][list][*][p][b]A radio at the sell store.[/b] It sits on the ground by the bottle chute.[/p][/*][*][p][b]A cup anemometer[/b] on the sell store roof spins with the wind, so you can see when it's a good day for turbines.[/p][/*][*][p][b]Pipes can run under conveyor belts.[/b][/p][/*][*][p][b]Storage from anywhere.[/b] The new [b]Pocket Storage[/b] relic perk lets you open your storage with [b]Tab[/b] (D-pad up on a controller) wherever you are.[/p][/*][/list][h2]📊 The reservoir sign, redesigned[/h2][list][*][p]New [b]Remaining[/b] line in tonnes, and a [b]Speed[/b] line: how much water your plant actually takes out, averaged over the last few seconds.[/p][/*][*][p]When you reach the demo's 99% mark, the bar turns grey and the sign shows [b]Drained[/b]: your total keeps climbing as long as you keep pumping. [/p][/*][/list][h2]⚙️ Menus and settings[/h2][list][*][p]New [b]Audio[/b] tab with separate volumes, and a [b]Controls[/b] tab listing every key and button.[/p][/*][*][p]A frame rate limit in the Graphics tab. [/p][/*][/list][h2]✨ Also[/h2][list][*][p]Heavy rain uses a real recording.[/p][/*][*][p]Crates and several other models got cleanup and new detail.[/p][/*][*][p]Lots of smaller fixes and polish.  [/p][/*][/list][p]Keep draining! 💧[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1796022601,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5538810
+   },
+   {
+    "gid": "1850460852991959",
+    "title": "🚀 Demo update: Faster and smoother, multiple saves, and Co-op almost here!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852991959",
+    "is_external_url": true,
+    "author": "flygogo",
+    "contents": "[p]Thanks to everyone who grabbed the paper cup this week! This update is all about making the dam run smoother, especially once your plant starts to sprawl. [/p][p][dynamiclink href=\"https://store.steampowered.com/app/5561170/Drain_It_All_Demo/\"][/dynamiclink][/p][h2]⚡ Performance[/h2][list][*][p][b]Higher FPS in big saves:[/b] about 66 to 83 FPS in our test yard full of pumps, panels and turbines[/p][/*][*][p][b]Far fewer draw calls:[/b] a wind turbine went from 26 to 2, a Siphon Array from ~80 to ~12[/p][/*][*][p][b]Faster loading[/b], with the level cached after the first run[/p][/*][*][p][b]No more first-time stutters[/b] on your first scoop, splash or dive[/p][/*][/list][h2]✨ Also New[/h2][list][*][p]Three save slots with snapshots[/p][/*][*][p]Character customizer (wrench button on the main menu); press [b]U[/b] for third person[/p][/*][*][p]All 12 languages fully translated[/p][/*][*][p]Lots of fixes and polish[/p][/*][/list][h2]🤝 Co-op Is Coming VERY Soon![/h2][p]See that locked [b]Co-op[/b] button? Not for long! Host your save, invite friends on Steam, and build a team up to 4 to drain the dam together: bucket chains, a shared plant and lift rides. Just watch out: with more players, pipes spring leaks and wires snap.[/p][p] [/p][p][url=\"https://store.steampowered.com/app/5538810\"]Wishlist & follow[/url] so you don't miss the launch, and [url=\"https://discord.com/invite/v8AfGSeNDv\"]join the Discord[/url]! [/p][p]Keep draining! 💧[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1795831720,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5538810
+   },
+   {
+    "gid": "1850460852980970",
+    "title": "🥤 The Drain It All Demo Is Out Now!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980970",
+    "is_external_url": true,
+    "author": "flygogo",
+    "contents": "[p][b]The free demo of Drain It All is now live on Steam![/b] Scoop it, sell it, upgrade it, and start draining the reservoir one terrible idea at a time. [/p][hr][/hr][p]\n[dynamiclink href=\"https://store.steampowered.com/app/5561170\"][/dynamiclink][/p][h2]💧 What's in the demo[/h2][list][*][p]🥤 [b]A paper cup.[/b] Walk down to the water, scoop, walk back, sell. Each cup earns you exactly one cent.[/p][/*][*][p]🪣 [b]Bigger containers.[/b] Bottles, jugs, buckets, barrels. Your arms will notice.[/p][/*][*][p]⚙️ [b]Pumps.[/b] Start with a hand pump you work yourself, then wire up pumps that run on their own.[/p][/*][*][p]🔧 [b]Pipes, wires and tanks.[/b] Lay out your first water plant on the yard above the dam.[/p][/*][*][p]🧪 [b]Filters and bottling lines.[/b] Clean water sells for more than lake water, and bottling lines send it straight to the sell kiosk.[/p][/*][*][p]☀️ [b]Solar and wind power[/b], plus weather that ruins your power budget.[/p][/*][*][p]🌧️ [b]Rain.[/b] Yes, into the dam.[/p][/*][*][p]🤿 [b]Something under the water.[/b] Dive in and find what the reservoir has been hiding.[/p][/*][/list][p]The demo covers the start of the plan, a couple of hours of play. The full game takes you all the way to the bottom.[/p][hr][/hr][h2]💬 Tell us what you think[/h2][p]This is the first time Drain It All has been out in the wild, and your feedback shapes the full release.[/p][list][*][p]🐛 Found a bug?[/p][/*][*][p]🌀 Built a ridiculous pipe network?[/p][/*][*][p]🥤 Have strong opinions about the paper cup?[/p][/*][/list][p]Come tell us! 👉 [b][url=\"https://discord.gg/v8AfGSeNDv\"]Join the Drain It All Discord[/url][/b][/p][hr][/hr][h2]⭐ Wishlist the full game[/h2][p]If you enjoy the demo, please [b]wishlist Drain It All[/b] on Steam! thanks[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1795609395,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 5538810
+   }
+  ],
+  "count": 3
+ }
+}

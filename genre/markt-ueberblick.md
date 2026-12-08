@@ -23,7 +23,7 @@ Quelle: Steam `appdetails` (Empfehlungen = Anzahl Reviews, Preis DE), YouTube-Be
 | 134 | Whack-A-Monster | 07/2026 | 7,19 € | – | Monster hauen, Skilltree |
 | 114 | Planet Harvester | 08/2026 | 6,15 € | – | fahren, ernten, Planeten mit Gefahren |
 | (gratis) | ✔ Every Last Grain | 12/2026 | Browser | 1–4 | jedes Sandkorn einer Wüste (Mana) |
-| (Demo) | Drain It All | 01/2027 | – | 1–4 | „A 10,000-ton dam to drain. One paper cup to start.“ |
+| (Demo) | ✔ Drain It All | 01/2027 | – | 1–4 | „A 10,000-ton dam to drain. One paper cup to start.“ |
 | (Demo) | One's Trash Another's Treasure | TBA | – | – | 500.000 Frachtkisten öffnen |
 
 ## Muster

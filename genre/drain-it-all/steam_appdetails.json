@@ -1,0 +1,203 @@
+{
+ "5538810": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Pump alles leer",
+   "steam_appid": 5538810,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >Du besitzt einen Pappbecher und einen Staudamm.</p><p class=\"bb_paragraph\" >Der Staudamm hält 10.240 Tonnen Wasser zurück.</p><p class=\"bb_paragraph\" >Das sind 40.960.000 Becher. Jeder bringt 1 Cent. An die Arbeit.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Fang klein an.</h2><p class=\"bb_paragraph\" >Geh runter zum Wasser, schöpfe, geh zurück, verkaufe. Kauf eine Flasche. Dann einen Kanister. Dann einen Eimer. Dann eine Handpumpe, weil deine Arme Beschwerde eingereicht haben.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Bau die Anlage, mit der du hättest anfangen sollen</h2><p class=\"bb_paragraph\" >Verlege Rohre, zieh Kabel, staple Tanks.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Pumpen</strong>, von einer Handpumpe, die du selbst bedienst, bis zu einem Siphonverbund mit 100 L/s</p></li><li><p class=\"bb_paragraph\" ><strong>Filter</strong>, vom Stofftuch bis zur Laborqualität, denn sauberes Wasser bringt mehr ein als Seewasser</p></li><li><p class=\"bb_paragraph\" ><strong>Abfüllanlagen</strong>, die die Produktion automatisieren und alles direkt zum Verkaufskiosk befördern</p></li><li><p class=\"bb_paragraph\" ><strong>Strom</strong>, damit alles läuft, und Wetter, das deine Energieplanung über den Haufen wirft</p></li></ul><p class=\"bb_paragraph\" >Ab und zu regnet es auch. Ja, in den Stausee.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Du besitzt einen Pappbecher und einen Staudamm.</p><p class=\"bb_paragraph\" >Der Staudamm hält 10.240 Tonnen Wasser zurück.</p><p class=\"bb_paragraph\" >Das sind 40.960.000 Becher. Jeder bringt 1 Cent. An die Arbeit.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/fd6df452172434b49d79d0348dfc7f7e.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Fang klein an.</h2><p class=\"bb_paragraph\" >Geh runter zum Wasser, schöpfe, geh zurück, verkaufe. Kauf eine Flasche. Dann einen Kanister. Dann einen Eimer. Dann eine Handpumpe, weil deine Arme Beschwerde eingereicht haben.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/190f105e8c40dc659a0af7e8c63c6135.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Bau die Anlage, mit der du hättest anfangen sollen</h2><p class=\"bb_paragraph\" >Verlege Rohre, zieh Kabel, staple Tanks.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Pumpen</strong>, von einer Handpumpe, die du selbst bedienst, bis zu einem Siphonverbund mit 100 L/s</p></li><li><p class=\"bb_paragraph\" ><strong>Filter</strong>, vom Stofftuch bis zur Laborqualität, denn sauberes Wasser bringt mehr ein als Seewasser</p></li><li><p class=\"bb_paragraph\" ><strong>Abfüllanlagen</strong>, die die Produktion automatisieren und alles direkt zum Verkaufskiosk befördern</p></li><li><p class=\"bb_paragraph\" ><strong>Strom</strong>, damit alles läuft, und Wetter, das deine Energieplanung über den Haufen wirft</p></li></ul><p class=\"bb_paragraph\" >Ab und zu regnet es auch. Ja, in den Stausee.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.poster.avif?t=1795766806\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.webm?t=1795766806\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/extras/f20ea5a7aaa1cc1cb3d6c5e9aff7aff5.mp4?t=1795766806\" type=\"video/mp4\"></video></span></p>",
+   "short_description": "Leere einen Stausee mit 10.000 Tonnen Wasser. Dein Anfang: ein Pappbecher. Verkaufe Wasser, kaufe Pumpen, baue eine Filter- und Abfüllanlage und entdecke, was auf dem Grund liegt. Ein inkrementelles Spiel aus der Ego-Perspektive über einen denkbar schlechten Plan.",
+   "supported_languages": "Englisch, Französisch, Italienisch, Deutsch, Spanisch – Spanien, Japanisch, Koreanisch, Brasilianisches Portugiesisch, Russisch, Chinesisch (vereinfacht), Türkisch, Chinesisch (traditionell)",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/bc33a89db686c6ad5271c4adfd012db702b16efd/header_german.jpg?t=1795766806",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/d6a34c087ac0da9aa71209c04feeb1131d6bbf39/capsule_231x87_german.jpg?t=1795766806",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/d6a34c087ac0da9aa71209c04feeb1131d6bbf39/capsule_184x69_german.jpg?t=1795766806",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li>Setzt 64-Bit-Prozessor und -Betriebssystem voraus<br></li><li><strong>Betriebssystem:</strong> Windows 10<br></li><li><strong>Prozessor:</strong> Intel Core i5 @ 2.5 GHz<br></li><li><strong>Arbeitsspeicher:</strong> 8 GB RAM<br></li><li><strong>Grafik:</strong> NVIDIA GeForce GTX 970<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Speicherplatz:</strong> 500 MB verfügbarer Speicherplatz</li></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"><li>Setzt 64-Bit-Prozessor und -Betriebssystem voraus</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Empfohlen:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "© 2026 FLYGOGO GAMES All rights reserved.",
+   "developers": [
+    "Flygogo Games"
+   ],
+   "publishers": [
+    "Flygogo Games"
+   ],
+   "demos": [
+    {
+     "appid": 5561170,
+     "description": ""
+    }
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Einzelspieler"
+    },
+    {
+     "id": 1,
+     "description": "Mehrspieler"
+    },
+    {
+     "id": 9,
+     "description": "Koop"
+    },
+    {
+     "id": 38,
+     "description": "Online-Koop"
+    },
+    {
+     "id": 48,
+     "description": "LAN-Koop"
+    },
+    {
+     "id": 22,
+     "description": "Steam-Errungenschaften"
+    },
+    {
+     "id": 28,
+     "description": "Volle Controllerunterstützung"
+    },
+    {
+     "id": 67,
+     "description": "Kamerakomfort"
+    },
+    {
+     "id": 68,
+     "description": "Benutzerdefinierte Lautstärkeregelung"
+    },
+    {
+     "id": 80,
+     "description": "#category_playable_at_your_own_pace"
+    },
+    {
+     "id": 74,
+     "description": "Spielbar ohne zeitgesteuerte Eingabe"
+    },
+    {
+     "id": 79,
+     "description": "Jederzeit speichern"
+    },
+    {
+     "id": 69,
+     "description": "Stereo-Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Familienbibliothek"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Gelegenheitsspiele"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulationen"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/c828bea11f92e9d140aaaad3d725aebb2fb8fb75/ss_c828bea11f92e9d140aaaad3d725aebb2fb8fb75.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/c828bea11f92e9d140aaaad3d725aebb2fb8fb75/ss_c828bea11f92e9d140aaaad3d725aebb2fb8fb75.1920x1080.jpg?t=1795766806"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/2e487721c28dd50744acdac856b7cc7ccd306f59/ss_2e487721c28dd50744acdac856b7cc7ccd306f59.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/2e487721c28dd50744acdac856b7cc7ccd306f59/ss_2e487721c28dd50744acdac856b7cc7ccd306f59.1920x1080.jpg?t=1795766806"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/2e1fab06ff648fd35f4cedb0ad8029d57b9d21e9/ss_2e1fab06ff648fd35f4cedb0ad8029d57b9d21e9.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/2e1fab06ff648fd35f4cedb0ad8029d57b9d21e9/ss_2e1fab06ff648fd35f4cedb0ad8029d57b9d21e9.1920x1080.jpg?t=1795766806"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/0adba6f082586181f1a0fa6367383976ffac2317/ss_0adba6f082586181f1a0fa6367383976ffac2317.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/0adba6f082586181f1a0fa6367383976ffac2317/ss_0adba6f082586181f1a0fa6367383976ffac2317.1920x1080.jpg?t=1795766806"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/3fbe00aabed07d8e78d8a3f2a994e8dfdaf7f048/ss_3fbe00aabed07d8e78d8a3f2a994e8dfdaf7f048.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/3fbe00aabed07d8e78d8a3f2a994e8dfdaf7f048/ss_3fbe00aabed07d8e78d8a3f2a994e8dfdaf7f048.1920x1080.jpg?t=1795766806"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/0309e78d09f5e933b31d02fe021c4c8ec7362edb/ss_0309e78d09f5e933b31d02fe021c4c8ec7362edb.600x338.jpg?t=1795766806",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/0309e78d09f5e933b31d02fe021c4c8ec7362edb/ss_0309e78d09f5e933b31d02fe021c4c8ec7362edb.1920x1080.jpg?t=1795766806"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257491417,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257491417/91a516d73727b78e42a574ca0ae6a051836a7a17/movie_600x337.jpg?t=1795574658",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5538810/905965433/0ebf23dea9ce488fb3d955816965da274035e378/1795573925/dash_av1.mpd?t=1795574658",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5538810/905965433/0ebf23dea9ce488fb3d955816965da274035e378/1795573925/dash_h264.mpd?t=1795574658",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5538810/905965433/0ebf23dea9ce488fb3d955816965da274035e378/1795573925/hls_264_master.m3u8?t=1795574658",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": true,
+    "date": "20. Jan. 2027"
+   },
+   "support_info": {
+    "url": "",
+    "email": "flygogo.studio@gmail.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5538810?t=1795766806",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538810/afa5a300669335a07bd3225eb29034cf590f4b52/page_bg_raw.jpg?t=1795766806",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}
