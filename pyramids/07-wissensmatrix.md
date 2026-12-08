@@ -15,7 +15,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 94 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
-| E Spielerfigur | 6 | 3 | 3 | 0 | 75 % |
+| E Spielerfigur | 6 | 4 | 2 | 0 | 83 % |
 | F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **61** | **22** | **0** | **86,7 %** |
+| **Gesamt** | **83** | **62** | **21** | **0** | **87,3 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -83,8 +83,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 ## E Spielerfigur
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
-| Werte und Wirkung (Stärke, Tempo …) | ◐ | Stärke 10 → 14 Steine (Start 3), Tempo 14 → 9 m/s; Kurve dazwischen offen |
-| Level-/XP-Kurve (bis 100) | ◐ | Stufe 1→2 ≈ 100 XP, 13→14 = 457 XP; Hantel-Druck 2,6–2,8 XP mit Schweißband; Form der Kurve offen |
+| Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo bis „Top speed 9 m/s“ (L14); Ausdauer/Geschick über Ausrüstung (02 §7) |
+| Level-/XP-Kurve (bis 100) | ◐ | XP je Stufe ≈ 100 · L^0,59 aus 2 Punkten (L1 100, L13 457); Summe bis L100 ≈ 95.000 passt zu gemessenen 13.000–50.000 XP je Laufband-Lauf mit ×50 und L97–100 in einer Sitzung. Dritter direkter Punkt fehlt |
 | Training-Minispiele | ✔ | 06 §1 |
 | Hitze: Stufen, Folgen, Gegenmittel | ◐ | startet erst ab 250 gesetzten Steinen (Forum); Sterne über dem Kopf (verschwinden im Stand) → Kamel-Halluzination → Hitzschlag „Too much sun“ ohne Verlust; Segen „Ausgeruht“ −20 % für 1:30, Oven Mitts −40 %; Aufheizrate in Zahlen offen |
 | Ausrüstung: vollständige Liste | ✔ | Kleiderschrank (300 Münzen, ab 150 Steinen), Reiter u. a. HEAD und CAPSTONE. 4 Schuhe (Reed Runners Gehen +5 %, Papyrus High-Tops Springen +10 %, Camel-Cushion Trainers Last −30 %, selten Golden Sole Kicks), 4 Handschuhe (Linen Wraps 2/Klick = Ziel + nächste freie Zelle, Oven Mitts 2/Klick + Hitze −40 %, Leather Mitts 3/Klick, selten Gilded Gauntlets 4/Klick); alle nur beim Händler; Wirkungen in 4 Transkripten bestätigt. Hüte nur kosmetisch (6 DLC-Hüte, Shabti-Hüte per Profil) |
