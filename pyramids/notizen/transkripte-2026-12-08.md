@@ -42,8 +42,18 @@ Nicht abrufbar, weil die Untertitel abgeschaltet sind: B_KuVIJZvTo (Solo 1:22:59
 - Stärke: Start 3 Steine, **Stärke 10 → 14 Steine** tragen. Später 60, 81 und 90 Steine (mit Basar-Upgrades, Koloss und Ausrüstung).
 - Tempo: Stufe 14 → **9 m/s** Höchsttempo auf dem Laufband.
 - Training hat keine Tagesgrenze und keine Ausdauer. Ein Spieler trainiert am Start 30 min auf Stufe 10–14, was die frühe Pyramide stark verkürzt. Das wirkt wie ein Loch in der Balance; auf dem Laufband reicht abwechselnd W/S, um die Höchstgeschwindigkeit zu halten.
-- Segen „Hitzezunahme −20 %“ taucht einfach auf; die Herkunft bleibt im Video unklar (vermutlich Tempelkatze/Kamel oder ein Getränk).
+- Segen **„Ausgeruht“: Hitzeaufnahme −20 % für 1:30 min**. Er erscheint links oben nach einer Pause im Schatten bzw. nach der Durchsage „Lunchbreak“ (Titan100 1:04:41, JeromeACE 0:41:56).
 - Ohnmacht durch Hitze passiert auch Profis: 44,4 % aller Spieler holen den versteckten Erfolg „Too Much Sun“.
+
+### Hitzesystem in Stufen (aus 6 Videos rekonstruiert)
+1. **Schwindel:** Das Bild wackelt („Ist bei euch auch alles so wackelig?“), die Figur sagt „Es ist zu heiß“.
+2. **Halluzinationen:** Ein Kamel steht in der Wüste, winkt und verschwindet, wenn man hingeht. Im Koop sieht nur der Betroffene es, was zu Gesprächen wie „Ich habe Steves Kamel gesehen“ führt. Reviews vergleichen das mit der Wahnsinnsanzeige aus *Eternal Darkness*.
+3. **Hitzschlag:** Meldung „Zu viel Sonne“, die Figur fällt um und steht **fast sofort an Ort und Stelle** wieder auf. Kein Verlust an Steinen oder Geld (Rizzoli: „Das war's schon? Ich bin einfach wieder da?“).
+- Gegenmittel: Schatten (Sonnensegel), Wasserkrug (E = „kühler Schluck“, beendet die Halluzinationen eine Weile), Ayran, Çay (keine Ohnmacht), Segen „Ausgeruht“.
+- *Absicht:* Die Strafe ist fast null, der Witz ist groß. Hitze ist ein **Humor- und Rhythmus-System** (kleine Pausen erzwingen, Koop-Geschichten erzeugen), keine echte Gefahr. Darum holen 44 % den Ohnmacht-Erfolg, und niemand beschwert sich darüber in den Reviews.
+
+### Frühe Shabti lohnen sich kaum
+- Ein billiger Shabti am Bauplatz bringt laut Anzeige **1 Münze pro Minute**; bei ~400 Kaufpreis heißt das 400 min Amortisation (JeromeACE 0:24:50). Die Anzeige rechnet den Ertrag also offen vor, und Spieler ziehen daraus sofort Schlüsse. Das passt zur Review-Kritik „Arbeiter werden zu teuer“.
 - Ofenhandschuhe („oven mitts“) im Kleiderschrank: 5.600 Münzen. Kleiderschrank-Plätze stehen zuerst als „coming soon“ da und sind in Wahrheit Kaufware (Spieler empfindet das als irreführend).
 
 ## Ende

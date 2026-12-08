@@ -81,9 +81,9 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 
 ## 7. Spielerkörper (Werte, Training, Hitze)
 
-- **Werte:** Stärke (Tragen, Eimer, Meißel), Tempo (Laufen), weitere über Ausrüstung. Level bis 100.
+- **Werte:** Stärke (Tragen, Eimer, Meißel), Tempo (Laufen), weitere über Ausrüstung. Level bis 100. Messpunkte: Stärke 10 → 14 Steine (Start 3), Tempo 14 → 9 m/s. Training kennt keine Tagesgrenze; wer am Anfang 30 min trainiert, überspringt einen Teil der frühen Schleife.
 - **Training als Minispiel:** Laufband (W schnell tippen, Band beschleunigt, Ziel ~14 m/s), Hantelbank (LMB wenn Nadel im Goldbereich, Leertaste einrasten, Combo-Zähler, „PERFECT! +12“, ×4 XP). Pharaonen-Laufband 2,5× XP. Team-Upgrade „Gym Gear“ bis ×50 Trainings-XP.
-- **Hitze:** Sonne heizt auf; Schatten, Sonnensegel, Wasserkrug, Liege, Getränke kühlen. Zu heiß → Ohnmacht (versteckter Erfolg „Too Much Sun“). Statusmarke „IM SCHATTEN“ unter dem Geld.
+- **Hitze:** Sonne heizt auf; Schatten, Sonnensegel, Wasserkrug, Liege, Getränke kühlen. Zu heiß → drei Stufen: Bild wackelt → **Halluzination** (winkendes Kamel, das beim Näherkommen verschwindet; nur der Betroffene sieht es) → Hitzschlag „Zu viel Sonne“: umfallen, fast sofort wieder aufstehen, ohne Verlust (versteckter Erfolg „Too Much Sun“, 44 % aller Spieler). Segen „Ausgeruht“ nach einer Pause: Hitzeaufnahme −20 % für 1:30. Statusmarke „IM SCHATTEN“ unter dem Geld.
 - *Absicht:* Wartezeiten (Trocknen) werden mit eigener Verbesserung gefüllt; Hitze erzwingt kleine Pausen und gibt Gebäuden wie Sonnensegel einen Sinn. Spieler finden das nervig-lustig („Wieso muss ich aus der Sonne raus?“) – bewusst leichte Reibung.
 
 ## 8. Shabti (Arbeiter)
