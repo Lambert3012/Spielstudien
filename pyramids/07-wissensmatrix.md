@@ -61,7 +61,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Gold-Kette (Sieb, Wiege, Tiegel, Weißglut) | ✔ | 02 §4 |
 | Gravur: Qualität → Faktor, Presse, Shabti-Graveur | ✔ | ×0,5/0,9/1,6/3 bei schlampig/47/72/100; Presse Platte 3 = 95–100; Shabti 56–97 nach Geschick (notizen/transkripte-2026-12-08) |
 | Energie: Quellen, Lastmodell, Überlast | ✔ | 02 §5 |
-| Lastwerte **aller** Verbraucher | ◐ | Presse 12, Bagger 10, Wiege 6, Ofen 4, Blasebalg 4 je rpm; offen: Ziegelpresse, Zahnrad-Greifer, Polierrad |
+| Lastwerte **aller** Verbraucher | ◐ | Presse 12, Bagger 10, Wiege 6, Ofen 4, Blasebalg 4, **Polierrad 4** je rpm (aus Getriebe-Tooltip „needs 552 · Printing Press −414 and 1 more“, im Modell geprüft). Offen: Ziegelpresse, Zahnrad-Greifer. Widerspruch: Guide 0.44 sagt „Überlast = langsamer“, Grand-Frame zeigt „Overloaded … → stopped“ |
 | Logistik (Bänder, Sortierer, Stapler, Fernlieferung) | ✔ | 02 §6 |
 | Crew-Plätze je Gebäude | ✔ | 46 Bauteile mit Plätzen (1–5); die übrigen 34 sind Bänder, Werkzeuge, Möbel und Upgrades ohne Arbeitsplatz. Kurbel 1, Wasserrad 2, Schreibtisch 1 am 08.12. nachgetragen |
 | Endfabrik-Rechnung | ✔ | 02 §4 |

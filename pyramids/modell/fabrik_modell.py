@@ -10,14 +10,15 @@ QUELLE = {  # getragene Last (unabhängig von der Drehzahl der Leitung)
     "Wasserrad": 256, "Wasserrad+1 Shabti": 320, "Wasserrad+2 Shabti": 360,
     "Tretrad (1 Shabti, 16 rpm)": 320, "Handkurbel (1 Shabti, 8 rpm)": 64,
 }
-LAST_JE_RPM = {"Presse": 12, "Lehmbagger": 10, "Wiege": 6, "Glasurofen": 4, "Blasebalg": 4}
+LAST_JE_RPM = {"Presse": 12, "Lehmbagger": 10, "Wiege": 6, "Glasurofen": 4, "Blasebalg": 4,
+               "Polierrad": 4}  # Polierrad aus Getriebe-Tooltip (Borg mmKJI_LIy1E 18:37) abgeleitet
 MIN_RPM = {"Presse": 8, "Blasebalg": 4}  # darunter steht die Maschine
 MAX_NUTZ_RPM = 32                        # mehr bringt nichts
 
 
 def leitung(quellen, maschinen, soll_rpm):
     """Eine Welle: alle Maschinen drehen gleich schnell. Übersetzungen (Speed Cogs) heben die
-    Drehzahl, kosten aber selbst keine Last. Überlast -> Leitung dreht proportional langsamer."""
+    Drehzahl, kosten aber selbst keine Last. Überlast -> laut Guide 0.44 proportional langsamer; ein Grand-Video (Version unklar) zeigt dagegen "Overloaded ... stopped"."""
     kapazitaet = sum(QUELLE[q] for q in quellen)
     bedarf = sum(LAST_JE_RPM[m] for m in maschinen) * soll_rpm
     ist_rpm = soll_rpm * min(1.0, kapazitaet / bedarf) if bedarf else soll_rpm
@@ -72,4 +73,13 @@ if __name__ == "__main__":
     _, _, bedarf, _ = leitung(["Wasserrad"], ["Presse"] * 16, 32)
     print(f"     16 Pressen @32 rpm brauchen {bedarf} Last = {bedarf / 256:.0f} nackte Wasserräder "
           f"oder {bedarf / 360:.1f} mit je 2 Shabti (Limit 16 je Gebäude)")
+    # Getriebe-Tooltip (Grand, Schicht 1): "machines need 552 stress, the line makes 460 ·
+    # On this line: Treadwheel +460, Treadwheel, Printing Press -414 and 1 more (Polishing Wheel)".
+    # Gleiche Welle = gleiche rpm -> Presse 414 / 12 = 34,5 rpm; Rest 138 / 34,5 = 4 je rpm.
+    rpm_welle = 414 / LAST_JE_RPM["Presse"]
+    _, _, bedarf, _ = leitung([], ["Presse", "Polierrad"], rpm_welle)
+    alles.append(pruefe("Presse + Polierrad auf einer Welle, Bedarf", bedarf, 552))
+    ist, kap, _, _ = leitung([], ["Presse", "Polierrad"], rpm_welle)
+    print(f"     bei 460 Kapazität liefe die Welle mit {rpm_welle * 460 / 552:.1f} statt {rpm_welle:.1f} rpm "
+          f"(das Spiel meldet trotzdem 'stopped': Mindest-rpm oder Aus bei Überlast)")
     print("ALLES OK" if all(alles) else "ABWEICHUNG – Modell prüfen")
