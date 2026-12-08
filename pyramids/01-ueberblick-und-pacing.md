@@ -52,14 +52,16 @@ Gemessene Kurve (Trymacs, 2 Spieler, Spielzeit laut Abspann 7 h 8 min, Video ges
 
 **Form der Kurve:** schnell (Freude) → zäh um 5.000–7.000 (Umbau auf Gold/Fabrik, „das Tal“) → explosiv am Ende (Goldfabrik + kleine obere Schichten). Das Tal ist die Stelle mit den meisten Beschwerden in den Videos; der Grand-Modus entschärft sie, indem dort alles von Anfang an frei ist.
 
-**Zweite Kurve: Solo-Speedrun, ungeschnitten** (Ramses303, 03NzRQAt0g0, Endzeit 2:03:38, Videozeit ≈ Laufzeit):
+**Zweite Kurve: Solo-Speedrun, ungeschnitten** (Ramses303, 03NzRQAt0g0, Endzeit 2:03:38; Schicht 1–3 aus der Split-Anzeige im Bild, der Rest aus Kopfzeile und Transkript):
 
-| Laufzeit | 0:13 | 0:42 | 0:56 | 1:09 | 1:19 | 1:25 | ~1:33 | 1:38 | 1:42 | 2:03:38 |
+| Laufzeit | 0:13 | 0:42 | **0:56:30** | **1:09:23** | **1:19:47** | 1:24:40 | ~1:33 | ~1:38 | ~1:42 | 2:03:38 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Stand | 500 | 1.500 | Schicht 1 (2.601) | Schicht 2 (5.002) | Schicht 3 (7.211) | Schicht 4 (9.236) | 11.000 | Schicht 6 (12.766) | Schicht 7 (14.287) | 23.426 |
-| Anteil der Zeit | 10 % | 34 % | **45 %** | 56 % | 64 % | 69 % | 75 % | 79 % | 82 % | 100 % |
+| Stand | 500 | 1.500 | Schicht 1 (2.601) | Schicht 2 (5.002) | Schicht 3 (7.211) | 8.721 (Bild) | 11.000 | Schicht 5 (11.085) | Schicht 6 (12.766) | 23.426 |
+| Anteil der Zeit | 10 % | 34 % | **46 %** | 56 % | 65 % | 68 % | 75 % | 79 % | 82 % | 100 % |
 
-- **Die erste Schicht (11 % der Steine) frisst 45 % der Laufzeit**, auch bei einem Profi. Die Schichten 8–26 (39 % der Steine) gehen in ~21 min.
+- **Die erste Schicht (11 % der Steine) frisst 46 % der Laufzeit**, auch bei einem Profi. Nach Schicht 6 fehlen noch 45 % der Steine, und die gehen in ~22 min (18 % der Zeit).
+- Die Split-Anzeige des Speedrunners ist selbst ein Befund: Die Community misst den Lauf in **First Layer · Second Layer · Third Layer · 50 % Built · Extra Hands 3 · Capstone**. Das sind genau die Wendepunkte des Spiels.
+- Im selben Bild: Meilenstein-Banner nach Steinzahl **„7,000 BRICKS! · 29 % of the Great Pyramid · +300 coins for the team“**. Es gibt also neben den Höhen-Bannern auch Steinzahl-Banner mit Münzbonus, nicht nur 100/250/450.
 - Beide Kurven, Koop gemütlich und Solo optimiert, haben dieselbe Form: ein langer, handarbeitslastiger Anfang, dann Beschleunigung. Der Erfolgs-Trichter (größter Verlust vor „Foundations“) und die Review-Kritik („die erste Schicht von Hand ist langweilig“) messen dieselbe Stelle.
 - *Lehre:* Die Kurve beschleunigt von selbst, weil die Schichten quadratisch schrumpfen und die Fabrik linear wächst. Das macht das Ende stark, aber der Anfang muss eigene Anreize haben (hier: Goldstein-Event ab 200, Freischaltungen alle 50–100 Steine, Training).
 

@@ -12,19 +12,19 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 8 | 1 | 0 | 94 % |
-| B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
+| B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 94 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
 | E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
 | F Monumente, Küche, Ausrüstung | 5 | 4 | 1 | 0 | 90 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
-| I Technische Umsetzung | 6 | 2 | 4 | 0 | 67 % |
+| I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **55** | **28** | **0** | **83,1 %** |
+| **Gesamt** | **83** | **57** | **26** | **0** | **84,3 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -47,7 +47,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Münzformel (Lagenwert × Sorte × Sphinx × Gravur) | ✔ | 02 §0 |
 | Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen |
 | 102 Upgrades mit Kosten | ✔ | `daten/upgrades.json` |
-| Meilenstein-Boni | ◐ | nur solo 100/250/450; **Koop-Skalierung offen** |
+| Meilenstein-Boni | ✔ | Runde Steinzahlen (100, 175, 250, 450, 800, 1.000, 3.500, 7.000 …) mit Banner „N BRICKS! · x % · +Münzen for the team“; skaliert je Spieler (100 Steine: solo +80, zu zweit +160); Beispiele solo 800 → 240, 7.000 → 300 |
 | Händler (32 Angebote, Preisfaktor nach Steinen) | ✔ | `daten/haendler.json` |
 | Goldstein-Event | ✔ | 02 §4 |
 | Gemessene Fortschrittskurve | ✔ | Koop gemütlich (Trymacs) + Solo-Speedrun ungeschnitten (Ramses303): Schicht 1 = 45 % der Laufzeit |
@@ -76,7 +76,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | 7 Legenden | ◐ | Namen = echte historische Baumeister (Merer, Hemiunu, Imhotep …) als Designidee belegt; Spielwerte in keiner Quelle (Webrecherche 08.12. ergebnislos, SEO-Seiten widersprüchlich) |
 | Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
 | XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 4/5/6 → 197/218/237 XP, Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
-| Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
+| Rationen (Essen) – Verbrauch, Folgen | ◐ | laufende Münzkosten je Shabti („-1 Ration“-Text), Merkmale ½/×2; die Höhe zeigt das Spiel selbst nicht an (Forum fordert Anzeige) |
 | Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
 | Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
 
@@ -120,7 +120,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Engine Unity 6 (6000.4.10f1), DX12 | ✔ | Absturzmeldung |
-| Pyramide als Datenraster + Instancing | ◐ | Rekonstruktion |
+| Pyramide als Datenraster | ✔ | belegt: Meldung „Storehouse blocks 6 bricks … (9 bricks blocked by 3 things)“ = Belegung je Zelle; Gravurdaten je Stein mit früherer 20.000er-Obergrenze, beim Überschreiten wurden die Daten gelöscht, nicht nur die Anzeige (Forum); Lücken beim Wurf-Setzen. Instancing bleibt Vermutung |
 | Physik nur im Übergang (Wurf, Stapel) | ◐ | Rekonstruktion |
 | Simulation der Fabrik (Wellen-Lastverteilung, Gold-Kette) | ✔ | lineares Lastgesetz rekonstruiert, deckt alle Guide-Faustregeln exakt (`modell/fabrik_modell.py`) |
 | Datenmodell (Speicherstand) | ◐ | eine JSON-Datei je Welt (Slot), Backups; Inhalt nicht gesehen. Geld liegt unverschlüsselt im Speicher (Cheat-Video Qg5wjI51_W4) |
