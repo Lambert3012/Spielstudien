@@ -17,6 +17,9 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | [`genre/scrapscrap/`](genre/scrapscrap/00-studie.md) | SCRAPSCRAP (Maison Bap) | 100-%-Lauf, 15 Frames, Studie |
 | [`genre/chopping-trees/`](genre/chopping-trees/00-studie.md) | A Game About Chopping Trees (Space Raccoon) | 100-%-Lauf, 36 Patchnotes, 10 Frames, Studie |
 | [`genre/digging-a-hole/`](genre/digging-a-hole/00-studie.md) | A Game About Digging A Hole (DoubleBee) | 100-%-Lauf + Speedrun, 17 Ankündigungen, 10 Frames, Studie |
+| [`genre/one-million-coins/`](genre/one-million-coins/00-studie.md) | One Million Coins (OYU Games) | 100-%-Lauf, 9 Patchnotes, 9 Frames, Studie |
+| [`genre/digseum/`](genre/digseum/00-studie.md) | Digseum (Rat Monthly) | 3 Transkripte inkl. Ende, 14 Frames, Studie |
+| [`genre/dwarf-eats-mountain/`](genre/dwarf-eats-mountain/00-studie.md) | Dwarf Eats Mountain (Green Wizard) | 4 Transkripte inkl. Finale, 18 Patchnotes, 13 Frames, Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.

@@ -1,0 +1,281 @@
+{
+ "appnews": {
+  "appid": 4078200,
+  "newsitems": [
+   {
+    "gid": "1847920302231076",
+    "title": "(v1.5.2) Handful of fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302231076",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Fixed damage upgrades sometimes not properly applying until you restarted the game.\n[*] Fixed rituals sometimes not appearing in the hotbar.\n[*] Fixed some ritual cooldowns sometimes bugging out to absurd numbers.\n[*] Fixed Megapick sometimes spinning way too long before being thrown.\n[*] Calamity Totem can now only affect CDs that aren't already below 20% and also can't affect dwarves mid attack, which buffs it slightly and fixes a couple of bugs and visual discrepancies.\n[*] Mithril, Souls and Dwarves resources are now formatted above 1k.\n[*] More fixes trying to solve the rare crashes a couple of players are getting with very big bloated save files.\n[*] Localization fixes.\n[*] Performance improvements.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1793195626,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1843481262695960",
+    "title": "(v1.5.0) Japanese and Korean localization patch!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262695960",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[p]By the beard![/p][list][*][p][b]Added Japanese and Korean language support![/b][/p][/*][*][p]Fixed various dwarf damage upgrades sometimes improperly applying until game reload.[/p][/*][*][p]Fixed a lot of potential crashes related to massive numbers (BigNum) that would impact very late game states and large bloated save files.[/p][/*][*][p]Fixed a few timer issues in very late game states.[/p][/*][*][p]Optimized and safeguarded against a couple memory leaks for very late game states.[/p][/*][*][p]Fixed and added guards against a couple GUI related crashes.[/p][/*][*][p]Limited max mithril per mountain from mithrilLuck, so that absurd late game values do not cause an unending flood of mithril.[/p][/*][*][p]Added a small \"Close All\" button to the top left of the spelunker return panel.[/p][/*][*][p]Spelunker return panel queue is now limited to 30 max, to help with late game performance.[/p][/*][*][p]The little scientists drawn in the laboratory are visually capped to 50 now to help with late game performance.[/p][/*][*][p]Various minor performance optimization.[/p][/*][*][p]Few localization and text fixes.[/p][/*][*][p]Few minor bug fixes and tweaks.[/p][/*][/list][p][/p][p]The game is also 20% off for the next 7 days! Tell your fellow hungry dwarves who have yet to feast upon the great world spire! The time is nigh![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1789146825,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200
+   },
+   {
+    "gid": "1838407329270028",
+    "title": "(v1.4.0) Ritual hotbar and fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329270028",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list][*][p]Added a ritual hotbar. Lists all the rituals in a pre-set order and shows their hotkeys, cooldowns and costs. You can click on them to cast them. You can drag the hotbar around by the left hand area, or click on it to hide/collapse it.[/p][/*][*][p]Further hardened saves backup system against crashes/blackouts during prestige screen and other rare obscure ways that could cause the player to lose their prestige points. This was a lot of hard work that will hopefully actually bear fruit.[/p][/*][*][p]Fixed an issue where the player could be locked out from input due to a bug from the Foundations of Stone upgrade.[/p][/*][*][p]Buffed Denbreaker's Hail permanent damage increase when destroying a den from 0.2/0.4/0.6% to 0.4/0.8/1.2%.[/p][/*][*][p]Further reduced the gold, mithril and soul costs of Nuclear Research.[/p][/*][*][p]Megapick damage now scales diminishingly with miners, but the base damage is higher and there is no max cap.[/p][/*][*][p]The odds of getting quest artifacts such as Philosopher's Stone are now slightly increased per mountain level.[/p][/*][*][p]DPM/OPM panel positions now remain between prestiging.[/p][/*][*][p]Fixed a few steam achievements sometimes not being properly awarded.[/p][/*][*][p]Fixed some rare ritual cooldown loading bug that could make a ritual have days long CD.[/p][/*][*][p]Fixed a few missing text elements, localization issues and typos.[/p][/*][*][p]Fixed various tooltip issues and mismatches.[/p][/*][*][p]Fixed a couple rare crashes.[/p][/*][*][p]System preparations for future changes and upcoming localization support. ;)[/p][/*][*][p]Other minor fixes and tweaks.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1784665334,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200
+   },
+   {
+    "gid": "1834602721196514",
+    "title": "(v1.3.1) Hotfix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721196514",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Endless Artifacts can now be right-clicked to be auto-picked each time after 5 seconds. \n[*] Fixed the \"Collect all artifacts\" Steam Achievement not working due to endless artifacts.\n[*] Fixed some Ascension save issues.\n[*] Fixed Air Strike giving lower chance than it should.\n[*] Fixed a potential crash\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1780855312,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1834602721194707",
+    "title": "(v1.3.0.) Endless Artifacts, more QoF, Buffs and Fixes!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721194707",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Added Endless Artifacts. These special artifacts can be endlessly dropped by all artifact yielding mechanics, after all non-T5 artifacts have been collected. There are 3 types: 1. gives +0.5% damage to all dwarves, 2. gives +0.5% gold value to all ores, 3. gives +1 PP.\n[*] Added new T6 prestige upgrade: King Of The Spire - \"Rank 1: When reaching The Great World Spire, the event now automatically starts after 10 seconds. (This was moved here from Primordial Hunger). -Rank 2: The Great World Spire no longer stops you from progressing if you're missing any artifacts. Requires Ascension Rank 1. Rank 2 requires Ascension Rank 5.\n[*] Added two more ranks to the T6 prestige upgrade \"Vault of Gods\".\n[*] Buffed Air Strike damage from 20% to 30% base (thus from 60% to 90% at T4 Nuclear Research).\n[*] Air Strike rockets now use the Cannon's crit chance (it was static 5% before).\n[*] Further improved how save file handling works, added a steam cloud rollback protection, and added another .sess.json save file type that keeps a snapshot of the save at session start, so that if all else fails, it at least reverts to that instead of the player losing everything.\n[*] Alchemy result panel now automatically closes after 6 seconds.\n[*] The \"Delete Save\" button and the \"Begin Game\" button in the prestige screen, now need to be held for a moment to prevent missclicks.\n[*] Fixed bugs that could sometimes spawn duplicate artifacts.\n[*] Fixed some GUI and Settings panel issues.\n[*] Fixed Insatiable Guzzler sometimes working improperly after using Great Inhale ritual.\n[*] Fixed other various minor issues, such as damage numbers not mirroring for wrecking ball, etc.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1780777351,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833968530894196",
+    "title": "(v1.2.2) Reinforced Saves and Some Tweaks",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530894196",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Added an internal save backup system, which acts as a safety net against silent write failures (AV locks, steam cloud, crash mid-write, sleep shenanigans, etc), to prevent those rare save losing cases.\n[*] Additional fixes for the bonus PP from previous hotfix resetting.\n[*] Reduced the costs of Railguns and Railgun Capacitor a bit.\n[*] Further reduced the costs of Nuclear Research and Air Strike, and increased the chance per tier of Air Strike.\n[*] Added the ability to right click on the mountain to toggle Eternal Feasting (auto-clicking) ON/OFF.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1780170799,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833968530891508",
+    "title": "(v1.2.1) PP Hotfix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530891508",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Hopefully safeguarded and fixed the terrible bug that would cause some players to lose all their PP after yesterday's patch. I'm not entirely clear why this happened, but I think it's related to improperly saving and corrupting the save file due to functions like PC sleep or battery death interfering, or antivirus / steam cloud lock, or something that would prevent the game from cleanly saving, especially if you disabled Auto-Save and/or Save-on-quit in the settings, which I suggest never disabling if you run the game idle for long periods. Sorry about that. As a small compensation every save file that prestiged at least once will get 50 PP when launching the game.\n[*] Primordial Hunger now has: \"After every 100%, the excess chance rolls for one more PP.\"\n[*] Fixed some additional Big Number rounding issues.\n[*] Fixed free scientists and runesmiths sometimes not spawning after buying Foundations of Stone.\n[*] Fixed Megapick sometimes weirdly falling to the ground if Clusterpick triggered.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1780069191,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833968530889309",
+    "title": "(v1.2.0) Chunky QoL, Buffs and Fixes Patch!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530889309",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Added ability to SHIFT + CLICK on dwarf unit or upgrade to buy it up to 3 times at once.\n[*] Added ability to CTRL + SHIFT + CLICK to buy an entire row of prestige upgrades (automatically spending all PP from left to right).\n[*] Added a new T6 prestige upgrade: Foundations of Stone - \"-Rank 1: You start the game with all non-prestige buildings already constructed. -Rank 2: Ctrl + Shift + Click any dwarf hire button to instantly buy all free units across all buildings at once. Requires Ascension Rank 1.\".\n[*] Added a new T6 prestige upgrade: Primordial Hunger - \"Every time you consume a mountain after level 100, you have +2% chance to gain +1 PP. Additionally, when reaching The Great World Spire, the event now starts automatically after 10 seconds. You can buy this upgrade 2 times per Ascension rank.\".\n[*] Buffed Massive Balls crit-damage-multiplier.\n[*] Buffed Wrecking Ball falling damage multiplier by flat +10% per tier and den damage multiplier by flat +5% per tier.\n[*] Buffed Artillery Mastery from 0.4/0.8/1.2/1.6% to 0.6/1.2/1.8/2.5% damage per specialist.\n[*] Buffed Air Strike chance from 2.0/2.5/3.0/3.5/4.0/4.5/5.0/6.0% to 4.0/5.0/6.0/7.0/8.0/9.0/10.0/12.0% and increased rocket count from 2-6 to 3-6.\n[*] Reduced the gold and mithril cost of Nuclear Research.\n[*] Reduced the gold and mithril cost of Air Strike.\n[*] Reduced the early mithril cost of Wrecking Ball.\n[*] Added number formatting to the Stats panel, which also prevents them from being cut off when massive.\n[*] Slightly buffed WindBomb power and radius, and doubled how much force it gains from I'm A Power Load.\n[*] Megapick now always hits both dens and mountain together.\n[*] Fixed prestiging very rarely deleting the save file on some systems. Hopefully. This was a very tough and frustrating bug to crack. I'm very sorry if you lost progress because of it, but if you wish, one of our lovely community members on the discord can help you get faster on the mountain eating horse by sharing a save file.\n[*] Fixed GPM Session Average and GPM Whole Run Average not properly refreshing/retaining after game reload.\n[*] Fixed prestige upgrades sometimes not applying or double-applying after game reload. This could've have indirectly buffed or nerfed some units.\n[*] Fixed the issue where if you had 0 spendable PP and reloaded the game during the prestige screen, the prestige screen would not reopen and you'd lose all the prestige bonuses.\n[*] Fixed Sound sometimes playing even when muted.\n[*] Fixed spelunker's PP base odds reduction resetting after game reload.\n[*] Total ore count now also displays ore count without ores carried by runners.\n[*] Fixed some late game Big Number issues, where damage could be displayed as 0 or 1.\n[*] Fixed and improved various texts and localizations.\n[*] Optimized saving/loading the game, which should make it faster in the very late game.\n[*] Other tweaks and fixes.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1779998482,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833334318574589",
+    "title": "(v1.1.0) Big Ascension Patch, and Other Buffs and Fixes!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318574589",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "This is the first pass at making Ascension more rewarding. If you have any other ideas or feedback, let me know.\n\n[list]\n[*] When you Ascend you now gain +25 PP per ascension rank, instead of +10 PP.\n[*] Added new T6 prestige upgrade: Ascended Gold Cache - \"Start the game with +25,000 gold per rank. You can buy this upgrade 1 time per Ascension rank.\".\n[*] Added new T6 prestige upgrade: Endless Mithril Fortune - \"Increases Mithril-Luck of all dwarves by +2. You can buy this upgrade 2 times per Ascension rank.\".\n[*] Added new T6 prestige upgrade: Ancestral Halls - \"After you Ascend you start with the following prestige upgrades already unlocked: Tier 1: Manufactorum and Spelunker's Guild. Tier 2: Geode Sanctum and Meadhall. Tier 3: Shrine.\".\n[*] Ascended Soul Cache now gives 2 souls per rank instead of 1.\n[*] Ascended Mithril Cache now gives 6 mithril per rank instead of 3.\n[*] Endless Conquest gives +0.25% damage and +0.10% per ascension rank, instead of +0.15% and +0.05%.\n[*] The 6 unit specific endless upgrades now give +5% damage per rank instead of +3%.\n[*] Golden World now makes all ores worth 0.30% more gold and +0.25% per ascension rank, instead of 0.25% and +0.15%.\n[*] Nauglamir T5 artifact (obtained from Triple Seal Gate) now has a new Passive effect: \"Whenever you gain PP from eating a mountain, you have 50% chance to gain double the amount.\".\n[*] Slightly buffed Mithril-Luck stat.\n[*] Buffed Mithril Pickaxes and added 3 more tiers.\n[*] Buffed Thunderboom Tips and added 3 more tiers.\n[*] Added hotkey \"I\" for Alchemy ritual. (I'm also looking into adding a \"hotbar\", where you can see all the ritual hotkeys and their current cooldowns!)\n[*] Made Alchemy increase its mithril cost every 25 uses instead of every 20.\n[*] Slightly buffed the chance of getting T5 artifacts with Treasure Hunters and Alchemy.\n[*] Made ore clicking feel better (it no longer goes on CD when there is no ore within range)\n[*] Made Great Maw collision box a bit bigger in hopes to prevent artifacts sometimes getting stuck right next to it.\n[*] Fixed Forge Artifact sometimes failing even though there were still T5 artifacts go give.\n[*] Fixed Tier 4 Runes obtained from Great Grom Altar from disappearing after reloading the game.\n[*] Fixed Great Mother Altar Tier 3 incorrectly affecting some costs.\n[*] Fixed Gorilla Arms not counting Cyberdwarf tier for its chance.\n[*] Fixed Denbreaker upgrades sometimes incorrectly affecting one unit more than others.\n[*] Fixed boss mountain sprites sometimes persisting too long.\n[/list]\n",
+    "feedlabel": "Community Announcements",
+    "date": 1779571627,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833334318572591",
+    "title": "Removal Of Boss-Forced-Prestiging, and More Buffs & Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318572591",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Dragon and Balrogg bosses no longer cause a \"game over\" and force you to prestige if you fail to beat them, instead they allow you to carry on just like Goblin King and Golem. This was done because I believe it no longer serves the intended purpose I initially envisioned and it only made the game less fun.\n[*] Buffed Great Duke Cannon base damage by 20.\n[*] Buffed Artillery Mastery scaling.\n[*] Buffed Air Strike scaling and doubled the bonus from Nuclear Research and Gyrocopters.\n[*] Slightly reduced gold costs of Great Duke Cannon upgrades.\n[*] Buffed POWER OVERWHELMING by +0.5 damage per tier.\n[*] Buffed C.L.U.S.T.E.R.P.I.C.K. and added another 2 tiers to it.\n[*] Buffed MEGAPICK base damage and scaling with miners.\n[*] Fixed Key Master sometimes not applying properly to Den drop chance.\n[*] Fixed Triune Prism sometimes not properly counting Stonecallers.\n[*] Fixed Laser Cannons incorrectly rounding their cooldown.\n[*] Fixed artifacts displaying English non-localized names in the hover-over tooltip.\n[*] Fixed Sanctification ritual not properly updating and saving its costs\n[*] Fixed Enchant Primal Power and Zealous Fury to display correct warning message.\n[*] Fixed being able to use ritual hotkeys before the rituals were unlocked\n[*] Fixed Laser Cannons and Great Duke Cannons losing their mithril cost after reload.\n[/list]\nMore buffs and fixes to follow.\nI also plan to make Ascension more rewarding.\nPlus various QoL stuff you guys suggested, and more.",
+    "feedlabel": "Community Announcements",
+    "date": 1779476551,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833334318570252",
+    "title": "Windowed Resizing and Linux Fixes, Plus Flamelord/Key Adjustments",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318570252",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Fixed various Windowed mode resizing, aspect ratio, black bars, GUI misalignment and resetting-after-prestige issues, hopefully for good. This should also fix the related Linux and Steam Deck issues.\n[*] Nerfed Flamelords a bit more. It's 2x damage now instead of 3x. And increased CD by 4 seconds. More might follow after tomorrow when I will take a better look at overall DPS picture in the late game, in order to buff all the other units that need a buff, so that Flamelords aren't the only dominant choice. \n[*] Buffed Key Master a bit more.\n[*] Couple other minor fixes and typos.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1779404228,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1833334318569348",
+    "title": "Small Balance Patch, First Of Its Kind",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318569348",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Boss artifacts now give more PP and beating the Great World Spire gives +30 PP.\n[*] Buffed the odds of getting T5 quest artifacts from Treasure Hunters, Forge Artifact and Alchemy.\n[*] Buffed how much Great Shabu Altar's Tier 1 increases the odds of getting T5 quest artifacts.\n[*] Buffed Key Master prestige upgrade and added another tier.\n[*] Rebalanced Flamelords\n[*] Buffed Great Duke Cannons\n[*] Buffed Alkahest Aperture\n[*] Buffed Sacred Drills\n[*] Buffed Railguns\n[*] Bunch of other minor balance tweaks\n[*] Fixed frogs sometimes being immortal\n[*] Fixed the Triple Seal Gate key exploit.\n[*] Added V-Sync button.\n[*] Various text and GUI fixes\n[/list]\n\nThere's still bunch more coming! The upcoming patches will have many other fixes and adjustments based on all your good feedback in the discord and steam forums. I appreciate all the passion and support!",
+    "feedlabel": "Community Announcements",
+    "date": 1779378021,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1832700592801914",
+    "title": "Another Dwarven Patch",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592801914",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list]\n[*] Fixed an issue where prestiging on a widescreen monitor would make the whole game stretched with wrong aspect ratio. (This can potentially still occur on some setups/situations so please let me know)\n[*] Fixed a bunch of visual upgrade-cost bugs.\n[*] Fixed various typos and localization issues, such as upgrade conditions in Cyrillic drawing incorrectly.\n[*] Fixed Steam's Screenshot function not working properly.\n[*] Fixed a bug where Restless Talisman could keep reapplying itself.\n[*] Various other smaller fixes and number tweaks.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1779223184,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1832700592799406",
+    "title": "First small patch",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592799406",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "-Fixed various GUI and misalignment issues (hopefully, but they could still appear after some circumstances so if they do please let me know)\n-Fixed supporter pack mohawk button in settings and skins not working.\n-Fixed steam achievements not always triggering properly and only triggering after exiting/restarting the game\n-Few other smaller fixes and tweaks",
+    "feedlabel": "Community Announcements",
+    "date": 1779133417,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1832700592798720",
+    "title": "DWARF EATS MOUNTAIN IS OUT NOW !!!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592798720",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[p]By the beard![/p][p][/p][p]I'm so happy to be finally letting the dwarves out of their holes![/p][p][/p][p]Thank you everyone who played the demo, shared feedback, made videos and wishlisted the game! Your support genuinely helped make this release happen.[/p][p][/p][p]If you enjoy the game, leaving a review helps tremendously and really supports the launch. If you run into issues or have feedback, feel free to post on the forums or Discord.[/p][p][/p][p]I hope you all enjoy it, and I wish you all happy mountain feasting![/p][p][/p][p][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1779116482,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200
+   },
+   {
+    "gid": "1832700592796309",
+    "title": "DEM is launching in 24 hours!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592796309",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[p][b]DEM is launching in 24 hours![/b][/p][p][/p][p]The dwarves will be out of their holes tomorrow at [b]5 pm CEST / 8 am PDT.[/b][/p][p][/p][p]My beard is literally vibrating.[/p][p][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1779030042,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200
+   },
+   {
+    "gid": "1830797770242552",
+    "title": "Dwarf Eats Mountain releases on May 18th!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770242552",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[p]By the beard! [/p][p][/p][p][b]Dwarf Eats Mountain finally has a release date:  MAY 18th !!![/b] [/p][p][/p][p]While originally I hoped to launch in April, there were some tricky GUI issues due to localization, and other systems that needed reworking. Polishing and testing a voluptuous game like this takes time, so hopefully in the end the effort will be worth the wait! [/p][p][img src=\"https://cdn.discordapp.com/emojis/1458089227278356686.webp?size=44\"][/img] [/p][p]So prepare your pickaxes and tell your friends to wishlist the game if they haven't already. [/p][p]The age of dwarves is soon upon us![/p][p][/p][p][url=\"https://imgur.com/a/dwarf-eats-mountain-beer-nuke-ngCLi77\"]https://imgur.com/a/dwarf-eats-mountain-beer-nuke-ngCLi77[/url][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1777299421,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200
+   },
+   {
+    "gid": "1825093633190928",
+    "title": "[Demo] Small patch & Linux version is live",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825093633190928",
+    "is_external_url": true,
+    "author": "Green Wizard",
+    "contents": "[list][*][p]Added Linux client.[/p][/*][*][p]Fixed some steam cloud issues.[/p][/*][*][p]Fixed a bunch of bugs, such as harpoons sometimes failing to hit the highest den.[/p][/*][*][p]Various number tweaks.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1771712027,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 4078200,
+    "tags": [
+     "patchnotes"
+    ]
+   }
+  ],
+  "count": 18
+ }
+}
