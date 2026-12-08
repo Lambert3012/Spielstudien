@@ -1,7 +1,7 @@
 # Quadrillion Carrots – Studie (Stand 08.12.2026)
 
 > „Ernte absurd viele Karotten in einem Incremental-Spiel aus der Egoperspektive. Beginne mit bloßen Händen, schalte Werkzeuge frei und kaufe Roboter.“ TryMyGames / Publisher Own It Interactive, Release **03.12.2026**, **4,66 €**, Solo, Win + Linux, Steam Deck verifiziert, Controller. 1.043 Empfehlungen nach 5 Tagen. Videos: DangerouslyFunny 727.000 (Demo), Skoottie „I Played 100%“ 550.000, Idle cub 392.000, DangerouslyFunny 3,4 h 367.000, ImCade 322.000, Dex 123.000.
-> Quellen: Transkripte DangerouslyFunny (Demo, 51 min, dt. Auto-Übersetzung), Skoottie 100 % (1:56 h), Dex (1:52 h); Bilder: stenwick „FULL GAME + ENDING – No Commentary“ (SimQA3JoC_E, 7:39 h) – 1 Bild 1092×614, Rest YouTube-Vorschaubögen 320×180 (Chrome-Aufnahme fiel aus); `steckbrief.md`, `steam_patchnotes.md` (12).
+> Quellen: Transkripte DangerouslyFunny (Demo, 51 min, dt. Auto-Übersetzung), Skoottie 100 % (1:56 h), Dex (1:52 h); Bilder: stenwick „FULL GAME + ENDING – No Commentary“ (SimQA3JoC_E, 7:39 h) – 3 scharfe Bilder (Feld-HUD, Upgrade-Menü, THE END), Rest YouTube-Vorschaubögen 320×180 (Chrome-Aufnahme fiel zeitweise aus); `steckbrief.md`, `steam_patchnotes.md` (12).
 
 ## 1. Kernschleife (Ego-3D)
 ```
@@ -15,10 +15,10 @@ Karotte ziehen (Klick → Halten, große Karotten beidhändig / mehrere Züge)
 - Die Zahl im Titel ist ein Witz: Felder haben 200, 2.000, 7.500, 11.000 … Karotten; Spieler fragen sich die ganze Zeit „Gibt es wirklich eine Billiarde?“.
 
 ## 2. Werkzeug-Leiter und Roboter
-- **Werkzeuge:** Hände → Rechen → Heugabel („Länge ×2“, Schwung reißt Reihen heraus) → **Staubsauger** (zieht *und* saugt Karotten aus dem Boden) → Raketen-/Granatwerfer (Bazooka) → Cluster-Bomben → Bumerang; Kettenkran am Ende. Unten links Werkzeugleiste mit Symbolen.
-- **Roboter** (11/14 im Ende-Bild): Pflücker, Sammler, Verkäufer (tragen Kisten), werden einzeln in der Welt **gefunden** (graue Plätze) und dann gekauft/aufgerüstet. „Beacon“: alle aktiven Roboter teleportieren dorthin; später nimmt man die Crew in neue Gebiete mit.
+- **Werkzeuge (8, laut Endstatistik):** Hände → Heugabel („Länge ×2“, reißt Reihen heraus) / Rechen (sammelt) → **Karotten-Staubsauger** (zieht *und* saugt) → Granatwerfer (Upgrade Cluster-Bomben) → Bumerang → Air Strike (Kettenkran-Gag) + Beacon. Unten links Werkzeugleiste mit Symbolen.
+- **Roboter** (11/14 im Ende-Bild): Plucker (zieht), Collector (sammelt), Robot (trägt Kisten zum Verkauf), werden einzeln in der Welt **gefunden** (graue Plätze) und dann gekauft/aufgerüstet. „Beacon“: alle aktiven Roboter teleportieren dorthin; später nimmt man die Crew in neue Gebiete mit.
 - Dex/Skoottie: Phase „Ich bin besser als meine Roboter“ → später „die Crew macht das Labyrinth, ich gehe nach draußen“ = Übergang Hand → Agenten.
-- **Upgrade-Menü** (hell, Papier-Look): Reiter Tools / Robots / Character …, Raster aus runden Symbolen mit Stufen (Max, 2/4, 6/8), rechts Detail „Firing Range – Grenade launcher – Range +X – 3.975“ mit Kaufknopf. 299 Upgrades insgesamt.
+- **Upgrade-Menü** (hell, Papier-Look, Reiter Player / Tools / Robots / Map, Q/E blättern): je Werkzeug eine Zeile – großes Werkzeugsymbol (grün gefüllt = Fortschritt) + runde Upgrade-Kacheln mit Stufe (Max, 2/8, 4/5), **roter Punkt = jetzt kaufbar**; rechts Detail „Firing Range – Fire grenades farther – Range 20.5 → 25 – 3.975“, Tasten „Space Purchase / Esc Back“; oben zweite Währung (blauer Stern 5) und Geld 6.064,38. 299 Upgrades insgesamt.
 
 ## 3. Welt und Nebensysteme
 - Handgebaute Gebiete mit Toren: Skylight Field (Tutorial) → Terraced Hills → großes Beet → Labyrinth (Maze) → The Mesa / The Moon → Höhle mit Bergbau-Aufzug → Weizenfelder → The Great Gate (Finale).
@@ -29,7 +29,7 @@ Karotte ziehen (Klick → Halten, große Karotten beidhändig / mehrere Züge)
 
 ## 4. Ende
 - Großes Tor öffnen → letzte Karotte → man **trinkt** sie und verwandelt sich in eine Karotte; Roboter-Szene (ein Roboter wütend rot, einer grün); Pointe: unter der Erde leben Kaninchen. Ergebnis **„98,9 % der Karotten“**.
-- **„THE END“-Statistik** (Urkunde): Carrots 98,90 %, Coins, Play time 8:00:19, Chests 5/17, Collectibles 3/10, Tools 6/8, Upgrades 163/299, Robots 11/14, Sell points 35/37, Longest box sale 8,8 m, Targets 3/25, Coin piles 0/20 + je Werkzeug „Pulled / Collected“ + Kaninchen-Zähler.
+- **„THE END“-Statistik** (Urkunde): Carrots 98,90 %, Coins, Play time 8:00:19, Coins 196.104,48, Chests 5/17, Collectables 3/10, Tools 6/8, Upgrades 183/299, Robots 11/14, Sell points 35/37, Longest box sale 0,8 m, Targets 3/25, Coin piles 0/20; Spalte **Tools** je Werkzeug Pulled/Collected (Heugabel 293.131 gezogen, Staubsauger 236.035 gesammelt, Hände nur 1.789), Spalte **Robots** (Plucker 124.265, Collector 426.241, Robot 540 Kisten), Beacon 47 Platzierungen → zeigt, wer die Arbeit gemacht hat (Hand vs. Maschine).
 - **NG+:** „Übernehme den Fortschritt deines letzten Laufs, bepflanze jedes Feld neu“ → 100 %-Jagd (Sammelstücke, Ziele, alle Verkaufsstellen).
 
 ## 5. Markt (Wunschlisten-Kurve aus den Ankündigungen)
