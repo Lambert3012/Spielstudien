@@ -16,7 +16,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
 | E Spielerfigur | 6 | 3 | 3 | 0 | 75 % |
-| F Monumente, Küche, Ausrüstung | 5 | 4 | 1 | 0 | 90 % |
+| F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
 | I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **58** | **25** | **0** | **84,9 %** |
+| **Gesamt** | **83** | **59** | **24** | **0** | **85,5 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -96,7 +96,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | 5 Monumente: Steine, Segen, Materialfaktor | ✔ | 02 §9 |
 | Beten (Plätze, Abfall) | ✔ | 02 §9 |
 | Rezepte (9) | ✔ | vollständig; die 2 Leerstellen sind Sludge-Pech (Tiny Steps, Hiccups) ohne Segen |
-| Getränke-Minispiel | ◐ | Grundregeln bekannt, Qualitätsformel teilweise |
+| Getränke-Minispiel | ✔ | 3 Schritte (Gießen auf Linie + Zielfarbe mit LMB/RMB → Brauen mit Hitze halten durch Pusten → Tablett mit N Gläsern), Qualitätswort am Segen („Wässrig“ … „Perfect!“), Bauch voll = max. 2 Getränke; Toleranzen aus Wiki, Ablauf in 3 Frames bestätigt (02 §11) |
 | Kosmetik/DLC | ✔ | Supporter Pack (AppID 5666470): 6 Hüte, Hüte für Shabti, goldener Name in Chat und über dem Kopf, 7 eigene Schlusssteine (auch für alte Pyramiden, aus dem Hauptmenü). Rein kosmetisch |
 
 ## G Wertung

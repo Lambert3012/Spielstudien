@@ -144,6 +144,13 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 | Ra Bull | Honig + Sirup | Springen +35 %, Gehen +10 % | Einbruch danach |
 | Mystery Sludge | ? | 50 % Glück | Trippelschritte / Schluckauf |
 
+- **Minispiel am Herd in drei Schritten** (Frames Titan100 YQlSjIETp3E 5:59:26–6:00:16):
+  1. *Gießen:* Fenster mit Glas, gelber „LINIE“ und Farbprobe „DIESE FARBE“. LMB gießt Zutat 1, RMB gießt Zutat 2, SPACE = fertig. Anzeige „Farbe x % · Füllung y %“. Ziel: Mischfarbe treffen und bis zur Linie füllen (Wiki: Linie 80 %, Toleranz ±20 % Farbe / ±18 % Füllung, 25 s).
+  2. *Brauen:* Tooltip am Herd „Brewing … 6 % · Perfect! (98 %) · Hitze 82 %“; man hält die Hitze durch **Ins-Feuer-Pusten** (gleiche Geste wie beim Trocknen).
+  3. *Tablett:* „4 glasses of …“, Qualität, Wirkung; „E“ trinkt, gedrückt halten trägt das Tablett. Ein Glas pro Spieler, Rest für das Team.
+- **Qualität** wird als Wort an den Segen gehängt („Zahltagsbier · **Wässrig**“, „Perfect!“) und skaliert Stärke ×0,5–1,25 und Dauer ×0,7–1,3.
+- **„Dein Bauch ist voll“**: höchstens 2 Getränke-Segen gleichzeitig.
+- Unbekannte Mischungen bekommen beim Gießen einen Fantasie-Titel mit dem Untertitel „Geheimnisbrühe“ (z. B. „TAVŞAN KANI“ für Ziegenmilch + Tee) und werden zu Mystery Sludge. Das ist kein eigenes Rezept.
 - Tee servieren ist eine Award-Kategorie („Best Çaycı“). *Absicht: Koop-Rolle für Spieler, die nicht bauen wollen; jeder Buff hat einen Witz als Preis.*
 
 ## 12. Ausrüstung und Kleiderschrank
