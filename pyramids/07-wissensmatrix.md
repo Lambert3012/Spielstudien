@@ -61,7 +61,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Gold-Kette (Sieb, Wiege, Tiegel, Weißglut) | ✔ | 02 §4 |
 | Gravur: Qualität → Faktor, Presse, Shabti-Graveur | ✔ | ×0,5/0,9/1,6/3 bei schlampig/47/72/100; Presse Platte 3 = 95–100; Shabti 56–97 nach Geschick (notizen/transkripte-2026-12-08) |
 | Energie: Quellen, Lastmodell, Überlast | ✔ | 02 §5 |
-| Lastwerte **aller** Verbraucher | ◐ | nur Presse, Blasebalg, Kurbel, Rad bekannt |
+| Lastwerte **aller** Verbraucher | ◐ | Presse 12, Bagger 10, Wiege 6, Ofen 4, Blasebalg 4 je rpm; offen: Ziegelpresse, Zahnrad-Greifer, Polierrad |
 | Logistik (Bänder, Sortierer, Stapler, Fernlieferung) | ✔ | 02 §6 |
 | Crew-Plätze je Gebäude | ✔ | 46 Bauteile mit Plätzen (1–5); die übrigen 34 sind Bänder, Werkzeuge, Möbel und Upgrades ohne Arbeitsplatz. Kurbel 1, Wasserrad 2, Schreibtisch 1 am 08.12. nachgetragen |
 | Endfabrik-Rechnung | ✔ | 02 §4 |
@@ -73,7 +73,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | 4 Werte + Job-Gewichtung | ✔ | `daten/shabti_jobs.json` |
 | Effizienzformel (60 % + 4 %/Level), Sitzplatz-Abfall | ✔ | ebd. |
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
-| 7 Legenden | ◐ | Namen bekannt, **Wirkungen fehlen** |
+| 7 Legenden | ◐ | Namen = echte historische Baumeister (Merer, Hemiunu, Imhotep …) als Designidee belegt; Spielwerte in keiner Quelle (Webrecherche 08.12. ergebnislos, SEO-Seiten widersprüchlich) |
 | Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
 | XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 4/5/6 → 197/218/237 XP, Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
