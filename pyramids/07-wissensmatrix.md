@@ -14,17 +14,17 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | A Ziel, Struktur, Ende | 9 | 7 | 2 | 0 | 89 % |
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
-| D Shabti (Arbeiter) | 9 | 4 | 3 | 2 | 61 % |
+| D Shabti (Arbeiter) | 9 | 4 | 4 | 1 | 67 % |
 | E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
 | F Monumente, Küche, Ausrüstung | 5 | 3 | 2 | 0 | 80 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 1 | 1 | 70 % |
-| I Technische Umsetzung | 6 | 2 | 3 | 1 | 58 % |
+| I Technische Umsetzung | 6 | 2 | 4 | 0 | 67 % |
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **50** | **29** | **4** | **77,7 %** |
+| **Gesamt** | **83** | **50** | **31** | **2** | **78,9 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -77,7 +77,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
 | XP- und Level-Kurve der Shabti | ✗ | |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
-| Peitsche: Dauer, Streik-Schwelle | ✗ | nur „+50 % für Sekunden“ |
+| Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
 | Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
 
 ## E Spielerfigur
@@ -124,7 +124,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Physik nur im Übergang (Wurf, Stapel) | ◐ | Rekonstruktion |
 | Simulation der Fabrik (Wellen-Lastverteilung, Gold-Kette) | ✔ | lineares Lastgesetz rekonstruiert, deckt alle Guide-Faustregeln exakt (`modell/fabrik_modell.py`) |
 | Datenmodell (Speicherstand) | ◐ | eine JSON-Datei je Welt (Slot), Backups; Inhalt nicht gesehen. Geld liegt unverschlüsselt im Speicher (Cheat-Video Qg5wjI51_W4) |
-| Performance-Budget (Steine, Maschinen, Shabti) | ✗ | |
+| Performance-Budget (Steine, Maschinen, Shabti) | ◐ | Reviews: läuft flüssig auch auf integrierter Grafik, sofortiges Laden; nur leichtes Ruckeln beim Stapeln ganz oben; Mindest-GPU GTX 960. Interne Grenzen: Gebäude-Limit meist 16; Zahlen zu Draw Calls fehlen |
 
 ## J Präsentation
 | Punkt | Stand | Beleg / was fehlt |

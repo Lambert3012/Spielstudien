@@ -6,7 +6,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 
 | Ordner | Spiel | Stand |
 |---|---|---|
-| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie, Ziel 100 % – Stand 77,7 % (`07-wissensmatrix.md`)**; v0.44, 19 Videos, Review-Auswertung, 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
+| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie, Ziel 100 % – Stand 78,9 % (`07-wissensmatrix.md`)**; v0.44, 19 Videos, Review-Auswertung, 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
 | [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“ – Vergleich, Formel, Querschnitt | Genre-Formel, Fortschrittskurven, UI-Muster, Enden |
 | [`genre/moon-sweepers/`](genre/moon-sweepers/00-studie.md) | Moon Sweepers (DragDrop Games) | 3 Komplettläufe, 31 Frames, Studie |
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |

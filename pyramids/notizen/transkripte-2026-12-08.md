@@ -58,6 +58,13 @@ Nicht abrufbar, weil die Untertitel abgeschaltet sind: B_KuVIJZvTo (Solo 1:22:59
 - Gegenmittel: Schatten (Sonnensegel), Wasserkrug (E = „kühler Schluck“, beendet die Halluzinationen eine Weile), Ayran, Çay (keine Ohnmacht), Segen „Ausgeruht“.
 - *Absicht:* Die Strafe ist fast null, der Witz ist groß. Hitze ist ein **Humor- und Rhythmus-System** (kleine Pausen erzwingen, Koop-Geschichten erzeugen), keine echte Gefahr. Darum holen 44 % den Ohnmacht-Erfolg, und niemand beschwert sich darüber in den Reviews.
 
+### Peitsche des Aufsehers (aus 6 Stellen, Rumathandrial, Titan100)
+- Beschreibung im Shop: „Lass sie über deine Crew knallen. **+50 % Arbeit**. Übertreib es → sie **protestieren**.“ Freischaltung bei 100 Steinen.
+- Ein gepeitschter Shabti rennt sichtbar und entschuldigt sich mit Sprachzeile („Entschuldigung“, „Ich arbeite, jawohl, Aufseher“). Zu oft gepeitscht → Schild **Protest/Streik**, er arbeitet eine Weile nicht.
+- Die Peitsche trifft auch **Mitspieler** („Peitsch deine Freunde, um sie zu motivieren“). Ob das einen echten Boost gibt, finden die Spieler nicht heraus; es ist vor allem ein Koop-Witz („bitte peitsch mich“).
+- Pflege-Aufwand: Der Boost hält nur Sekunden, also müssen alle immer wieder gepeitscht werden. „Es ist voll anstrengend, alle auszupeitschen.“ Ein Spieler sieht mit regelmäßigem Peitschen „alle 10 Sekunden 100 Gold“. Die Peitsche ist damit eine **aktive Fähigkeit mit Überdosis-Strafe**: Sie belohnt Aufmerksamkeit, und die Strafe ist lustig statt hart.
+- Dauer und Streik-Schwelle in Zahlen sind weiter unbekannt.
+
 ### Frühe Shabti lohnen sich kaum
 - Ein billiger Shabti am Bauplatz bringt laut Anzeige **1 Münze pro Minute**; bei ~400 Kaufpreis heißt das 400 min Amortisation (JeromeACE 0:24:50). Die Anzeige rechnet den Ertrag also offen vor, und Spieler ziehen daraus sofort Schlüsse. Das passt zur Review-Kritik „Arbeiter werden zu teuer“.
 - Ofenhandschuhe („oven mitts“) im Kleiderschrank: 5.600 Münzen. Kleiderschrank-Plätze stehen zuerst als „coming soon“ da und sind in Wahrheit Kaufware (Spieler empfindet das als irreführend).
