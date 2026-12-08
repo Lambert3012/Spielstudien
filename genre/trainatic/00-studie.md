@@ -28,7 +28,7 @@ Fahrt starten → Zug fährt automatisch durch Gelände aus Blöcken (Bäume, St
 
 ## 4. Präsentation
 - Draufsicht-Pixelart, dunkler Grund je Gebiet (Waldgrün, Wüstenocker, Höhlenblau, Weltraum-Schwarz), Zug als bunte Pixelkette, Explosionen als gelbe Kreise, Orb-Balken lila oben.
-- Menüs schlicht: dunkle Kacheln, hellblaue Karten, Reiterleiste oben (milestones / crafting / science / upgrades), Knöpfe „manage train“ und grünes „start“ unten rechts.
+- Menüs schlicht: dunkle Kacheln, hellblaue Karten, Reiterleiste oben, die mit dem Fortschritt wächst (upgrades → + milestones, crafting → + science → + automation), Knöpfe „manage train“ und grünes „start“ unten rechts.
 
 ## 5. Warnung: das Finale (Review + Forum)
 - Weltraum-Gebiet ist ~100× schwerer: vom „unbesiegbaren Zug“ zum Sofort-Crash am ersten Felsen → Grind „wie das Spiel mehrfach von vorn“. Higher Plain Games brach ab; Steam-Forum ähnlich. Patch #7 (2 Tage nach Release) „balance changes to the end game … for those trying to grind out the end game“.
