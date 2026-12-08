@@ -15,7 +15,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
 | D Shabti (Arbeiter) | 9 | 4 | 3 | 2 | 61 % |
-| E Spielerfigur | 6 | 2 | 3 | 1 | 58 % |
+| E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
 | F Monumente, Küche, Ausrüstung | 5 | 3 | 2 | 0 | 80 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 1 | 1 | 70 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **50** | **28** | **5** | **77,1 %** |
+| **Gesamt** | **83** | **50** | **29** | **4** | **77,7 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -84,7 +84,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Werte und Wirkung (Stärke, Tempo …) | ◐ | Stärke 10 → 14 Steine (Start 3), Tempo 14 → 9 m/s; Kurve dazwischen offen |
-| Level-/XP-Kurve (bis 100) | ✗ | |
+| Level-/XP-Kurve (bis 100) | ◐ | Stufe 1→2 ≈ 100 XP, 13→14 = 457 XP; Hantel-Druck 2,6–2,8 XP mit Schweißband; Form der Kurve offen |
 | Training-Minispiele | ✔ | 06 §1 |
 | Hitze: Stufen, Folgen, Gegenmittel | ◐ | 3 Stufen (Schwindel → Kamel-Halluzination → Hitzschlag ohne Verlust), Segen „Ausgeruht“ −20 % für 1:30; Aufheizrate in Zahlen offen |
 | Ausrüstung: vollständige Liste | ◐ | Kategorien bekannt, Einzelteile nicht |

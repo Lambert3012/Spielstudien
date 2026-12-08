@@ -46,6 +46,7 @@ Nicht abrufbar, weil die Untertitel abgeschaltet sind: B_KuVIJZvTo (Solo 1:22:59
 ## Spielerfigur
 - Stärke: Start 3 Steine, **Stärke 10 → 14 Steine** tragen. Später 60, 81 und 90 Steine (mit Basar-Upgrades, Koloss und Ausrüstung).
 - Tempo: Stufe 14 → **9 m/s** Höchsttempo auf dem Laufband.
+- **XP-Kurve (zwei Messpunkte):** Stufe 1→2 braucht etwa 100 XP („oder weniger“), Stufe 13→14 braucht **457 XP**. Mit Schweißband (Trainings-XP ×2) bringt ein Hantel-Druck 2,6–2,8 XP. Ob die Kurve geometrisch (~×1,135 je Stufe) oder linear (~+30 je Stufe) wächst, lassen zwei Punkte nicht entscheiden.
 - Training hat keine Tagesgrenze und keine Ausdauer. Ein Spieler trainiert am Start 30 min auf Stufe 10–14, was die frühe Pyramide stark verkürzt. Das wirkt wie ein Loch in der Balance; auf dem Laufband reicht abwechselnd W/S, um die Höchstgeschwindigkeit zu halten.
 - Segen **„Ausgeruht“: Hitzeaufnahme −20 % für 1:30 min**. Er erscheint links oben nach einer Pause im Schatten bzw. nach der Durchsage „Lunchbreak“ (Titan100 1:04:41, JeromeACE 0:41:56).
 - Ohnmacht durch Hitze passiert auch Profis: 44,4 % aller Spieler holen den versteckten Erfolg „Too Much Sun“.
