@@ -11,20 +11,20 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
-| A Ziel, Struktur, Ende | 9 | 7 | 2 | 0 | 89 % |
+| A Ziel, Struktur, Ende | 9 | 8 | 1 | 0 | 94 % |
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
 | D Shabti (Arbeiter) | 9 | 4 | 4 | 1 | 67 % |
 | E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
-| F Monumente, Küche, Ausrüstung | 5 | 3 | 2 | 0 | 80 % |
+| F Monumente, Küche, Ausrüstung | 5 | 4 | 1 | 0 | 90 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
-| H Koop und Netz | 5 | 3 | 1 | 1 | 70 % |
+| H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
 | I Technische Umsetzung | 6 | 2 | 4 | 0 | 67 % |
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **50** | **31** | **2** | **78,9 %** |
+| **Gesamt** | **83** | **52** | **30** | **1** | **80,7 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -38,7 +38,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Freischaltungen je Schicht | ✔ | Gebäude-Freischaltungen enden bei 10.000 Steinen (Koloss, Topverdiener-Sphinx; `daten/bauteile.json` frei_ab max. 10.000). Danach kommen nur persönliche Upgrade-Stufen (Great Pithos L6, Extra Hands IV L7, Golden Urn L9), ab Schicht 10 nichts mehr: Die zweite Hälfte ist reine Ausbau- und Veredelungsphase |
 | Finale-Ablauf (Schlussstein → Wertung → Abspann → Mutterschiff → Weltkarte) | ✔ | Frames + Transkripte |
 | Alien-Ende / versteckter Erfolg | ✔ | 5K57kWshz3Y |
-| Grand / New Game+ Regeln | ◐ | „alles frei, Rangliste, ×4,52“; **offen: übernimmt NG+ etwas?** |
+| Grand / New Game+ Regeln | ✔ | Patch 0.42/0.43: nach der ersten Krönung auf der Karte „neue Pyramide“ wählbar; alle Baupläne (auch die des Händlers) und der Shabti-Markt ab Stein 1 offen; nur dort der Architektentisch (Wertung live); eigene Rangliste, Schummel-Pyramiden ausgeblendet; Neustart bei 0 Steinen (Frame grand_0400) |
 | Phasen eines Laufs | ✔ | 01 Phasen-Tabelle |
 
 ## B Wirtschaft und Zahlenkurven
@@ -97,7 +97,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Beten (Plätze, Abfall) | ✔ | 02 §9 |
 | Rezepte (9) | ✔ | vollständig; die 2 Leerstellen sind Sludge-Pech (Tiny Steps, Hiccups) ohne Segen |
 | Getränke-Minispiel | ◐ | Grundregeln bekannt, Qualitätsformel teilweise |
-| Kosmetik/DLC | ◐ | Umfang offen |
+| Kosmetik/DLC | ✔ | Supporter Pack (AppID 5666470): 6 Hüte, Hüte für Shabti, goldener Name in Chat und über dem Kopf, 7 eigene Schlusssteine (auch für alte Pyramiden, aus dem Hauptmenü). Rein kosmetisch |
 
 ## G Wertung
 | Punkt | Stand | Beleg |
@@ -113,8 +113,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Rollen Host/Freund/Gast, Rechte | ✔ | 06 §3 |
 | Lobby, Chat, Sprachchat | ✔ | 06 §3 |
 | Speichern beim Host, Host-offline-Workaround | ✔ | `LocalLow/PattezGames/.../Saves/Worlds/slot_N.json` je Pyramide, `slots.json` = Cache, `.bak`-Rückfall; Name erst nach Krönung |
-| Netz-Architektur (wer simuliert was) | ◐ | Host-autoritativ vermutet |
-| Synchronisation großer Welten / Bandbreite | ✗ | |
+| Netz-Architektur (wer simuliert was) | ◐ | Listen-Server: Der Host spielt und rechnet zugleich (Speicherstand nur beim Host, Steam-Lobby). Patch-Fehler „Host-Ansicht: Monumente als Baupläne, Bandhaufen unsichtbar“ zeigt, dass auch der Host aus dem replizierten Zustand rendert |
+| Synchronisation großer Welten | ◐ | Später Beitritt = ganze Welt als Paket (Patch-Fehler „großer Speicherstand lädt leere Karte ohne Spieler“), danach Änderungen. Bandbreite unbekannt |
 
 ## I Technische Umsetzung
 | Punkt | Stand | Beleg / was fehlt |
