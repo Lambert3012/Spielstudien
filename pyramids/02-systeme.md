@@ -149,6 +149,8 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 ## 12. Ausrüstung und Kleiderschrank
 
 - Schuhe (Gehen/Springen/Last), Handschuhe (Steine pro Klick, Hitze), Hüte, eigene Schlusssteine (DLC kosmetisch). Anprobieren am Kleiderschrank gratis. „NEW GEAR“-Karte erklärt, wo man es anzieht.
+- **Vollständige Liste** (`daten/haendler.json`, Wirkungen in Transkripten bestätigt): Schuhe Reed Runners (Gehen +5 %), Papyrus High-Tops (Springen +10 %), Camel-Cushion Trainers (Last −30 %), selten Golden Sole Kicks (alle drei schwächer kombiniert). Handschuhe Linen Wraps (2 pro Klick: Zielzelle + nächste freie), Oven Mitts (2 pro Klick, Hitze −40 %), Leather Mitts (3 pro Klick), selten Gilded Gauntlets (4 pro Klick). Ausrüstung gibt es **nur beim Händler**, nicht im Basar. Das macht jeden Händlerbesuch zum kleinen Glücksmoment.
+- **Hüte sind reine Kosmetik** (Supporter Pack vom 02.12.2026, 1,70 €): 6 Hüte (Double Crown, Pith Helmet, Tinfoil Hat, Anubis Ears, Sun Disk of Ra, Tarboosh), Hüte je Shabti über die Hut-Taste im Profil, goldener Name, 7 Schlusssteine (Reiter CAPSTONE, gilt für die ganze Welt). Jeder darf am Schrank gratis anprobieren, nur Tragen braucht den Kauf. *Absicht: Unterstützer werden sichtbar, ohne Vorteil; der Witz steckt im Beschreibungstext.*
 
 ## 13. Upgrades (Basar + je Gebäude)
 
