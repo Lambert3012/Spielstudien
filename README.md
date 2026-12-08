@@ -20,6 +20,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | [`genre/one-million-coins/`](genre/one-million-coins/00-studie.md) | One Million Coins (OYU Games) | 100-%-Lauf, 9 Patchnotes, 9 Frames, Studie |
 | [`genre/digseum/`](genre/digseum/00-studie.md) | Digseum (Rat Monthly) | 3 Transkripte inkl. Ende, 14 Frames, Studie |
 | [`genre/dwarf-eats-mountain/`](genre/dwarf-eats-mountain/00-studie.md) | Dwarf Eats Mountain (Green Wizard) | 4 Transkripte inkl. Finale, 18 Patchnotes, 13 Frames, Studie |
+| [`genre/quadrillion-carrots/`](genre/quadrillion-carrots/00-studie.md) | Quadrillion Carrots (TryMyGames) | 3 Transkripte inkl. Ende, Wunschlisten-Kurve, 17 Frames (16 nur 320×180), Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.

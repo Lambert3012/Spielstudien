@@ -6,17 +6,17 @@ Quelle: Steam `appdetails` (Empfehlungen = Anzahl Reviews, Preis DE), YouTube-Be
 |---|---|---|---|---|---|
 | 19.155 | ✔ A Game About Digging A Hole | 02/2025 | 2,49 € | – | Loch im Garten eines frisch gekauften Hauses graben, Geheimnis entdecken |
 | 18.444 | ✔ Moon Sweepers | 10/2026 | 8,99 € | 1–16 | „An entire Moon to clean. One toothbrush to start.“ |
-| 8.153 | Digseum | 12/2024 | 2,99 € | – | kurzes Incremental: Relikte ausgraben, größtes Museum bauen |
+| 8.153 | ✔ Digseum | 12/2024 | 2,99 € | – | kurzes Incremental: Relikte ausgraben, größtes Museum bauen |
 | 4.909 | ✔ Potato Please | 11/2026 | 9,69 € | – | Kartoffeln schälen mit echter Physik, Berg aus Kartoffeln |
 | 3.688 | ✔ No Asteroids | 11/2026 | 6,23 € | Koop | Asteroid trifft in 90 Tagen, ein Bergmann mit eigener Spitzhacke |
 | 3.459 | ✔ SCRAPSCRAP | 12/2026 | 6,23 € | 1–3 | Roboter räumt den Müll der Menschheit, Müllturm |
-| 2.347 | One Million Coins | 10/2026 | 2,41 € | – | kurzes Ego-Mining: Tresor mit 1 Mio. Münzen, Fabrik bauen |
+| 2.347 | ✔ One Million Coins | 10/2026 | 2,41 € | – | kurzes Ego-Mining: Tresor mit 1 Mio. Münzen, Fabrik bauen |
 | 1.683 | ✔ How They Built the Pyramids | 11/2026 | 5,79 € | 1–8 | Ziegel machen, Pyramide bauen, Automatisierung |
-| 1.443 | Dwarf Eats Mountain | 05/2026 | 9,99 € | – | Zwerge verschlingen Berge, Artefakte, größere Gipfel |
+| 1.443 | ✔ Dwarf Eats Mountain | 05/2026 | 9,99 € | – | Zwerge verschlingen Berge, Artefakte, größere Gipfel |
 | 1.431 | ✔ A Game About Chopping Trees | 07/2026 | 6,52 € | 1–2 | Axt, Draisine, Wald – gemütlich |
 | 1.340 | ✔ Find The Needle | 11/2026 | 14,49 € | – | 24 Nadeln im Heuhaufen so groß wie ein Berg, Fabrik drumherum |
 | 1.122 | Trainatic | 09/2025 | 5,89 € | – | Zug-Incremental mit Synergien |
-| 902 | Quadrillion Carrots | 12/2026 | 4,66 € | – | absurde Zahl Karotten ernten, Hände → Werkzeuge → Roboter |
+| 1.043 | ✔ Quadrillion Carrots | 12/2026 | 4,66 € | – | absurde Zahl Karotten ernten, Hände → Werkzeuge → Roboter |
 | 409 | Kin and Quarry | 01/2026 | 9,99 € | – | Mining-Abenteuer für einen heiligen Baum |
 | 293 | Rock Island | 05/2026 | 6,15 € | – | Steindorf um einen mysteriösen Würfel |
 | 154 | A Game About Digging A Hole Together | 12/2026 | 5,99 € | Koop | Nachfolger am Strand, mit Freunden |
