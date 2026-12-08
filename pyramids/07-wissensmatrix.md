@@ -13,7 +13,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 8 | 1 | 0 | 94 % |
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
-| C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
+| C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
 | E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
 | F Monumente, Küche, Ausrüstung | 5 | 4 | 1 | 0 | 90 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **54** | **29** | **0** | **82,5 %** |
+| **Gesamt** | **83** | **55** | **28** | **0** | **83,1 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -63,7 +63,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Energie: Quellen, Lastmodell, Überlast | ✔ | 02 §5 |
 | Lastwerte **aller** Verbraucher | ◐ | nur Presse, Blasebalg, Kurbel, Rad bekannt |
 | Logistik (Bänder, Sortierer, Stapler, Fernlieferung) | ✔ | 02 §6 |
-| Crew-Plätze je Gebäude | ◐ | 37 von 80 Bauteilen ohne Angabe |
+| Crew-Plätze je Gebäude | ✔ | 46 Bauteile mit Plätzen (1–5); die übrigen 34 sind Bänder, Werkzeuge, Möbel und Upgrades ohne Arbeitsplatz. Kurbel 1, Wasserrad 2, Schreibtisch 1 am 08.12. nachgetragen |
 | Endfabrik-Rechnung | ✔ | 02 §4 |
 | Minispiele aller Stationen | ✔ | 06 §1 |
 
