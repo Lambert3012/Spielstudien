@@ -45,7 +45,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Münzformel (Lagenwert × Sorte × Sphinx × Gravur) | ✔ | 02 §0 |
-| Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen |
+| Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen; Faktor ×1,25 je Kopie im Video bestätigt (Druckerpresse 300 → 24.000 nach ~20 Stück = 300 · 1,25^19,6; 5K57kWshz3Y 0:35) |
 | 102 Upgrades mit Kosten | ✔ | `daten/upgrades.json` |
 | Meilenstein-Boni | ✔ | Runde Steinzahlen (100, 175, 250, 450, 800, 1.000, 3.500, 7.000 …) mit Banner „N BRICKS! · x % · +Münzen for the team“; skaliert je Spieler (100 Steine: solo +80, zu zweit +160); Beispiele solo 800 → 240, 7.000 → 300 |
 | Händler (32 Angebote, Preisfaktor nach Steinen) | ✔ | `daten/haendler.json` |
@@ -74,7 +74,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Effizienzformel (60 % + 4 %/Level), Sitzplatz-Abfall | ✔ | ebd. |
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
 | 7 Legenden | ◐ | Namen = echte historische Baumeister (Merer, Hemiunu, Imhotep …) als Designidee belegt; Spielwerte in keiner Quelle (Webrecherche 08.12. ergebnislos, SEO-Seiten widersprüchlich) |
-| Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
+| Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Erster Ton-Shabti 350 (2 Läufe). Offen: Wachstumsrate je Kauf (wenn wie Gebäude ×1,18–1,25, wären 620 → 1.200 vier Käufe; nicht nachgezählt) |
 | XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 4/5/6 → 197/218/237 XP, Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | laufende Münzkosten je Shabti („-1 Ration“-Text), Merkmale ½/×2; die Höhe zeigt das Spiel selbst nicht an (Forum fordert Anzeige) |
 | Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
