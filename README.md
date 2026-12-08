@@ -22,6 +22,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 | [`genre/dwarf-eats-mountain/`](genre/dwarf-eats-mountain/00-studie.md) | Dwarf Eats Mountain (Green Wizard) | 4 Transkripte inkl. Finale, 18 Patchnotes, 13 Frames, Studie |
 | [`genre/quadrillion-carrots/`](genre/quadrillion-carrots/00-studie.md) | Quadrillion Carrots (TryMyGames) | 3 Transkripte inkl. Ende, Wunschlisten-Kurve, 17 Frames (16 nur 320×180), Studie |
 | [`genre/drain-it-all/`](genre/drain-it-all/00-studie.md) | Drain It All (Flygogo Games, Demo) | 2 Transkripte, Preistafel Wasserqualität, 14 Frames (320×180), Studie |
+| [`genre/trainatic/`](genre/trainatic/00-studie.md) | Trainatic (Ryan Forrester) | 3 Transkripte inkl. Review, 23 Patchnotes, 13 Frames (320×180), Studie |
 
 ## Allgemeine Baupläne
 - [`BAUPLAN-3D-Incremental.md`](BAUPLAN-3D-Incremental.md) – themenneutrale Vorlage für 3D-Koop-Incrementals mit Monument-Ziel.

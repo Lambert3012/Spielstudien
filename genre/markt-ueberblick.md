@@ -15,7 +15,7 @@ Quelle: Steam `appdetails` (Empfehlungen = Anzahl Reviews, Preis DE), YouTube-Be
 | 1.443 | ✔ Dwarf Eats Mountain | 05/2026 | 9,99 € | – | Zwerge verschlingen Berge, Artefakte, größere Gipfel |
 | 1.431 | ✔ A Game About Chopping Trees | 07/2026 | 6,52 € | 1–2 | Axt, Draisine, Wald – gemütlich |
 | 1.340 | ✔ Find The Needle | 11/2026 | 14,49 € | – | 24 Nadeln im Heuhaufen so groß wie ein Berg, Fabrik drumherum |
-| 1.122 | Trainatic | 09/2025 | 5,89 € | – | Zug-Incremental mit Synergien |
+| 1.123 | ✔ Trainatic | 09/2025 | 5,89 € | – | Zug-Incremental mit Synergien |
 | 1.043 | ✔ Quadrillion Carrots | 12/2026 | 4,66 € | – | absurde Zahl Karotten ernten, Hände → Werkzeuge → Roboter |
 | 409 | Kin and Quarry | 01/2026 | 9,99 € | – | Mining-Abenteuer für einen heiligen Baum |
 | 293 | Rock Island | 05/2026 | 6,15 € | – | Steindorf um einen mysteriösen Würfel |

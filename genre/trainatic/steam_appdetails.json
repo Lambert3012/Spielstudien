@@ -1,0 +1,321 @@
+{
+ "3208560": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Trainatic",
+   "steam_appid": 3208560,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.poster.avif?t=1796649990\" width=640 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Sieh zu, wie dein Zug von einer kleinen Lokomotive zu einer bildschirmfüllenden Maschine heranwächst.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.poster.avif?t=1796649990\" width=640 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Schalte neue Waggons frei und entdecke spielverändernde Synergien.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.poster.avif?t=1796649990\" width=640 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Bahne dir den Weg durch den riesigen Upgrade-Fähigkeitenbaum.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.poster.avif?t=1796649990\" width=640 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.poster.avif?t=1796649990\" width=640 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/5a71b2fb94aa7602a17df1335393907f.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Sieh zu, wie dein Zug von einer kleinen Lokomotive zu einer bildschirmfüllenden Maschine heranwächst.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.poster.avif?t=1796649990\" width=640 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/2189f43e1795154ab91ca7730cf38c09.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Schalte neue Waggons frei und entdecke spielverändernde Synergien.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.poster.avif?t=1796649990\" width=640 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/8f9ac9951aca131da2b33ac017922ab1.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Bahne dir den Weg durch den riesigen Upgrade-Fähigkeitenbaum.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.poster.avif?t=1796649990\" width=640 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.webm?t=1796649990\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/extras/1649eda1167f66411cba5b50387a816c.mp4?t=1796649990\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>",
+   "short_description": "Trainatic ist ein explosives, inkrementelles Zugbau-Spiel! Rüste deine Waggons auf, sammle Ressourcen und schalte mächtige Synergien frei, um immer weiter die Schienen entlangzudampfen.",
+   "supported_languages": "Englisch<strong>*</strong>, Japanisch<strong>*</strong>, Russisch<strong>*</strong>, Chinesisch (vereinfacht)<strong>*</strong>, Chinesisch (traditionell)<strong>*</strong>, Ukrainisch<strong>*</strong>, Französisch<strong>*</strong>, Italienisch<strong>*</strong>, Deutsch<strong>*</strong>, Spanisch – Spanien<strong>*</strong>, Brasilianisches Portugiesisch<strong>*</strong><br><strong>*</strong>Sprachen mit voller Audiounterstützung",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/header.jpg?t=1796649990",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/20dd1902d3b3534597eb3e6e9db2ba60037d3022/capsule_231x87.jpg?t=1796649990",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/20dd1902d3b3534597eb3e6e9db2ba60037d3022/capsule_184x69.jpg?t=1796649990",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Mindestanforderungen:</strong><br><ul class=\"bb_ul\"><li><strong>Betriebssystem:</strong> Windows 10<br></li><li><strong>Prozessor:</strong> 2 GHz<br></li><li><strong>Arbeitsspeicher:</strong> 2 GB RAM<br></li><li><strong>Grafik:</strong> Vulkan 1.0<br></li><li><strong>Speicherplatz:</strong> 250 MB verfügbarer Speicherplatz</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Ryan Forrester"
+   ],
+   "publishers": [
+    "Ryan Forrester"
+   ],
+   "demos": [
+    {
+     "appid": 3752200,
+     "description": ""
+    }
+   ],
+   "price_overview": {
+    "currency": "EUR",
+    "initial": 589,
+    "final": 589,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "5,89€"
+   },
+   "packages": [
+    1137657
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Trainatic kaufen",
+     "description": "",
+     "selection_text": "Kaufoption auswählen",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1137657,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "Trainatic - 5,89€",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 589
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Einzelspieler"
+    },
+    {
+     "id": 22,
+     "description": "Steam-Errungenschaften"
+    },
+    {
+     "id": 28,
+     "description": "Volle Controllerunterstützung"
+    },
+    {
+     "id": 66,
+     "description": "Farbalternativen"
+    },
+    {
+     "id": 68,
+     "description": "Benutzerdefinierte Lautstärkeregelung"
+    },
+    {
+     "id": 76,
+     "description": "Nur Maus"
+    },
+    {
+     "id": 74,
+     "description": "Spielbar ohne zeitgesteuerte Eingabe"
+    },
+    {
+     "id": 55,
+     "description": "Unterstützung für DUALSHOCK Controller"
+    },
+    {
+     "id": 56,
+     "description": "Unterstützung für DUALSHOCK Controller"
+    },
+    {
+     "id": 57,
+     "description": "DualSense-Controllerunterstützung"
+    },
+    {
+     "id": 58,
+     "description": "DualSense-Controllerunterstützung"
+    },
+    {
+     "id": 79,
+     "description": "Jederzeit speichern"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Familienbibliothek"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Abenteuer"
+    },
+    {
+     "id": "4",
+     "description": "Gelegenheitsspiele"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "2",
+     "description": "Strategie"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/718fbc435219ed41670550d52652fab786ffcffe/ss_718fbc435219ed41670550d52652fab786ffcffe.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/718fbc435219ed41670550d52652fab786ffcffe/ss_718fbc435219ed41670550d52652fab786ffcffe.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_7ce9d5adbc6157ba3f604710cfe047666e3b951c.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_7ce9d5adbc6157ba3f604710cfe047666e3b951c.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/170a09d595ec415d148b1578829cd75dcb2c0ef0/ss_170a09d595ec415d148b1578829cd75dcb2c0ef0.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/170a09d595ec415d148b1578829cd75dcb2c0ef0/ss_170a09d595ec415d148b1578829cd75dcb2c0ef0.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/34b4b59c4b7a9e5721a9cc28e135e4ee6be552a2/ss_34b4b59c4b7a9e5721a9cc28e135e4ee6be552a2.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/34b4b59c4b7a9e5721a9cc28e135e4ee6be552a2/ss_34b4b59c4b7a9e5721a9cc28e135e4ee6be552a2.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/5ab531cde0c772eaefbf3d134762021fcbb4baba/ss_5ab531cde0c772eaefbf3d134762021fcbb4baba.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/5ab531cde0c772eaefbf3d134762021fcbb4baba/ss_5ab531cde0c772eaefbf3d134762021fcbb4baba.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_2d87d4a3f5e7aff62058589292f047b445bfa0ad.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_2d87d4a3f5e7aff62058589292f047b445bfa0ad.1920x1080.jpg?t=1796649990"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_f64e760ec8fdcf747721dffd3f7ffdb1a27c657c.600x338.jpg?t=1796649990",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208560/ss_f64e760ec8fdcf747721dffd3f7ffdb1a27c657c.1920x1080.jpg?t=1796649990"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257095502,
+     "name": "Release Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257095502/01389529ecaae9a5caf5d544c5bb9c978a8e4f7b/movie_600x337.jpg?t=1756317368",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3208560/838354664/9e778955fad15ac4194acd4c0afd561fbcfd2956/1756316149/dash_av1.mpd?t=1756317368",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3208560/838354664/9e778955fad15ac4194acd4c0afd561fbcfd2956/1756316149/dash_h264.mpd?t=1756317368",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3208560/838354664/9e778955fad15ac4194acd4c0afd561fbcfd2956/1756316149/hls_264_master.m3u8?t=1756317368",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 1123
+   },
+   "achievements": {
+    "total": 22,
+    "highlighted": [
+     {
+      "icon": "7a465a1a6c3f1021fd7b0302254734095ecba542.jpg",
+      "localized_name": "Leer",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Leer",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/7a465a1a6c3f1021fd7b0302254734095ecba542.jpg"
+     },
+     {
+      "icon": "1a6ccc171f4dca4a37c3ef4762dffd7eccb32429.jpg",
+      "localized_name": "Lang",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Lang",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/1a6ccc171f4dca4a37c3ef4762dffd7eccb32429.jpg"
+     },
+     {
+      "icon": "495e6419a5854e3af6b753eceb7cd3aaf1d079d6.jpg",
+      "localized_name": "Länger",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Länger",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/495e6419a5854e3af6b753eceb7cd3aaf1d079d6.jpg"
+     },
+     {
+      "icon": "ae09d149c0bb519a1dc2dbd43636aa07d3cb40f4.jpg",
+      "localized_name": "Viel länger",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Viel länger",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/ae09d149c0bb519a1dc2dbd43636aa07d3cb40f4.jpg"
+     },
+     {
+      "icon": "830c99bc839a942e0f83e9d302a2c496c2ce8aef.jpg",
+      "localized_name": "Sehr viel länger",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Sehr viel länger",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/830c99bc839a942e0f83e9d302a2c496c2ce8aef.jpg"
+     },
+     {
+      "icon": "0515c51a0a8ebc9a6c5f39d4564611aa4e1ee224.jpg",
+      "localized_name": "Der Wald",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Der Wald",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/0515c51a0a8ebc9a6c5f39d4564611aa4e1ee224.jpg"
+     },
+     {
+      "icon": "a050ddb00b036b45bdf6b9c877b213bd76534e72.jpg",
+      "localized_name": "Die Wüste",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Die Wüste",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/a050ddb00b036b45bdf6b9c877b213bd76534e72.jpg"
+     },
+     {
+      "icon": "59e2bcf433ece28bc7f3ac522e09fd971d6edf78.jpg",
+      "localized_name": "Die Höhle",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Die Höhle",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/59e2bcf433ece28bc7f3ac522e09fd971d6edf78.jpg"
+     },
+     {
+      "icon": "f35ec99944b6c0486ebb4cc0eaebe4841dd5d3be.jpg",
+      "localized_name": "Der Ozean",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Der Ozean",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/f35ec99944b6c0486ebb4cc0eaebe4841dd5d3be.jpg"
+     },
+     {
+      "icon": "0ebc2e78fd23c7da7ad1e1650b9a2873d846797a.jpg",
+      "localized_name": "Weltraum",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Weltraum",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3208560/0ebc2e78fd23c7da7ad1e1650b9a2873d846797a.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "8. Sep. 2025"
+   },
+   "support_info": {
+    "url": "https://discord.gg/nUsYWmXgT9",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3208560?t=1796649990",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3208560?t=1796649990",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}
