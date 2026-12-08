@@ -1,0 +1,215 @@
+{
+ "appnews": {
+  "appid": 3505770,
+  "newsitems": [
+   {
+    "gid": "1839676055894383",
+    "title": "New Incremental Game and Better Regional Pricing!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055894383",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]Hello! Hope you're all doing well. Today, I'd like to announce that my latest incremental game has been released. Kin and Conquest:[/p][p][dynamiclink href=\"https://store.steampowered.com/app/4540820/Kin_and_Conquest/\"][/dynamiclink]I also want to announce that I've updated the pricing model for Kin and Quarry, but it unfortunately won't be available until later in the month due to some timing with plans I have ongoing with Steam, but I really wanted to let you know that it's in the works. It's come to my attention that I was using an old model that had very unfair pricing conversion in many countries. I've rectified this by making the price more balanced across the board, with many countries seeing a sharp drop in price.[/p][p][/p][p]Thank you.[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1785751617,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1831432155570957",
+    "title": "Announcing \"Kin and Conquest\" with a playable Playtest!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1831432155570957",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]Hello! Hope everyone is doing well. I'm here to announce [url=\"https://store.steampowered.com/app/4540820/Kin_and_Conquest/\"]Kin and Conquest[/url], a combat-oriented spinoff of Kin and Quarry. It has a Playtest you can check out right now if you want to give it a shot.[/p][p][/p][p]Thank you.[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1777633910,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1821922921821372",
+    "title": "1.0.2b (Artifact hotfix)",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921821372",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[list]\n[*] Fixed: Artifacts would roll for the highest tier first before checking for lower tiers. This ended up being coded in such a way that if you were very deep into the game and still lacked lesser tier artifacts, they'd be impossible to find because you'd always be rolling for the highest tier with no fallback. I feel very dumb for this, but it's now fixed.\n[/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1768835422,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1821922921820188",
+    "title": "1.0.2a",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921820188",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[list]\n[*] Fixed: Artifacts would incorrectly try to be created in layers that have no blocks, such as in the case of adjusting your Starting Layer, which would make finding the artifacts needlessly difficult.\n[*] Fixed: Fireflies can now spawn in all layers.\n[/list]\n\nPlease let me know in the Steam Discussion Boards if you continue to have situations where artifacts are very very difficult to find. Please include which layer you're starting on and which artifacts are missing. I believe the bug has been fixed, but if not, I'll need those extra details.\n\nThank you.",
+    "feedlabel": "Community Announcements",
+    "date": 1768785421,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1821922921819374",
+    "title": "1.0.2",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921819374",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p][/p][list][*][p]Change: Increased the artifact forgiveness system from a multipler of 0.4 to 1.8. Basically, as you mine blocks, the odds of getting an artifact from that block increases. Now it increases even more.[/p][/*][*][p]Change: Because you mine way more Misc. blocks than anything else, it has a separate multipler, which has also been increased from 0.001 -> 0.002.[/p][/*][*][p]Change: Zinc was a problem point, so it specifically has a much higher artifact multiplier.[/p][/*][*][p]Change: Various nodes in the Evertree have had their orb cost reduced, specifically a few Aether Orbs, almost all Mystic Orbs, and some Luminous Orbs. Please see the note below.[/p][/*][/list][p][b]NOTE: For the above orb changes, you may need to reset your Evertree skill tree to get the appropriate number of orbs back, as now if you refund them, you'll get less than you spent. I apologize for the inconvenience.[/b][/p][p][/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1768738912,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1821922921818185",
+    "title": "1.0.1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921818185",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[list][*][p]Added: D3D12 Launch Option. Please use this if you're experiencing graphical glitches with an AMD GPU. Alternatively, updating your drivers will also fix the problem.[/p][/*][/list][p][/p][list][*][p]Change: Special Events are now more evenly rotated, which should prevent situations where you get the same event several times in a row.[/p][/*][*][p]Change: Blocks in Layer 8 have had their health reduced by 10%[/p][/*][*][p]Change: Blocks in Layer 9 have had their health reduced by 20%[/p][/*][*][p]Change: Blocks in Layer 10 have had their health reduced by 10%[/p][/*][*][p]Change: Blocks in Layer 11 have had their health reduced by 10%[/p][/*][*][p]Change: Ascension Tier 6 Bonus: All Orbs +20% -> All Orbs +30%[/p][/*][*][p]Change: Ascension Tier 8 Bonus: Level Up Points +20% -> Level Up Points +30%[/p][/*][*][p]Change: Ascension Tier 10 Bonus: All Orbs +20% -> All Orbs +40%[/p][/*][*][p]Change: Ascension Tier 12 Bonus: All Orbs +20% -> All Orbs +40%[/p][/*][/list][p][/p][p][b][i]Note: For the above Ascension changes to take effect, you may need to save an Evertree Loadout then load that layout to force it to update appropriately.[/i][/b][/p][p][/p][list][*][p]Fixed: Coal Mining perk wasn't being appropriately applied to layers 7 and higher.[/p][/*][*][p]Fixed: Spring Cleaning perk would stop working at deeper layers.[/p][/*][*][p]Fixed: As to not spoil anything, I'll be vague: Unintended interaction with the Mole Digger and Rabbit Supervisor units depending on nodes owned.[/p][/*][*][p]Fixed: In rare cases, Ferret Exploders would begin the process of exploding, but then never actually explode. I'm just now realizing how insane this sounds out of context, by the way.[/p][/*][*][p]Fixed: Rabbit Supervisors could sometimes interact with targets as soon as they no longer exist (i.e; Ferret Exploder exploding), which would crash the game.[/p][/*][*][p]Fixed: If you start a run and quickly return to Title Screen and back to your save file, the game would crash.[/p][/*][*][p]Fixed: If you open menus too quickly, the data may not be fully ready in time and would crash the game.[/p][/*][*][p]Fixed: The Special Inspector NPC would not appropriately update the Exploration tab when Cleared Layer bonuses were collected, requiring you to reopen the menu to get more turnins.[/p][/*][*][p]Fixed: When pressing the shortcut key to move the camera to the deepest position, you would need to move the camera in order to press it again and have it update appropriately.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1768663541,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1821922921816812",
+    "title": "Hotfix 1.0a",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921816812",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "- Fixed: When taking nodes that replace empty areas with wood / coal, sometimes breaking these blocks would not appropriately reduce the block count for their respective layer.",
+    "feedlabel": "Community Announcements",
+    "date": 1768588059,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1821922921816318",
+    "title": "Kin and Quarry - Out Now!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921816318",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]Kin and Quarry has been officially released! I hope you all enjoy it![/p][p]Thank you![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1768579099,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1821922921813308",
+    "title": "Kin and Quarry launches tomorrow!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921813308",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]It's happening! The launch of Kin and Quarry is just around the corner, launching tomorrow: January 16th![/p][p][/p][p]It's been great working on this game. As with all of my projects, it'll release in 1.0 with a defined start and ending. Can't wait to show you all what I've been up to![/p][p][/p][p]See you then![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1768490019,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1816307528967806",
+    "title": "Kin and Quarry 1.0 Launch Date",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1816307528967806",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p][i]Kin and Quarry[/i] now has an official launch date, aiming for [b]January 16th, 2026[/b].[/p][p][/p][p]I wanted to get it out earlier, but a mix of life events and Winter Sale (you should never launch during a seasonal sale) means this is the current best date to get the game out to you all.[/p][p][/p][p]Thanks![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1763266281,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1813041031343519",
+    "title": "NextFest Demo - 0.3.0",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1813041031343519",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]The Demo has been updated to version 0.3.0, it allows you to mine to Layer 4 and fixes some translation issues.[/p][p][/p][p]Thank you![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1760374835,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1811772772529128",
+    "title": "0.2.2 - Optimization",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772529128",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]No new content until Next Fest, but I wanted to upload this build early because it does huge things in terms of opfirmization. I'd be interested in hearing feedback on this, particular for those who had trouble running the game or experienced significant lag.[/p][p][/p][list][*][p]Optimized GPU usage, reducing its performance cost by over 4x![/p][/*][*][p]Mole Digger damage increased overall by 50%.[/p][/*][*][p]Fireflies now spawn a bit deeper in the mine by default.[/p][/*][*][p]If you adjust the Starting Layer slider without resetting the mine, you are not prompted when starting a new day.[/p][/*][*][p]Fixed translation issues.[/p][/*][/list]",
+    "feedlabel": "Community Announcements",
+    "date": 1759547692,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1810503566428788",
+    "title": "0.2.1 - Lag Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1810503566428788",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]This should help with overall performance, especially if you noticed your GPU usage being really high in certain menus. They'll have a bit less flash and flair but that's a worthy sacrifice in this case.[/p][p][/p][p]Blocks in the mine now no longer render when your camera isn't in view of them. This should help with performance. You shouldn't actually visually see any differences.[/p][p]The Evertree, Manage Units, Museum, and Level Up scenes no longer have a shader in their background. This should help with performance.[/p][p]Removed the fanciness of the Ascension scene as it was causing problems with certain GPUs.[/p][p]Fixed: Some typos.[/p][p]Fixed: Loading a Loadout does not properly remove unlocks that you no longer own.[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1757626516,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770,
+    "tags": [
+     "patchnotes"
+    ]
+   },
+   {
+    "gid": "1810503566386446",
+    "title": "Kin and Quarry Demo now available!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1810503566386446",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]The demo for Kin and Quarry is now available on Steam![/p][p][/p][p]Check it out and let me know what you think either in the Steam Discussion Boards or in our Discord: [url=\"https://discord.com/invite/779FCkeeWT\"]Discord Link (Click Here)[/url][/p][p][/p][p]If you're a content creator, you can find the Press Kit here: [url=\"https://drive.google.com/drive/folders/1w-mXLEJbsjfdLoNIxFg7219eeJqQwRDX?dmr=1\"]Press Kit[/url][/p][p][/p][p]Thanks![/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1757516387,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   },
+   {
+    "gid": "1809869180134897",
+    "title": "Kin and Quarry Demo Soon!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809869180134897",
+    "is_external_url": true,
+    "author": "The Fox Knocks",
+    "contents": "[p]I'm happy to announce that the Kin and Quarry Demo will launch soon. I'm really just waiting for Steam to approve it, so it'll ideally be in the next few days. I can't wait to show you guys what I've been working on![/p][p][/p][p]Thanks.[/p]",
+    "feedlabel": "Community Announcements",
+    "date": 1757259467,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3505770
+   }
+  ],
+  "count": 15
+ }
+}
