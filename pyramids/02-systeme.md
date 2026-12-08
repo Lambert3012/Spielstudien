@@ -88,7 +88,7 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 
 ## 8. Shabti (Arbeiter)
 
-- **Markt:** Figuren auf Sockeln, Name, Material-Stufe (Ton → Lapislazuli → Gold; „Legende“ selten), Stufe, Preis, 1–2 Merkmale. Neu würfeln kostet (die ersten 10 min gratis). Preise steigen mit jedem Kauf („die werden dumm teuer“).
+- **Markt:** Figuren auf Sockeln, Name, Material-Stufe (Ton → Fayence → Lapis → Gold; „Legende“ selten), Stufe, Preis, 1–3 Merkmale. Preis = Grundpreis × Material (≈ 1 / 1,5 / 2,5 / 4; z. B. 415 / 620 / 1.035 bei 815 Steinen, Gold 3.205 bei 4.544). Die Materialfarbe zeigt den Wert schon von Weitem (rotbraun, türkis, blau, gold). „New faces in 3:58“: Auto-Neuwurf alle ~4 min; Neuwurf von Hand kostet und steigt (60 → 90; die ersten 10 min gratis). Der Grundpreis steigt mit jedem Kauf („die werden dumm teuer“).
 - **Vier Werte:** Stärke, Tempo, Ausdauer, Geschick. Jede Arbeit nutzt eine feste Mischung:
 
 | Arbeit | Stärke | Tempo | Ausdauer | Geschick |

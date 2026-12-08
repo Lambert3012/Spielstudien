@@ -29,7 +29,12 @@ Nicht abrufbar, weil die Untertitel abgeschaltet sind: B_KuVIJZvTo (Solo 1:22:59
 ## Shabti-Markt
 - Materialstufen am Markt: **Ton, Fayence, Lapis, Gold** (Rizzoli sieht „Faience“ und „Lapis“ nebeneinander).
 - Der Markt würfelt alle paar Minuten von selbst neu (Anzeige „in 4 Minuten“). Ein Neuwurf von Hand wird teurer: 60 → 90 → … (×1,5 je Wurf, aus zwei Werten geschlossen).
-- Preise eines Solo-Laufs: Ton ~620, Ox-Shoulders-Shabti ~1.220, **Gold-Shabti 3.200** (Werte 10/11/12/8, drei Merkmale: Work-Song Leader, Fine Hands, Scribe-Taught). Der Kauf löst den Erfolg „Worth Its Weight“ aus.
+- Preise eines Solo-Laufs: Ox-Shoulders-Shabti ~1.220, **Gold-Shabti 3.205** (Werte 10/11/12/8, drei Merkmale: Work-Song Leader, Fine Hands, Scribe-Taught). Der Kauf löst den Erfolg „Worth Its Weight“ aus.
+- **Zwei scharfe Bilder (Chrome, Rizzoli HMlOe4Uk3bA):**
+  - 15:06, bei 815 Steinen: drei Sockel mit Namen in Großschrift darüber, darunter MATERIAL · Preis und die Merkmale (+ grün, − rot). **Clay 415** (−Sun-Dozer, −Afraid of Heights) · **Faience 620** (+Eye of Horus) · **Lapis 1.035** (+Work-Song Leader, −Afraid of Heights). Verhältnis 1 : 1,5 : 2,5, also ein Grundpreis × Materialfaktor. Farben: Ton rotbraun, Fayence türkis, Lapis kräftiges Blau, Gold glänzend. Tooltip: „[LMB] Buy Kahotep · Faience · 620“ und „[F] Profile“.
+  - 38:18, bei 4.544 Steinen: **Gold 3.205** (+Work-Song Leader, +Fine Hands, +Scribe-Taught), Faience 1.200 (+Fine Hands, −Heavy-Boned). Rote Tooltip-Zeile „Not enough coins — 100 more needed.“ Schwebetext **„New faces in 3:58“** = Auto-Neuwurf alle ~4 min. Fayence ist von 620 auf 1.200 gestiegen (nach mehreren Käufen) → Grundpreis wächst je Kauf; Gold ≈ 2,7 × Fayence → **Materialfaktoren ≈ Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold 4**.
+  - Gute-Fehlermeldung-Beispiel im selben Bild, rot unter der Kopfzeile: „Storehouse blocks 6 bricks on layer 2 — hold E to pick it up and move it (9 bricks blocked by 3 things)“. Sie nennt Ursache, Anzahl und Lösung samt Taste.
+  - Kopfzeile: „Layer 2 of 26 · 1,943 / 2,401 · bricks worth 1 · 2.5 m up“. Segen-Liste links: „Blessing of Ra – Drying +60 %“, „Swiftness of Anubis – Walk & climb +30 %“.
 - Das Profil zeigt die Effizienz am Platz als Prozent („+81 %“, Tempo ×0,81) und eine „best at“-Liste.
 - Merkmal-Texte im Spiel (wörtlich sinngemäß):
   - Bread-Belly: „isst doppelte Rationen“

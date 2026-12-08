@@ -74,7 +74,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Effizienzformel (60 % + 4 %/Level), Sitzplatz-Abfall | ✔ | ebd. |
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
 | 7 Legenden | ◐ | Namen bekannt, **Wirkungen fehlen** |
-| Preisformel / Neuwürfeln | ◐ | Stufen Ton/Fayence/Lapis/Gold; Ton ~620, Gold ~3.200 (Mitte Solo); Neuwurf 60→90 (×1,5), Auto-Neuwurf alle paar min; Kaufpreis-Formel offen |
+| Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
 | XP- und Level-Kurve der Shabti | ✗ | |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
 | Peitsche: Dauer, Streik-Schwelle | ✗ | nur „+50 % für Sekunden“ |
