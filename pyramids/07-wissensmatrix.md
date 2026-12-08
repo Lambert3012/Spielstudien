@@ -20,11 +20,11 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
 | I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
-| J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
+| J Präsentation (Grafik, UI) | 7 | 4 | 3 | 0 | 79 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **59** | **24** | **0** | **85,5 %** |
+| **Gesamt** | **83** | **60** | **23** | **0** | **86,1 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -131,7 +131,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 |---|---|---|
 | Palette (k-Means) | ✔ | 03 |
 | Formsprache, Material, Licht | ◐ | Licht/Tageszeit nur qualitativ |
-| Welt-Layout (Karte: Nil, Basar, Bauplatz) | ◐ | keine Karte gezeichnet |
+| Welt-Layout (Karte: Nil, Basar, Bauplatz) | ✔ | Karte aus Endkamera (Titan100 8:05:52, Fabrik abgeräumt) + 4 Spielframes gezeichnet (03 Welt-Layout); keine Minimap im Spiel |
 | HUD-Layout | ✔ | 04 |
 | Alle Fenster/Menüs | ◐ | Hauptfenster da, nicht alle |
 | Texte/Tonfall | ✔ | 04 |

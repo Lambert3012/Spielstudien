@@ -39,6 +39,28 @@ Verteilung im Bild: ~70 % Sand/Lehm-Töne, ~15 % helles Dunst-Grau, ~10 % Gold (
 - Ferne: Dünen, Palmengruppen, Geier/Möwen am Himmel – wenig, aber lebendig.
 - Spieler bauen die Fabrik selbst um die Pyramide; die Welt wird dadurch von allein dicht.
 
+**Karte, rekonstruiert** aus der Endkamera (Titan100 8:05:52: Fabrik schon abgeräumt, nur Pyramide und Gelände) und Spielframes (Trymacs 61:30, Rizzoli 38:26, Titan 5:59, Grand-Start):
+
+```
+        Dünen · Tafelberge (schwebend wirkende Felsplatten) · tote Bäume
+   ┌────────────────────────────────────────────────────────────────┐
+   │  N  Palmen    Händler-Kai (Boot legt an, 4 min)                 │
+   │  I  ════ Wasserräder ════   Lehmhaufen + Schild „CLAY PIT“      │
+   │  L  Liegestühle/Markisen                                        │
+   │     (gerader Kanal,         ┌──────────────────────┐            │
+   │  K   schräg an einer        │  Bauplatte 51 × 51    │   freie    │
+   │  A   Seite der Platte)      │  (gold umrandet)      │   Wüste =  │
+   │  N                          │  Pyramide 26 Schichten│   Bauland  │
+   │  A  Ziegelbasar, Shabti-    │  65 m hoch            │   für die  │
+   │  L   Markt, Gym („GYM“-     └──────────────────────┘   Fabrik    │
+   │      Wegweiser, Hantel, Laufband) nah am Start                  │
+   └────────────────────────────────────────────────────────────────┘
+        Kornkreise draußen in der Wüste (Vorbote des Endes)
+```
+- **Es gibt keine Minimap und keine Kartenansicht** („Die Map ist nur falsch rum“ ist ein Streamer-Witz). Orientierung läuft über die Pyramide selbst (sichtbar von überall, Lichtsäule zur aktuellen Schicht) und die Wegweiser. Das funktioniert, weil die Welt im Grunde ein Platz mit einem Fluss ist.
+- Alle Rohstoffe außer Lehm entstehen in Gebäuden, die der Spieler setzt. Der Nil ist die einzige feste Ressourcen-Kante: Wasser, Lehm, Wasserkraft, Händler. Darum wächst jede Fabrik als Band **vom Nil zur Pyramide**.
+- Nach dem Finale räumt das Mutterschiff alles ab („Lager abbrechen · noch 300 Gegenstände“). Das letzte Bild zeigt nur die Pyramide in leerer Wüste, also genau das Motiv aus dem Spieltitel.
+
 ## Wiederverwendbare Regeln (Stil auf eigene Themen übertragen)
 1. Eine dominante Materialfamilie (hier Sand/Lehm) + eine kühle Gegenfarbe (Wasser) + eine einzige „Belohnungsfarbe“ (Gold).
 2. Fortschritt verändert die Farbe der Welt (Lehm → Türkis-Muster → Gold).
