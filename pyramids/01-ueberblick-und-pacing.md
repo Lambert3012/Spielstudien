@@ -52,6 +52,17 @@ Gemessene Kurve (Trymacs, 2 Spieler, Spielzeit laut Abspann 7 h 8 min, Video ges
 
 **Form der Kurve:** schnell (Freude) → zäh um 5.000–7.000 (Umbau auf Gold/Fabrik, „das Tal“) → explosiv am Ende (Goldfabrik + kleine obere Schichten). Das Tal ist die Stelle mit den meisten Beschwerden in den Videos; der Grand-Modus entschärft sie, indem dort alles von Anfang an frei ist.
 
+**Zweite Kurve: Solo-Speedrun, ungeschnitten** (Ramses303, 03NzRQAt0g0, Endzeit 2:03:38, Videozeit ≈ Laufzeit):
+
+| Laufzeit | 0:13 | 0:42 | 0:56 | 1:09 | 1:19 | 1:25 | ~1:33 | 1:38 | 1:42 | 2:03:38 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stand | 500 | 1.500 | Schicht 1 (2.601) | Schicht 2 (5.002) | Schicht 3 (7.211) | Schicht 4 (9.236) | 11.000 | Schicht 6 (12.766) | Schicht 7 (14.287) | 23.426 |
+| Anteil der Zeit | 10 % | 34 % | **45 %** | 56 % | 64 % | 69 % | 75 % | 79 % | 82 % | 100 % |
+
+- **Die erste Schicht (11 % der Steine) frisst 45 % der Laufzeit**, auch bei einem Profi. Die Schichten 8–26 (39 % der Steine) gehen in ~21 min.
+- Beide Kurven, Koop gemütlich und Solo optimiert, haben dieselbe Form: ein langer, handarbeitslastiger Anfang, dann Beschleunigung. Der Erfolgs-Trichter (größter Verlust vor „Foundations“) und die Review-Kritik („die erste Schicht von Hand ist langweilig“) messen dieselbe Stelle.
+- *Lehre:* Die Kurve beschleunigt von selbst, weil die Schichten quadratisch schrumpfen und die Fabrik linear wächst. Das macht das Ende stark, aber der Anfang muss eigene Anreize haben (hier: Goldstein-Event ab 200, Freischaltungen alle 50–100 Steine, Training).
+
 ## Freischaltungen nach gesetzten Steinen (Classic)
 
 60 Vierer-Form · 100 Laufband/Peitsche · 120 Extra Hands · 150 Kiste, Rampe, Sonnensegel · 200 Conga, **Goldstein-Event** · 250 Karren, Herd, Wasserkrug, Katze · 300 Polierstein, Meißel, Kleiderschrank · 350 Bänder · 400 Trichter, Lehmhaufen, Arbeitsposten, Gong, Sänfte, Liege · 500 Lagerhaus, Obelisk, Horn · 600 Gerüst, Verteiler/Zusammenführer · 800 Ofen, Schlittenaufzug, Palmenschleuder · 1.000 Katapult · 1.200 Tribok, Sortierer, Stapler · 1.500 Schlammrad, Polierrad, Schreibtisch, Anubis · 2.000 Nil-Kai · 2.500 Wellen, Kurbel, Getriebe · 2.601 Glasurofen, Pavian · 2.800 Tretrad · 3.000 Tempel, Taubenschlag · 3.200 Greifer, Übersetzung · 3.500 Wasserrad · 3.600 Blasebalg · **5.002 Gold** (Sieb, Tiegel, Truhe) · 6.000 Sphinx, Presse, Bagger · 7.211 Topverdiener-Sphinx · 9.236 Wiege · 10.000 Koloss.

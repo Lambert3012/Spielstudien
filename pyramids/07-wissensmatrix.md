@@ -12,7 +12,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 6 | 3 | 0 | 83 % |
-| B Wirtschaft und Zahlenkurven | 8 | 5 | 3 | 0 | 81 % |
+| B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
 | D Shabti (Arbeiter) | 9 | 4 | 3 | 2 | 61 % |
 | E Spielerfigur | 6 | 2 | 3 | 1 | 58 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **48** | **30** | **5** | **75,9 %** |
+| **Gesamt** | **83** | **49** | **29** | **5** | **76,5 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -50,7 +50,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Meilenstein-Boni | ◐ | nur solo 100/250/450; **Koop-Skalierung offen** |
 | Händler (32 Angebote, Preisfaktor nach Steinen) | ✔ | `daten/haendler.json` |
 | Goldstein-Event | ✔ | 02 §4 |
-| Gemessene Fortschrittskurve | ◐ | nur 1 Lauf (Trymacs, 2 Spieler); **solo-Kurve fehlt** |
+| Gemessene Fortschrittskurve | ✔ | Koop gemütlich (Trymacs) + Solo-Speedrun ungeschnitten (Ramses303): Schicht 1 = 45 % der Laufzeit |
 | Rückerstattung, Team-Kasse | ✔ | 02 §15 |
 
 ## C Produktion und Fabrik
