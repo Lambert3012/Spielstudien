@@ -22,9 +22,9 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
 | J Präsentation (Grafik, UI) | 7 | 4 | 3 | 0 | 79 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
-| L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
+| L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **60** | **23** | **0** | **86,1 %** |
+| **Gesamt** | **83** | **61** | **22** | **0** | **86,7 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -133,7 +133,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Formsprache, Material, Licht | ◐ | Licht/Tageszeit nur qualitativ |
 | Welt-Layout (Karte: Nil, Basar, Bauplatz) | ✔ | Karte aus Endkamera (Titan100 8:05:52, Fabrik abgeräumt) + 4 Spielframes gezeichnet (03 Welt-Layout); keine Minimap im Spiel |
 | HUD-Layout | ✔ | 04 |
-| Alle Fenster/Menüs | ◐ | Hauptfenster da, nicht alle |
+| Alle Fenster/Menüs | ◐ | 19 Fenster mit Aufbau (04 Tabelle), neu: Gieß-Fenster, Herd-Tooltip, Tablett, Schlusskarte, Weltkarte, Hauptmenü; ungesehen: Einstellungs-/Pausemenü, Schreibtisch-Gravurfenster im Detail |
 | Texte/Tonfall | ✔ | 04 |
 | Animationen (Shabti, Steine, Kamera am Ende) | ◐ | beschrieben, nicht vermessen |
 
@@ -151,7 +151,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Steuerung | ✔ | 06 §2 |
 | Optionen | ✔ | 06 §3 |
 | Tutorial-Schritte exakt | ✔ | 6-Schritt-Liste „YOUR FIRST BRICK“ mit Live-Taste und Prozent, Bodenpfeile, Ringe; danach Freischalt-Karten (05 Onboarding) |
-| Hinweis-System (Karten „NEW GEAR“, gesperrte Karten) | ◐ | |
+| Hinweis-System (Karten „NEW GEAR“, gesperrte Karten) | ✔ | 6 Ebenen (Aufgabenliste, Freischalt-Karte, gesperrte Karte mit Abstand, Objekt-Tooltip, Fehler über dem Kopf, Ereignis-Feed), alle mit Frame-Beleg (04 Hinweis-System) |
 
 ## M Markt und Spielerverhalten
 | Punkt | Stand | Beleg / was fehlt |

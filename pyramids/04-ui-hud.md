@@ -44,6 +44,28 @@
 | Sortierer | F | 3 Ausgänge, je eine Regel |
 | Architect's Table | E | Live-Wertung Zeile für Zeile + Abstand zu jedem Faktor |
 | TAB | Tab | Spieler, Rollen (Gast/Mitglied), befördern |
+| Gieß-Fenster (Herd) | nach BRAUEN | Rezeptname groß („TAVŞAN KANI“), Untertitel als Auftrag („Geheimnisbrühe – bis zur Linie gießen, in der Farbe des Gläschens“), links/rechts die zwei Kannen mit [LMB]/[RMB], Mitte Glas mit gelber LINIE, rechts Farbprobe „DIESE FARBE“, darunter „Farbe x % · Füllung y %“, Knopf FERTIG / [SPACE] |
+| Herd-Tooltip beim Brauen | anvisieren | „Brewing … 6 % · Perfect! (98 %) · Hitze 82 %“ + Aktionen (E brauen, E halten aufheben, Maus „Ins Feuer pusten“) |
+| Teetablett | anvisieren | „4 glasses of …“, Qualitätswort, Wirkung, Zustand „Dein Bauch ist voll“, „Drink a … (4 übrig)“ |
+| Hantelbank/Laufband | E | Timing-Balken mit Goldzone, „PERFECT! +12“, „COMBO ×11“, „×4 XP“, Tastenzeile |
+| Schlusskarte | nach dem Schlussstein | „THE PYRAMID OF ‹Name›“, PRESTIGE groß, Zeilen je Faktor („Masonry +234,000“), Untertitel mit Witz („every one honest plain stone“), [Space] schneller |
+| Weltkarte | nach dem Finale | drehbarer Globus mit allen Spieler-Pyramiden, „Klick irgendein Land an, um ‹Name› zu platzieren“, Zoom, Platz weltweit |
+| Hauptmenü | Start | Wüste unscharf im Hintergrund, Karten „Neue Pyramide · Leerer Bauplatz“, Weiterspielen-Slots, CAPSTONE-Knopf (DLC) |
+
+## Hinweis-System (wer sagt dem Spieler was, wann)
+
+Sechs Ebenen, jede an der Stelle, an der der Spieler gerade schaut:
+
+| Ebene | Wo | Beispiel | Auslöser |
+|---|---|---|---|
+| 1. Aufgabenliste | links unten | „YOUR FIRST BRICK“, 6 Schritte, Live-Taste + % | Spielstart, verschwindet nach Schritt 6 |
+| 2. Freischalt-Karte | Mitte oben, kurz | „NEW BLUEPRINT – HAMMER [B]“, „NEW GEAR – Build a Wardrobe with the hammer [B] to wear your new Leather Mitts …“ | Schwelle erreicht oder Gegenstand erhalten; nennt immer Taste + nächsten Schritt |
+| 3. Gesperrte Karte | im Basar/Baumenü | „Freigeschaltet bei 100 Ziegeln · 88/100“ | dauerhaft, zeigt Abstand in Zahlen |
+| 4. Objekt-Tooltip | am anvisierten Objekt | Zustand + Schwellen-Tipp + alle Tasten („White-hot at 95 % saves 25 % gold“) | Blick |
+| 5. Fehlermeldung über dem Kopf | über Shabti/Gebäude | „?!“ bzw. „Storehouse blocks 6 bricks on layer 2 – hold E …“ | Regel verletzt; nennt die Lösung |
+| 6. Ereignis-Feed | links oben | „Das Boot eines Händlers segelt den Nil herauf!“, „+3,115 · 9 GOLDENE ZIEGEL gesetzt! (Name)“, Teamausgaben | Ereignis |
+
+Dazu kommen Banner (Steinzahl/Höhe) als Belohnung, nicht als Hinweis. Es gibt **kein** Hilfe-Menü, kein Lexikon und keine Minimap; was fehlt, merkt die Community (Rationen-Höhe, verstecktes Händler-Rezept, Bauregel „Boden darunter“).
 
 ## Texte (Tonfall)
 - Kurz, konkret, mit Zahl: „Formen davor trocknen doppelt so schnell“.
