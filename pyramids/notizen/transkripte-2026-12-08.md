@@ -34,7 +34,14 @@ Nicht abrufbar, weil die Untertitel abgeschaltet sind: B_KuVIJZvTo (Solo 1:22:59
   - 15:06, bei 815 Steinen: drei Sockel mit Namen in Großschrift darüber, darunter MATERIAL · Preis und die Merkmale (+ grün, − rot). **Clay 415** (−Sun-Dozer, −Afraid of Heights) · **Faience 620** (+Eye of Horus) · **Lapis 1.035** (+Work-Song Leader, −Afraid of Heights). Verhältnis 1 : 1,5 : 2,5, also ein Grundpreis × Materialfaktor. Farben: Ton rotbraun, Fayence türkis, Lapis kräftiges Blau, Gold glänzend. Tooltip: „[LMB] Buy Kahotep · Faience · 620“ und „[F] Profile“.
   - 38:18, bei 4.544 Steinen: **Gold 3.205** (+Work-Song Leader, +Fine Hands, +Scribe-Taught), Faience 1.200 (+Fine Hands, −Heavy-Boned). Rote Tooltip-Zeile „Not enough coins — 100 more needed.“ Schwebetext **„New faces in 3:58“** = Auto-Neuwurf alle ~4 min. Fayence ist von 620 auf 1.200 gestiegen (nach mehreren Käufen) → Grundpreis wächst je Kauf; Gold ≈ 2,7 × Fayence → **Materialfaktoren ≈ Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold 4**.
   - Gute-Fehlermeldung-Beispiel im selben Bild, rot unter der Kopfzeile: „Storehouse blocks 6 bricks on layer 2 — hold E to pick it up and move it (9 bricks blocked by 3 things)“. Sie nennt Ursache, Anzahl und Lösung samt Taste.
-  - Kopfzeile: „Layer 2 of 26 · 1,943 / 2,401 · bricks worth 1 · 2.5 m up“. Segen-Liste links: „Blessing of Ra – Drying +60 %“, „Swiftness of Anubis – Walk & climb +30 %“.
+  - Kopfzeile: „Layer 2 of 26 · 1,943 / 2,401 · bricks worth 1 · 2.5 m up“.
+  - **10:14 – Fenster „SHABTI PROFILE“** (Iset, bei 479 Steinen): Porträt, Name, „CLAY SHABTI · ON OFFER“, „Waiting for a buyer at the Shabti Market — 350 coins.“
+    - Block **NOW**: „On the Shabti Market's counter, looking hopeful.“ Die Tätigkeit wird als Satz mit Charakter beschrieben.
+    - Block **STATS** mit einem XP-Balken je Wert: Strength 6 (0/237 XP, „trains on the Weight Bench“), Speed 6 (0/237, „trains on the Treadmill“), Stamina 5 (0/218, „grows with work“), Skill 4 (0/197, „grows with work“). **Shabti trainieren also selbst an Hantelbank und Laufband**, Ausdauer und Geschick wachsen nur durch Arbeit.
+    - Block **TRAITS** mit Wirkung im Klartext, Block **BEST AT** mit Prozent: „Mud running 95 % · Running 95 % · Tending 94 %“.
+    - Fuß: „On offer at the Shabti Market · [Esc] closes“, Knöpfe BUY 350 / CLOSE.
+    - **XP-Kurve je Wert:** Stufe 4 → 197, 5 → 218, 6 → 237 XP. Die Potenzfunktion `XP(L) ≈ 104,7 · L^0,456` trifft alle drei Punkte auf ±0,3. Sie wächst also deutlich langsamer als linear: Hohe Stufen bleiben erreichbar, sodass ein Shabti mit der Zeit wirklich besser wird. Die Spielerfigur hat eine steilere Kurve (Stufe 13 → 457 XP).
+  - 38:26 (Fehlversuch, Profil schon zu): Blick über den Bauplatz mit Wasserrad, Marktstand, Schild „CLAY PIT“ und Nil am Horizont. Der Geldzähler oben rechts zeigt 3.352, die Kopfzeile „4,594 / 23,426 bricks · 19 %“. Segen-Liste links: „Blessing of Ra – Drying +60 %“, „Swiftness of Anubis – Walk & climb +30 %“.
 - Das Profil zeigt die Effizienz am Platz als Prozent („+81 %“, Tempo ×0,81) und eine „best at“-Liste.
 - Merkmal-Texte im Spiel (wörtlich sinngemäß):
   - Bread-Belly: „isst doppelte Rationen“

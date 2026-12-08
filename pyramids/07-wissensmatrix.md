@@ -14,7 +14,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | A Ziel, Struktur, Ende | 9 | 8 | 1 | 0 | 94 % |
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
-| D Shabti (Arbeiter) | 9 | 4 | 4 | 1 | 67 % |
+| D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
 | E Spielerfigur | 6 | 2 | 4 | 0 | 67 % |
 | F Monumente, Küche, Ausrüstung | 5 | 4 | 1 | 0 | 90 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **53** | **29** | **1** | **81,3 %** |
+| **Gesamt** | **83** | **53** | **30** | **0** | **81,9 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -75,7 +75,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
 | 7 Legenden | ◐ | Namen bekannt, **Wirkungen fehlen** |
 | Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Offen: Wachstumsrate je Kauf |
-| XP- und Level-Kurve der Shabti | ✗ | |
+| XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 4/5/6 → 197/218/237 XP, Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | Merkmale ½/×2 bekannt, Grundwert offen |
 | Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
 | Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
