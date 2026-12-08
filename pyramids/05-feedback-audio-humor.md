@@ -35,7 +35,7 @@
 - Der Titel ist eine Frage, die Antwort ist die Pointe am Ende (Aliens / „Now You Know“).
 
 ## Onboarding
-1. Aufgabenliste „DEIN ERSTER ZIEGEL“ (5 Häkchen) links unten.
+1. Aufgabenliste „YOUR FIRST BRICK“ links unten mit **6 Schritten** (Frame chiizuu 5ANbyKNE4mE, 0:52): *Take out your clay bowl [2]* → *Pour it into a mold* → *Blow on it to dry faster* → *Collect the brick* → *Place it on the pyramid* → *Train once at the gym*. Der aktive Schritt ist weiß, die Taste steht gelb in Klammern, und der Text wechselt mit dem Fortschritt (aus „Take out your clay bowl [2]“ wird „Scoop clay from a clay pile“; beim Pusten „[hold RMB] 69 %“ mit Live-Prozent). Erledigte Schritte werden grün und durchgestrichen. Tooltip am Fadenkreuz: „Blowing… point at a drying mold“.
 2. Gelbe Chevron-Pfeile am Boden + leuchtende Ringe über dem Zielobjekt.
 3. Ein Werkzeug nach dem anderen (Schale → Form → nehmen → setzen → trainieren).
 4. Danach Freischalt-Karten („NEW BLUEPRINT – HAMMER [B]“, „NEW GEAR – Kleiderschrank bauen …“) erklären genau den nächsten Schritt.

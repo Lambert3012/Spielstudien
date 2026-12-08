@@ -22,9 +22,9 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | I Technische Umsetzung | 6 | 2 | 4 | 0 | 67 % |
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
-| L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
+| L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **52** | **30** | **1** | **80,7 %** |
+| **Gesamt** | **83** | **53** | **29** | **1** | **81,3 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -150,7 +150,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 |---|---|---|
 | Steuerung | ✔ | 06 §2 |
 | Optionen | ✔ | 06 §3 |
-| Tutorial-Schritte exakt (erste 15 min) | ◐ | „Dein erster Ziegel“ + Bodenpfeile; komplette Schrittliste fehlt |
+| Tutorial-Schritte exakt | ✔ | 6-Schritt-Liste „YOUR FIRST BRICK“ mit Live-Taste und Prozent, Bodenpfeile, Ringe; danach Freischalt-Karten (05 Onboarding) |
 | Hinweis-System (Karten „NEW GEAR“, gesperrte Karten) | ◐ | |
 
 ## M Markt und Spielerverhalten
