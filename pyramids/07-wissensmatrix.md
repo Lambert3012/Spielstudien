@@ -19,12 +19,12 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | F Monumente, Küche, Ausrüstung | 5 | 3 | 2 | 0 | 80 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 1 | 1 | 70 % |
-| I Technische Umsetzung | 6 | 1 | 4 | 1 | 50 % |
+| I Technische Umsetzung | 6 | 2 | 3 | 1 | 58 % |
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **47** | **31** | **5** | **75,3 %** |
+| **Gesamt** | **83** | **48** | **30** | **5** | **75,9 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -122,7 +122,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Engine Unity 6 (6000.4.10f1), DX12 | ✔ | Absturzmeldung |
 | Pyramide als Datenraster + Instancing | ◐ | Rekonstruktion |
 | Physik nur im Übergang (Wurf, Stapel) | ◐ | Rekonstruktion |
-| Simulation der Fabrik (Tick, Wellen-Lastverteilung) | ◐ | Verhalten bekannt, Algorithmus vermutet |
+| Simulation der Fabrik (Wellen-Lastverteilung, Gold-Kette) | ✔ | lineares Lastgesetz rekonstruiert, deckt alle Guide-Faustregeln exakt (`modell/fabrik_modell.py`) |
 | Datenmodell (Speicherstand) | ◐ | eine JSON-Datei je Welt (Slot), Backups; Inhalt nicht gesehen. Geld liegt unverschlüsselt im Speicher (Cheat-Video Qg5wjI51_W4) |
 | Performance-Budget (Steine, Maschinen, Shabti) | ✗ | |
 

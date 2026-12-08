@@ -60,6 +60,13 @@ Gamepad: Menüs bedienbar, volle Controller-Steuerung fehlte bei v0.44 (häufige
 
 **Für eigene Unity-Spiele:** Monument = Datenraster + Instancing-Renderer pro Sorte; Physikobjekt nur im Übergang (Wurf, Trage-Stapel), beim Einrasten zurück ins Raster.
 
+**Rechenregeln der Fabrik (rekonstruiert und geprüft, `modell/fabrik_modell.py`):**
+- **Welle:** Jede Quelle trägt eine feste Last (Wasserrad 256, mit 2 Shabti 360), jede Maschine verbraucht Last × rpm (Presse 12/rpm, Bagger 10, Wiege 6, Ofen und Blasebalg 4). Übersetzungen heben die Drehzahl und kosten selbst nichts. Überlast: `ist_rpm = soll_rpm × min(1, Kapazität / Bedarf)`, und **alle** Maschinen der Leitung werden gleich langsam. Unter der Mindestdrehzahl (Presse 8, Blasebalg 4) steht die Maschine.
+- Dieses eine lineare Gesetz erklärt alle veröffentlichten Faustregeln exakt: 2 Pressen @32 = 768 = 3 Wasserräder; 16 Wasserräder = 4.096 → 10 Pressen @32 oder 16 Pressen @21,3 rpm.
+- Das Modell gleicht dem Spannungssystem („Stress Units“) der Minecraft-Mod *Create*. Das ist meine Einschätzung: Begriff „Stress“, rpm, kostenlose Übersetzungen und Verlangsamung statt Bruch passen genau dazu. Das Spiel übernimmt also ein bewährtes Tüftler-System, macht es aber gutmütiger (keine Blockade bei Überlast, nur Verlangsamung).
+- **Gold-Kette:** Tiegel 3 Splitter/s × Gießen × Tempel × Besatzung, gedeckelt bei ×6. Endfabrik 16 Pressen Stufe 3 = 25.360 Gravuren/h ↔ 63,4 Splitter/s ↔ 4 Tiegel am Deckel (72/s). Alle Guide-Zahlen sind untereinander stimmig, also stammen sie aus denselben Spielformeln.
+- Folgerung für die Umsetzung: Die Simulation braucht **keinen Takt je Maschine**. Es reicht, je Wellen-Leitung beim Umbau einmal Kapazität und Bedarf neu zu summieren (Graph-Komponenten), und jede Maschine produziert mit `Rate × ist_rpm / 32`. Das ist billig, auch bei Hunderten Maschinen.
+
 ## 5. Markt und Spieler-Trichter
 - 5,99 $, Release 13.11.2026, ~77.000 verkaufte Kopien (Schätzung), 96 % positiv. **Spielerzahl stieg in Woche 4** (Spitze 8.416 am 6.12.), Spitzen jeweils am Wochenende, Patches jeweils kurz davor.
 - Reichweite fast nur über Creator (7,2 Mio. Aufrufe in 104 Videos; DE-Kanäle fast die Hälfte). Offizielle Trailer: je ~3.000 Aufrufe.
