@@ -97,3 +97,21 @@ Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein ei
 
 **Rahmen-Baukasten:** Behörden-Satire (billig: Texte, Zettel, Ticker) · Mystery (Countdown, verschlossene Türen, Enthüllung) · Emotionale Fallhöhe (Briefe, Wahlen, mehrere Enden). Präsentation in einem Nebenmedium, das sich vom 3D-Look abhebt.
 
+## 7. Ergänzungen aus Digseum, Dwarf Eats Mountain, One Million Coins, Digging A Hole (08.12.2026)
+
+**Aktiv/Passiv trennen:** Eine kurze aktive Tätigkeit (graben, greifen, Rakete lenken) und ein Ertrag, der währenddessen sichtbar weiterläuft (Museum, Armee, Pumpe). Die passive Seite zeigt sich als **wachsende Menge in der Welt**, nicht nur als Zahl.
+
+**Zusätzliche Checkliste:**
+- [ ] Ein Bild, das mit dem Fortschritt voller wird (Besucher, Edelsteinhaufen, Münzmeer) – ohne Zahl lesbar.
+- [ ] Jedes frühe Upgrade ändert das Handgefühl sichtbar (Fläche, Reichweite, Tempo) – lieber 4 starke als 40 Prozent-Knöpfe.
+- [ ] Doppelte Funde/Aktionen zahlen weiter ein (Level, Sammlungsstufe).
+- [ ] Eine Gegenkraft, die aus dem eigenen Fortschritt wächst (Kalamität, Verschmutzung, Lärm), plus eine Klick-Rettung.
+- [ ] Engpässe sind in der Welt sichtbar (liegengebliebene Ware) und im HUD als Balken je Einheitentyp.
+- [ ] Gesperrtes zeigt Bedingung im Klartext, Inhalt verschlüsselt (Fantasieschrift / Silhouette).
+- [ ] Schwellen-Multiplikatoren (×100 bei Level 100) als konkrete Zwischenziele mit sichtbarem Sprung.
+- [ ] Endliche, exakte Zielzahl + Endzeit im Endbericht ⇒ Speedrun-Erfolge (< 60 / < 30 min).
+- [ ] Ab Release: Quick-Restart, Halten-zum-Kaufen, Shift-Mehrfachkauf, Speicher-Backup, kein erzwungener Reset.
+- [ ] Jedes Gebäude/Menü mit eigenem Witz-Satz; Abspann als persönlicher Brief.
+
+**Formatwahl:** Kleines Spiel (2,5–3 €, 2–3 h, 100 % schaffbar) für Reichweite über Komplettvideos; großes Spiel (10 €, 15 h) nur mit Synergie-Bau, Artefakten und Endlosmodus.
+

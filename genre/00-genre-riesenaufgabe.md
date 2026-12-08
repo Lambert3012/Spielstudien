@@ -130,3 +130,25 @@ Balancing der Geldkurve (Needle +25–70 % Preise, −40 % Aufträge), Tutorial 
 - Weltfarbe als Fortschritt (grau/staubig → grün/blühend, ungeputzt → sauber, Wald → Stümpfe).
 - **Die letzten Käufe müssen das Ende tragen** – drei von drei Spielen hatten „alles gekauft, Geld sinnlos“ vor dem Abschluss.
 - Ein Gratis-Browserspiel von 60–90 min erreicht dieselben YouTuber (1,7 Mio. Aufrufe) – gutes Format zum Testen eines Konzepts.
+
+### 7.8 Neu aufgenommen (08.12.): vier kleine Nachbarn des Genres
+| | Digging A Hole | One Million Coins | Digseum | Dwarf Eats Mountain |
+|---|---|---|---|---|
+| Ziel | Truhe ganz unten (Tiefe) | exakt 1.000.000 Münzen aus dem Tresor | größtes Museum (Rahmen: Traum) | 100 benannte Berge → World Spire |
+| Format | 2,49 €, 20–60 min, 3D | 2,41 €, ~2 h, 3D | 2,99 €, ~2,5 h, 2D-Pixel | 9,99 €, ~15 h, 2D-Pixel-Diorama |
+| Aktiv | graben + Batterie-Rückweg | greifen, Beutel, Einzahlen | Raster freiklopfen mit Ausdauer | Klick-Schaden, Läufer wachohrfeigen, gelenkte Rakete |
+| Passiv | – | Pumpe, Rutschen | Museum verdient im Hintergrund | ganze Zwergenarmee |
+| Fortschrittsbild | Lochtiefe | Münzmeer sinkt | **Besuchergewimmel** wächst | Turm aus Gebäuden + Edelsteinberg |
+| Meta | Speedrun-Erfolge | Skilltree 7 Pfade, Bestenliste | Prestige „Dream Tree“ ~7× | PP-Tiers 1–6, Ascension, Artefakte |
+| Ende | Pointe im Fundstück | Tresortür + Endzeit | Aufwachen, 3 echte Besucher | „Hohle Erde“ → Endlosmodus |
+
+**Neue Regeln daraus:**
+- **Ergebnis als Menge in der Welt** – Besucher, Edelsteinhaufen, Münzmeer: Das Bild wird voller, ohne dass man eine Zahl lesen muss.
+- **Wenige Upgrades, die das Handgefühl ändern** (Digseum: nur 4 – Fläche, Stärke, Ausdauer, Marketing) reichen für 2,5 h, wenn Prestige-Knoten neue Mechaniken bringen (Ghost Digger, Wishes, Schwellen-×100).
+- **Doppelfunde zählen** (Relikt-Level) – keine Aktion ist wertlos, auch spät.
+- **Gegenkraft aus dem eigenen Fortschritt** (Kalamitäts-Balken wächst mit Schaden) und eine Klick-Rettung halten Idle-Spiele aktiv.
+- **Engpass sichtbar machen:** liegengebliebene Erze = zu wenige Läufer; Live-Balken je Einheit (DPM) statt Wiki.
+- **Gesperrtes in Fantasieschrift + Bedingung im Klartext** – Neugier ohne Spoiler.
+- Exakte, endliche Zahl + Endzeit ⇒ Speedrun eingebaut (One Million Coins).
+- Woche 1 auch hier: Quick-Restart, Halten-zum-Kaufen, Shift/Strg-Mehrfachkauf, Speicher-Backups, keine Zwangs-Resets.
+- Preisband: 2,5–3 € + 2 h + schaffbare 100 % ⇒ Titel „I 100%ed …“ – Millionen-Aufrufe ohne Marketingbudget.
