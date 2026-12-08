@@ -11,7 +11,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
-| A Ziel, Struktur, Ende | 9 | 8 | 1 | 0 | 94 % |
+| A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
 | B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 94 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **62** | **21** | **0** | **87,3 %** |
+| **Gesamt** | **83** | **63** | **20** | **0** | **88,0 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -34,7 +34,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Classic: 26 Lagen, Formel (53−2L)², 23.426 Steine | ✔ | `daten/schichten.json` |
 | Grand: 43 Lagen, 85×85, 105.995 | ✔ | Patch 0.42, Frames |
 | Lagenregeln (nur oberste offen, rote Zellen, Meißel) | ✔ | 02 §1 |
-| Banner je Höhe | ◐ | 7 von 26 + Grand 27/40 bekannt; **offen: gibt es weitere?** |
+| Banner je Höhe | ✔ | 7 Höhen-Banner (L1, 2, 5, 9, 13, 17, 26) + Grand 27/40; leere Zellen der Schichttabelle = kein Banner. Tabelle unabhängig gegen Speedrun-Frames geprüft (L3/4 Wert 1, L20 169 Steine · Wert 6 · 47,5 m, L21 121 · 7 · 50 m: alles exakt). Dazu Steinzahl-Banner mit Münzbonus („7,000 BRICKS! · +300 coins“) |
 | Freischaltungen je Schicht | ✔ | Gebäude-Freischaltungen enden bei 10.000 Steinen (Koloss, Topverdiener-Sphinx; `daten/bauteile.json` frei_ab max. 10.000). Danach kommen nur persönliche Upgrade-Stufen (Great Pithos L6, Extra Hands IV L7, Golden Urn L9), ab Schicht 10 nichts mehr: Die zweite Hälfte ist reine Ausbau- und Veredelungsphase |
 | Finale-Ablauf (Schlussstein → Wertung → Abspann → Mutterschiff → Weltkarte) | ✔ | Frames + Transkripte |
 | Alien-Ende / versteckter Erfolg | ✔ | 5K57kWshz3Y |
