@@ -142,8 +142,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 |---|---|---|
 | Humor-Systeme | ✔ | 05 |
 | Musik (Stücke, Wechsel) | ◐ | |
-| SFX-Katalog | ◐ | |
-| Sprachzeilen Shabti/Händler | ◐ | |
+| SFX-Katalog | ◐ | Ambient Wüste/Nil, Fabrik-Schichten, Gold-Klang (gedämpft ab 0.42.1, Stummschalter 0.44), Tonleiter auf der Flanke, Hanteln über die Karte hörbar; vollständiger Katalog bräuchte Anhören (Grenze: nur Transkripte) |
+| Sprachzeilen Shabti/Händler | ◐ | Entschuldigungen beim Peitschen, „Where was I?“ (Forgetful), eigene Spielerzeilen; Händlerin ruft „The boat won't wait!“; Gesamtumfang offen |
 
 ## L Onboarding, Steuerung, Optionen
 | Punkt | Stand | Beleg / was fehlt |

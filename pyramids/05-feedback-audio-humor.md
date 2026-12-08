@@ -21,7 +21,10 @@
 ## Audio-Hinweise
 - Ruhige Ambient-Wüste (Wind, Vögel, Wasser am Nil); die Fabrik füllt die Klangwelt mit der Zeit (Wasserräder knarren, Bänder rattern, Öfen fauchen).
 - Gold hat einen eigenen, hellen Belohnungsklang – in Masse wird er zu viel (Patch 0.42.1: leiser, 0.44: Stummschalter). Lehre: **Belohnungsklang variieren und bei hoher Frequenz dämpfen.**
-- Shabti mit Sprachzeilen; Spieler können eigene Zeilen setzen/aufnehmen → riesige Streamer-Momente.
+- Shabti mit Sprachzeilen; Spieler können eigene Zeilen setzen/aufnehmen → riesige Streamer-Momente. (Trymacs hielt „Leck meine Eier, Trymacs“ zuerst für eine offizielle Zeile der Entwickler. Die Grenze zwischen Spiel- und Spielerinhalt ist absichtlich unsichtbar, und genau das macht den Witz.)
+- **Tonleiter auf der Pyramide:** Wer über Bänder/Rampen die Flanke hoch- oder herunterfährt, hört eine steigende bzw. fallende Tonfolge („lovely little descending scale“, „Ich liebe das Geräusch, wenn man die Pyramide hochfährt“). Höhe wird hörbar, so wie die Banner sie in Alltagsvergleichen lesbar machen.
+- Mitspieler sind über die Karte hörbar (Hanteln klirren: „Was ist das für ein Geräusch? Dann sehe ich Luke Gewichte stemmen“). Das stiftet Koop-Bewusstsein ohne UI.
+- Schwäche: Manche Meldetöne sind mehrdeutig („klingt wie eine Türklingel – habe ich Besuch?“). Die Reviews nennen Ton und Musik bei Dauerbetrieb nervig (Gewicht 0,08) und raten, den Ton leiser zu stellen.
 
 ## Humor-Systeme (machen das Spiel teilbar)
 - Physik-Slapstick: Palmenschleuder, Freunde durch die Pyramide schleudern, Steine fallen auf Köpfe („Passt nur auf, dass ihr nicht darunter steht“).
