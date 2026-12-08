@@ -11,7 +11,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
-| A Ziel, Struktur, Ende | 9 | 6 | 3 | 0 | 83 % |
+| A Ziel, Struktur, Ende | 9 | 7 | 2 | 0 | 89 % |
 | B Wirtschaft und Zahlenkurven | 8 | 6 | 2 | 0 | 88 % |
 | C Produktion und Fabrik | 10 | 8 | 2 | 0 | 90 % |
 | D Shabti (Arbeiter) | 9 | 4 | 3 | 2 | 61 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 2 | 2 | 0 | 75 % |
 | M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **49** | **29** | **5** | **76,5 %** |
+| **Gesamt** | **83** | **50** | **28** | **5** | **77,1 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -35,7 +35,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Grand: 43 Lagen, 85×85, 105.995 | ✔ | Patch 0.42, Frames |
 | Lagenregeln (nur oberste offen, rote Zellen, Meißel) | ✔ | 02 §1 |
 | Banner je Höhe | ◐ | 7 von 26 + Grand 27/40 bekannt; **offen: gibt es weitere?** |
-| Freischaltungen je Schicht | ◐ | Schicht 1–5 vollständig, 6–9 teilweise; ab 10 vermutlich keine – **zu bestätigen** |
+| Freischaltungen je Schicht | ✔ | Gebäude-Freischaltungen enden bei 10.000 Steinen (Koloss, Topverdiener-Sphinx; `daten/bauteile.json` frei_ab max. 10.000). Danach kommen nur persönliche Upgrade-Stufen (Great Pithos L6, Extra Hands IV L7, Golden Urn L9), ab Schicht 10 nichts mehr: Die zweite Hälfte ist reine Ausbau- und Veredelungsphase |
 | Finale-Ablauf (Schlussstein → Wertung → Abspann → Mutterschiff → Weltkarte) | ✔ | Frames + Transkripte |
 | Alien-Ende / versteckter Erfolg | ✔ | 5K57kWshz3Y |
 | Grand / New Game+ Regeln | ◐ | „alles frei, Rangliste, ×4,52“; **offen: übernimmt NG+ etwas?** |
