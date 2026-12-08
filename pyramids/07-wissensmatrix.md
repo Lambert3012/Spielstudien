@@ -23,8 +23,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | J Präsentation (Grafik, UI) | 7 | 3 | 4 | 0 | 71 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 3 | 1 | 0 | 88 % |
-| M Markt und Spielerverhalten | 6 | 5 | 1 | 0 | 92 % |
-| **Gesamt** | **83** | **53** | **30** | **0** | **81,9 %** |
+| M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
+| **Gesamt** | **83** | **54** | **29** | **0** | **82,5 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -161,7 +161,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Forum-Lehren | ✔ | 06 §6 |
 | Speedruns | ✔ | 06 §5 |
 | Review-Auswertung (Lob/Kritik gewichtet) | ✔ | `08-spielerstimmen.md` |
-| Creator-Verteilung | ◐ | 7,2 Mio. / 104 Videos; Liste nicht gespeichert |
+| Creator-Verteilung | ✔ | DE-Liste (7,2 Mio. / 104 Videos) + internationale Stichprobe `daten/creator_videos.json` (47 Videos, 2,83 Mio.; FR-Duo Wankil 40 %) |
 
 ## Arbeitsreihenfolge zu 100 %
 1. ~~Schnell: Review-Auswertung, Speicherstruktur, Rezepte/Merkmale~~ erledigt 08.12.
