@@ -1,0 +1,37 @@
+{
+ "appnews": {
+  "appid": 3361470,
+  "newsitems": [
+   {
+    "gid": "1785774543597221",
+    "title": "QoL improvements",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1785774543597221",
+    "is_external_url": true,
+    "author": "foolsroom",
+    "contents": "Thanks to everyone who has played the game so far :-)\nHere are some quality of life improvements to make the experience smoother!!\n[list]\n[*]Added a quick restart button after excavations\n[*]You can now hold down the [spoiler]Wish[/spoiler] button to spam buy it\n[*]Adjusted the colors of the transition effects to be darker\n[*]Some other very minor adjustments\n[/list]\n\n<3",
+    "feedlabel": "Community Announcements",
+    "date": 1734199121,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3361470
+   },
+   {
+    "gid": "1785321795768957",
+    "title": "Achievement Bug Fix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1785321795768957",
+    "is_external_url": true,
+    "author": "foolsroom",
+    "contents": "Fixed a bug where a certain 2 achievements weren't unlocking properly!\n\n<3",
+    "feedlabel": "Community Announcements",
+    "date": 1733841003,
+    "feedname": "steam_community_announcements",
+    "feed_type": 1,
+    "appid": 3361470,
+    "tags": [
+     "patchnotes"
+    ]
+   }
+  ],
+  "count": 2
+ }
+}
