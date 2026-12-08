@@ -152,3 +152,20 @@ Balancing der Geldkurve (Needle +25–70 % Preise, −40 % Aufträge), Tutorial 
 - Exakte, endliche Zahl + Endzeit ⇒ Speedrun eingebaut (One Million Coins).
 - Woche 1 auch hier: Quick-Restart, Halten-zum-Kaufen, Shift/Strg-Mehrfachkauf, Speicher-Backups, keine Zwangs-Resets.
 - Preisband: 2,5–3 € + 2 h + schaffbare 100 % ⇒ Titel „I 100%ed …“ – Millionen-Aufrufe ohne Marketingbudget.
+
+### 7.9 Neu aufgenommen (08.12. nachmittags): Quadrillion Carrots, Drain It All, Trainatic
+| | Quadrillion Carrots | Drain It All (Demo) | Trainatic |
+|---|---|---|---|
+| Ziel | „eine Billiarde“ Karotten (Witz, real Tausende je Feld) | Stausee 10.240 t leeren | Orb durch 5 Gebiete jagen |
+| Format | 4,66 €, Ego-3D, ~2–8 h | Ego-3D, Koop 4, Release 20.01.2027 | 5,89 €, 2D-Draufsicht, Runs |
+| Kurzziel | Feld x/N → +5 % + Schlüssel | Behälter → Pumpe → Anlage | Meilenstein-Tafel je Waggon |
+| Neue Schicht | gefundene Roboter-Crew + Beacon | Strom/Wetter, Filter-Verschleiß, Wasser-Reinheit 10 ¢ → 1 $ | Crafting-Warteschlange, Waggon-Reihenfolge |
+| Ende | Verwandlung + „THE END“-Statistik 98,9 % + NG+ | (Demo) Funde am Grund | Weltraum-Grind – **Negativbeispiel** |
+
+**Neue Regeln daraus:**
+- **Feld-/Abschnittsziele mit Schlüssel** (Quadrillion Carrots) sind die stärkste Form des Kurzziels: Zähler x/N, Belohnung, öffnet sichtbar ein Tor.
+- **Veredelung als Preistafel in der Welt** (Wasser-Reinheit) – zweite Achse neben Menge.
+- **Meilensteine je Einheit** (zerstöre 500 / 7.500 / 30.000 / 100.000) belohnen Spielen statt Kaufen.
+- Helfer **finden** statt nur kaufen; Sammelbefehl (Beacon) für die Crew.
+- Demo + 2–5 Demo-Patches in der ersten Woche + YouTuber ⇒ 2.000 → 50.000 Wunschlisten in 6 Wochen (Quadrillion Carrots); Trainatic 10.000 nach Next Fest.
+- **Finale nie als Schwierigkeitswand:** Trainatic verliert die Kritiker im letzten Gebiet; das Ende muss der Rausch sein (7.1).

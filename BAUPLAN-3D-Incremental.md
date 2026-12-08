@@ -115,3 +115,13 @@ Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein ei
 
 **Formatwahl:** Kleines Spiel (2,5–3 €, 2–3 h, 100 % schaffbar) für Reichweite über Komplettvideos; großes Spiel (10 €, 15 h) nur mit Synergie-Bau, Artefakten und Endlosmodus.
 
+**Ergänzt aus Quadrillion Carrots, Drain It All, Trainatic (08.12.):**
+- [ ] Welt in Abschnitte mit x/N-Zähler; 100 % = Prozent-Bonus + Schlüssel für das nächste Tor.
+- [ ] Wertstufen der Ware als Preistafel am Verkaufsort (z. B. roh 10 ¢ → veredelt 1 $) + Zuschläge für Form (abgefüllt, gefroren).
+- [ ] Meilenstein-Tafel je Werkzeug/Einheit mit Belohnung (Spielen statt Kaufen).
+- [ ] Mindestens ein Helfer-Typ wird in der Welt gefunden; Sammelbefehl für alle Helfer.
+- [ ] Ein Budget-System (Strom, Platz) mit Störung (Wetter) für die Fabrikphase; Recyceln erstattet Kosten.
+- [ ] Endspurt-Hilfe: Reste hervorheben (Röntgen-/Karottensicht).
+- [ ] Letztes Gebiet höchstens so schwer, wie die Kurve trägt – Probe: Kann ein Spieler mit dem Stand des vorletzten Gebiets nach ≤ 2 Läufen/30 min Fortschritt sehen?
+- [ ] Endstatistik mit Prozent aller Sammel-Kategorien (x/N) → lädt zu NG+/100 % ein.
+
