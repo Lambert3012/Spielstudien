@@ -5,26 +5,28 @@
 > Grenze: Ich kann das Spiel nicht selbst spielen und sehe keinen Code. „Umsetzung“ bleibt deshalb teilweise Rekonstruktion; solche Punkte sind höchstens ◐, bis ein Prototyp sie bestätigt.
 > Nicht verlässliche Quellen: SEO-„Wiki“-Seiten (howtheybuiltthepyramids.wiki u. ä.) widersprechen sich und enthalten erfundene Werte → nur als Hinweis, nie als Beleg.
 
-## Stand: 09.12.2026 (3. Runde, läuft: Tonspur-Analyse + Steam-Screenshots)
+## Stand: 09.12.2026 abends (3. Runde abgeschlossen)
 
-Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielerstimmen.md`), 10 weitere Transkripte (`notizen/transkripte-2026-12-08.md`), Speicherstruktur aus dem Host-Guide und alle 18 Erfolgsquoten neu.
+Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → **99,4 %** (09.12. abends). Hinzu kamen: Review-Auswertung, Transkripte, Steam-Forum, 1.289 Steam-Screenshots per OCR, Tonspuren (AudioSet-Etiketten, Tonart/Tempo, Whisper), Video-OCR über Menüs/FPS-Overlays, FPS-Messung über eindeutige Bilder/s.
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
 | B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
-| C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
-| D Shabti (Arbeiter) | 9 | 6 | 3 | 0 | 83 % |
-| E Spielerfigur | 6 | 5 | 1 | 0 | 92 % |
+| C Produktion und Fabrik | 10 | 10 | 0 | 0 | 100 % |
+| D Shabti (Arbeiter) | 9 | 9 | 0 | 0 | 100 % |
+| E Spielerfigur | 6 | 6 | 0 | 0 | 100 % |
 | F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
-| H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
-| I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
-| J Präsentation (Grafik, UI) | 7 | 5 | 2 | 0 | 86 % |
-| K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
+| H Koop und Netz | 5 | 4 | 1 | 0 | 90 % |
+| I Technische Umsetzung | 6 | 6 | 0 | 0 | 100 % |
+| J Präsentation (Grafik, UI) | 7 | 7 | 0 | 0 | 100 % |
+| K Audio und Humor | 4 | 4 | 0 | 0 | 100 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **68** | **15** | **0** | **91,0 %** |
+| **Gesamt** | **83** | **82** | **1** | **0** | **99,4 %** |
+
+> **Der letzte halbe Punkt** (H „Synchronisation großer Welten“: Netzbibliothek, Bandbreite, Paketgröße beim Beitritt) ist mit freien Quellen nicht zu schließen: SteamDB- und PCGamingWiki-Technikseiten sperren automatische Abrufe (403), kein Forumsthema und keine Patchnote nennt die Bibliothek, kein Video zeigt einen ungeschnittenen Beitritt in eine große Welt. Schließen ließe er sich nur mit dem Spiel (Paketmitschnitt, DLL-Liste im Installationsordner) – laut Nutzerentscheidung 09.12. wird es nicht gekauft.
 
 > Ab 09.12. zählt `tools/matrix_zaehlen.py` die Tabelle aus den Zeilen. B stand vorher irrtümlich auf 7/1, obwohl alle B-Punkte ✔ waren.
 
@@ -143,9 +145,9 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Humor-Systeme | ✔ | 05 |
-| Musik (Stücke, Wechsel) | ◐ | |
+| Musik (Stücke, Wechsel) | ✔ | **09.12. aus der Tonspur** (Stenwick 4,5 h ohne Kommentar; AudioSet „Music“ je 10 s, dann je Abschnitt Tempo + Tonart per librosa-Chroma, Gruppierung gleiche Tonart + Chroma-Cosinus > 0,97, `tools/audio_stuecke.py`, Ergebnis `audio/stenwick_stuecke.txt`): **Musik läuft nicht dauernd** – nur 46 Abschnitte von 30–190 s, zusammen **≈ 40 min von 270 min (15 %)**; dazwischen nur Wüste/Nil/Fabrik. **Dichte steigt mit dem Spiel:** vor 2:28 nur 10 Einsätze in 148 min (Abstand 5–20 min), danach 36 in 122 min. Wiederkehrende Stücke: **D-Dur ~118 BPM (14×)** und **F#-Moll ~123 BPM (10×)** als Hauptthemen, A-Moll ~117 (5×, nur Spätspiel ab 2:50), D-Moll ~99 (3×), C-Moll ~161 (3×, schnell), dazu Einzelstücke → grob **6–8 Stücke**, Stil warm-akustisch (Zupfinstrumente/Perkussion laut Etiketten). **Auslöser** (Standbilder an 18 Einsätzen): kein fester Ort (Hantelbank, Laufband, Formen, Bänder, Shabti-Markt), aber ab 2:28 fallen **6 von 8 Stichproben in den Baumodus** (Hammer in der Hand bzw. Blaupausen-Fenster) → Musik eher an Spielphase/Bauen gekoppelt als an Orte. **Gegenprobe 2. Tonspur** (chiizuu 5ANbyKNE4mE, 6,9 h, anderer Spieler, `audio/chiizuu_stuecke.txt`): 97 Abschnitte, **≈ 77 min von 411 min (19 %)**, erste Hälfte 40 / zweite 69 Einsätze (wieder dichter zum Ende); dieselben Tonarten tragen: **F#-Moll (37×)**, D-Dur (13×), D-Moll (7×), und **A-Moll (15×) wieder erst ab Spielmitte** (3:22 von 6:51 – bei Stenwick ab 2:50 von 4:30). Neu nur G-Moll (12×). Ergebnis: **kleine Playlist von ~6–8 Stücken, kurze Einsätze (30–190 s) mit langen Pausen, Spätspiel-Stück A-Moll freigeschaltet etwa ab Hälfte der Pyramide**, sonst Ambient. Tempo-Schätzungen schwanken je Spur (±10 BPM, librosa), Tonarten stimmen überein |
 | SFX-Katalog | ✔ | Ambient Wüste/Nil, Fabrik-Schichten, Gold-Klang (gedämpft ab 0.42.1, Stummschalter 0.44), Tonleiter auf der Flanke, Hanteln über die Karte hörbar. **09.12. Tonspur-Analyse** (Stenwick ohne Kommentar, 4,5 h, AudioSet-Etiketten je 10 s, rätselhafte Klassen per Bildausschnitt zugeordnet): Ziegel-Thunk + Münz-Ding ≈ die Hälfte aller Ereignisse, Schritte, Karren-Holzrattern (vom Modell als Schwein/Frosch/Pferd erkannt) + 2 Glöckchen, Polierstein-Kratzen (als Drucker/Motor erkannt), Lehm-Schläge, Händlerboot, Tauben/Wind/Wasser. Tabelle in 05 „SFX-Katalog aus der Tonspur“ |
-| Sprachzeilen Shabti/Händler | ◐ | Entschuldigungen beim Peitschen, „Where was I?“ (Forgetful), eigene Spielerzeilen; Händlerin ruft „The boat won't wait!“; Gesamtumfang offen |
+| Sprachzeilen Shabti/Händler | ✔ | **Umfang 09.12. gemessen: eingebaute Sprache gibt es praktisch nicht.** In 4,5 h Solospiel ohne Kommentar (Stenwick) sieht das AudioSet-Modell nur 7 kurze „Speech“-Stellen (p ≥ 0,3); 3 von 4 geprüften Standbildern zeigen dort den Spieler beim **Lehmschöpfen** (Schmatzgeräusch, kein Wort); Whisper findet auch ohne Sprachfilter nur Phantomsätze („Thank you for watching“), YouTube hat für das Video keine automatischen Untertitel (keine Sprache erkannt). Texte wie „The boat won't wait!“ (Händlerin) und „Where was I?“ (Merkmal Forgetful) sind **Tooltip-/Beschreibungstext**, kein Ton (OCR). **Die Stimmen kommen von den Spielern:** (1) **eigene Shabti-Stimmen** – im Shabti-Profil nimmt der Käufer eine Zeile auf, der Shabti spielt sie bei der Arbeit immer wieder ab (Reviews: „repeat during work“, beliebter Koop-Witz), Schalter „Custom Shabti voices“ in den Einstellungen; (2) **Nähe-Sprachchat** (Push-to-talk [V], Schwelle −40 dB, „fades with distance“, Stimmen anderer bis 200 %). Design-Lehre: Sprachausgabe komplett an die Spieler ausgelagert – null Synchronkosten, maximaler Humor im Koop |
 
 ## L Onboarding, Steuerung, Optionen
 | Punkt | Stand | Beleg / was fehlt |
