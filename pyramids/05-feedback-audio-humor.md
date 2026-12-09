@@ -32,7 +32,8 @@
 - Getränke mit Nebenwirkungen (stinken, beschwipst, Schluckauf).
 - Awards für Fauleit („Professional Napper“, 1 Punkt).
 - Merkmale mit Witz (Butterfingers, Afraid of Heights, Hates Getting Wet).
-- Der Titel ist eine Frage, die Antwort ist die Pointe am Ende (Aliens / „Now You Know“).
+- Der Titel ist eine Frage, die Antwort ist die Pointe am Ende (Aliens / „Now You Know“). **Vorausdeutung:** Schon in Schicht 1 fliegt etwas über den Himmel („Ist das ein UFO oder was ist das?“, dZIiRhCwfOQ 2:03:08, kurz vor einem Hitzeanfall, also evtl. Teil der Fata Morgana). Die Pointe wird gepflanzt, ohne sie zu erklären.
+- Fata Morgana als Witzträger: Die Hitze-Halluzination zeigt wechselnde Motive (Kamel, Goldhaufen, „Konkurrenz-Pyramide“ nebenan). Spieler laufen hin, und das Bild verschwindet. Der Witz kommt aus dem System selbst, nicht aus Text.
 
 ## Onboarding
 1. Aufgabenliste „YOUR FIRST BRICK“ links unten mit **6 Schritten** (Frame chiizuu 5ANbyKNE4mE, 0:52): *Take out your clay bowl [2]* → *Pour it into a mold* → *Blow on it to dry faster* → *Collect the brick* → *Place it on the pyramid* → *Train once at the gym*. Der aktive Schritt ist weiß, die Taste steht gelb in Klammern, und der Text wechselt mit dem Fortschritt (aus „Take out your clay bowl [2]“ wird „Scoop clay from a clay pile“; beim Pusten „[hold RMB] 69 %“ mit Live-Prozent). Erledigte Schritte werden grün und durchgestrichen. Tooltip am Fadenkreuz: „Blowing… point at a drying mold“.
