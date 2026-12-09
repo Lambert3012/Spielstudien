@@ -5,7 +5,7 @@
 > Grenze: Ich kann das Spiel nicht selbst spielen und sehe keinen Code. „Umsetzung“ bleibt deshalb teilweise Rekonstruktion; solche Punkte sind höchstens ◐, bis ein Prototyp sie bestätigt.
 > Nicht verlässliche Quellen: SEO-„Wiki“-Seiten (howtheybuiltthepyramids.wiki u. ä.) widersprechen sich und enthalten erfundene Werte → nur als Hinweis, nie als Beleg.
 
-## Stand: 08.12.2026 abends (2. Runde)
+## Stand: 09.12.2026 (3. Runde, läuft: Tonspur-Analyse + Steam-Screenshots)
 
 Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielerstimmen.md`), 10 weitere Transkripte (`notizen/transkripte-2026-12-08.md`), Speicherstruktur aus dem Host-Guide und alle 18 Erfolgsquoten neu.
 
@@ -20,11 +20,11 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
 | I Technische Umsetzung | 6 | 3 | 3 | 0 | 75 % |
-| J Präsentation (Grafik, UI) | 7 | 4 | 3 | 0 | 79 % |
+| J Präsentation (Grafik, UI) | 7 | 5 | 2 | 0 | 86 % |
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **63** | **20** | **0** | **88,0 %** |
+| **Gesamt** | **83** | **64** | **19** | **0** | **88,6 %** |
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
