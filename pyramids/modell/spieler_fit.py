@@ -14,7 +14,7 @@ def potenz(punkte):
 
 
 STAERKE_XP = {1: 100, 13: 457, 82: 1356}           # 82: Steam 3849842257
-TEMPO_XP = {131: 688, 999: 1897}                    # Steam 3850216801, 3842685475
+TEMPO_XP = {6: 153, 131: 688, 999: 1897}           # Steam 3844401681 (FR), 3850216801, 3842685475
 TOPSPEED = {14: 9.0, 17: 9.2, 131: 11.0, 999: 11.4}  # m/s, Banner „SPEED UP! … top speed“
 
 for name, p in (("Stärke-XP", STAERKE_XP), ("Tempo-XP", TEMPO_XP)):
