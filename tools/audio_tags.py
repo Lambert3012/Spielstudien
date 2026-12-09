@@ -15,9 +15,8 @@ fe = ASTFeatureExtractor.from_pretrained(name)
 model = ASTForAudioClassification.from_pretrained(name).eval()
 # Nutzer spielt oft nebenbei: nur 4 Threads und Leerlauf-Priorität (ffmpeg erbt sie)
 torch.set_num_threads(4)
-if sys.platform == "win32":
-    import ctypes
-    ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x40)
+import drossel  # Leerlauf + Kerne 8–11 (der alte ctypes-Aufruf wirkte still nicht)
+drossel.an(0xF00)
 labels = [model.config.id2label[i] for i in range(model.config.num_labels)]
 
 ff = imageio_ffmpeg.get_ffmpeg_exe()

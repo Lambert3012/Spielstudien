@@ -25,9 +25,8 @@ for i in wahl:
     else: spans.append([a, b])
 print(len(wahl), "Fenster ->", len(spans), "Abschnitte,", sum(b - a for a, b in spans) / 60, "min")
 ff = imageio_ffmpeg.get_ffmpeg_exe()
-if sys.platform == "win32":  # Nutzer spielt oft nebenbei: Leerlauf-Priorität, wenige Threads
-    import ctypes
-    ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x40)
+import drossel  # Nutzer spielt oft nebenbei: Leerlauf, nur Kerne 8–11, wenige Threads
+drossel.an(0xF00, threads=3)
 model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=3)
 with open(dst, "w", encoding="utf-8") as out:
     for a, b in spans:

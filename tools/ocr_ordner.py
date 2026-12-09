@@ -3,10 +3,8 @@ Schreibt je Bild eine Zeile: datei <TAB> erkannter Text (Zeilen mit ' | ' verbun
 import os, sys
 sys.stdout.reconfigure(encoding="utf-8")
 threads = sys.argv[3] if len(sys.argv) > 3 else "3"
-os.environ["OMP_NUM_THREADS"] = threads
-if sys.platform == "win32":
-    import ctypes
-    ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x40)  # Idle
+import drossel  # Leerlauf + nur Kerne 6–7, damit CS nicht ruckelt
+drossel.an(0x0C0, threads=threads)
 from rapidocr_onnxruntime import RapidOCR
 
 src, ziel = sys.argv[1], sys.argv[2]
