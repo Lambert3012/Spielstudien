@@ -83,10 +83,10 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 ## E Spielerfigur
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
-| Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo bis „Top speed 9 m/s“ (L14); Ausdauer/Geschick über Ausrüstung (02 §7) |
+| Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo „Top speed 9 m/s“ (L14), 9,2 m/s (L17, _IeH21HMqcY 0:24:33) → flache Kurve, wenige Zehntel je Stufe; Ausdauer/Geschick über Ausrüstung (02 §7) |
 | Level-/XP-Kurve (bis 100) | ◐ | XP je Stufe ≈ 100 · L^0,59 aus 2 Punkten (L1 100, L13 457); Summe bis L100 ≈ 95.000 passt zu gemessenen 13.000–50.000 XP je Laufband-Lauf mit ×50 und L97–100 in einer Sitzung. Dritter direkter Punkt fehlt |
 | Training-Minispiele | ✔ | 06 §1 |
-| Hitze: Stufen, Folgen, Gegenmittel | ◐ | startet erst ab 250 gesetzten Steinen (Forum); Sterne über dem Kopf (verschwinden im Stand) → Kamel-Halluzination → Hitzschlag „Too much sun“ ohne Verlust; Segen „Ausgeruht“ −20 % für 1:30, Oven Mitts −40 %; Aufheizrate in Zahlen offen |
+| Hitze: Stufen, Folgen, Gegenmittel | ◐ | startet erst ab 250 gesetzten Steinen (Forum); Sterne über dem Kopf (verschwinden im Stand) → **Herzschlag hörbar** (2 Streamer unabhängig, 1JZmwPrQKkg 0:21:51, dZIiRhCwfOQ 2:04:02) → Kamel-Halluzination → Hitzschlag „Too much sun“ ohne Verlust; Segen „Ausgeruht“ −20 % für 1:30, Oven Mitts −40 %; Aufheizrate in Zahlen offen |
 | Ausrüstung: vollständige Liste | ✔ | Kleiderschrank (300 Münzen, ab 150 Steinen), Reiter u. a. HEAD und CAPSTONE. 4 Schuhe (Reed Runners Gehen +5 %, Papyrus High-Tops Springen +10 %, Camel-Cushion Trainers Last −30 %, selten Golden Sole Kicks), 4 Handschuhe (Linen Wraps 2/Klick = Ziel + nächste freie Zelle, Oven Mitts 2/Klick + Hitze −40 %, Leather Mitts 3/Klick, selten Gilded Gauntlets 4/Klick); alle nur beim Händler; Wirkungen in 4 Transkripten bestätigt. Hüte nur kosmetisch (6 DLC-Hüte, Shabti-Hüte per Profil) |
 | Bewegung (Sprung eine Stufe, Sprint, Leitern) | ✔ | 06 §2 |
 
@@ -130,7 +130,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Palette (k-Means) | ✔ | 03 |
-| Formsprache, Material, Licht | ◐ | Licht/Tageszeit nur qualitativ |
+| Formsprache, Material, Licht | ✔ | 03 Material und Licht; **kein Tag-Nacht-Zyklus** gemessen (7.381 Vorschaubilder aus 3 kompletten Läufen: keine dunklen Bilder, keine Periodizität; 09.12.) |
 | Welt-Layout (Karte: Nil, Basar, Bauplatz) | ✔ | Karte aus Endkamera (Titan100 8:05:52, Fabrik abgeräumt) + 4 Spielframes gezeichnet (03 Welt-Layout); keine Minimap im Spiel |
 | HUD-Layout | ✔ | 04 |
 | Alle Fenster/Menüs | ◐ | 19 Fenster mit Aufbau (04 Tabelle), neu: Gieß-Fenster, Herd-Tooltip, Tablett, Schlusskarte, Weltkarte, Hauptmenü; ungesehen: Einstellungs-/Pausemenü, Schreibtisch-Gravurfenster im Detail |

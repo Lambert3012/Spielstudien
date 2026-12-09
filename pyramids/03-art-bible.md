@@ -33,6 +33,7 @@ Verteilung im Bild: ~70 % Sand/Lehm-Töne, ~15 % helles Dunst-Grau, ~10 % Gold (
 - Leichter atmosphärischer Dunst in der Ferne (Dünen verblassen nach hellgrau); Horizont bleibt ruhig.
 - **Gold ist das einzige stark spiegelnde Material**; gravierte Goldsteine bekommen zusätzlich leuchtende Fugen/Gravuren (Emission). Glasur: türkis, glatt, leicht glänzend. Poliert: heller, feiner.
 - Ofenglut orange, Tiegel weißglühend – Wärmeschwellen haben eine Farbe (Hitze 85 % = Weißglut).
+- **Kein Tag-Nacht-Zyklus, feste Sonne** (gemessen 09.12.: Helligkeit aller 10-s-Vorschaubilder dreier kompletter Läufe, 7.381 Bilder über 4,5–9 h: höchstens 3 Bilder je Lauf unter 60/255, keine Periodizität in der Autokorrelation). Die Helligkeit sinkt über einen Lauf nur leicht (stenwick 152 → 130), weil Pyramide und Fabrik immer mehr Schatten ins Bild bringen. *Absicht: Ein Aufbauspiel mit 3–15 h Laufzeit bleibt immer lesbar; Sonne ist ein Spielsystem (Hitze, Schatten suchen), keine Tageszeit.*
 
 ## Welt-Layout
 - Riesige leere Bauplatte (Grundriss 51 × 51 Steine) in der Mitte, Nil an einer Seite (Lehm, Wasserräder, Kai), Basar/Markt/Werkstätten am Rand.

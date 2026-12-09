@@ -1,5 +1,6 @@
 """YouTube-Suche ohne Browser: python yt_search.py "suchbegriff" [...] -> id | titel | kanal | länge | aufrufe"""
 import gzip, json, re, sys, urllib.parse, urllib.request
+sys.stdout.reconfigure(encoding="utf-8")
 UA = {"User-Agent": "Mozilla/5.0", "Accept-Language": "en", "Accept-Encoding": "gzip"}
 seen = set()
 for q in sys.argv[1:]:

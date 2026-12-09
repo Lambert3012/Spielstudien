@@ -9,6 +9,11 @@
 - Guide 0.44 (DE) von F4llen: `quellen/g_3841867248.md` – Wertung, Fabrikwerte, Shabti-Tabellen, Bauablauf, Awards
 - Guide 0.44 (EN): `quellen/g_3841863942.md`
 - Host-offline-Guide: `quellen/g_3845091696.md`
+- 100-%-Erfolge (RU, Гэндальф): `quellen/g_3839679899.md` – perfekte Gravur ×3 bestätigt, 32 rpm nur mit Boostern auf Maximum
+- Produktionslinie (CN, 楔子): `quellen/g_3849511823.md` – „ABA-Burger“-Linie (Bagger→Wiege→Tiegel | Bagger→Lehmhaufen→Formregal+Katze+Fächer→Kiste), hinten je Tretrad (2 Shabti) eine Presse; Rampenbänder brauchen ≥ 2 flache Bänder dazwischen, Hochbänder mit Stützen dürfen keine Maschine überbrücken
+- Alle 5 Steam-Guides des Spiels gelesen (Stand 09.12., `tools/steam_guides.py`)
+- Zahlen-Kurzvideo f4llensword (xp8SUB002Ns, = Guide-Autor): Solo 286 Mio. Prestige in 15:07 h, Spitze 18.600 Steine/h gemessen (25.000 rechnerisch)
+- **Tonspuren** (Nutzer-Okay 09.12., lokal in `audio/`, nicht im Git): stenwick _LsNi_iQdlE (4:30 h, mit Ende), chiizuu 5ANbyKNE4mE (6:51 h), beide ohne Kommentar; AudioSet-Etiketten je 10 s (`tools/audio_tags.py`)
 - Eigene frühere Analyse: Artefakt „Pyramiden-Spielanalyse“ (https://claude.ai/artifact/W7d5Ve5hXiEwVqdFiwCrgh) – 80 Bauteile, 102 Upgrades, Merkmale, Erfolgsquoten; komplett nach `daten/*.json` übernommen (07.12.)
 
 ## Videos (YouTube, Transkripte lokal in `transkripte/<ID>.txt`)
