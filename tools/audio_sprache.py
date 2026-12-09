@@ -33,7 +33,7 @@ with open(dst, "w", encoding="utf-8") as out:
         raw = subprocess.run([ff, "-v", "quiet", "-ss", str(a), "-t", str(b - a), "-i", src, "-ac", "1", "-ar", "16000",
                               "-f", "s16le", "-"], capture_output=True).stdout
         audio = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
-        segs, info = model.transcribe(audio, beam_size=3, vad_filter=True, condition_on_previous_text=False)
+        segs, info = model.transcribe(audio, beam_size=3, vad_filter=__import__("os").environ.get("WHISPER_VAD", "1") == "1", language=__import__("os").environ.get("WHISPER_LANG") or None, condition_on_previous_text=False)
         for s in segs:
             if s.no_speech_prob > 0.6 or not s.text.strip():
                 continue
