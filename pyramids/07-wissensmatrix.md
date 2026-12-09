@@ -15,7 +15,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
 | D Shabti (Arbeiter) | 9 | 6 | 3 | 0 | 83 % |
-| E Spielerfigur | 6 | 4 | 2 | 0 | 83 % |
+| E Spielerfigur | 6 | 5 | 1 | 0 | 92 % |
 | F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
 | H Koop und Netz | 5 | 3 | 2 | 0 | 80 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **67** | **16** | **0** | **90,4 %** |
+| **Gesamt** | **83** | **68** | **15** | **0** | **91,0 %** |
 
 > Ab 09.12. zählt `tools/matrix_zaehlen.py` die Tabelle aus den Zeilen. B stand vorher irrtümlich auf 7/1, obwohl alle B-Punkte ✔ waren.
 
