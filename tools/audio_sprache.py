@@ -27,7 +27,7 @@ print(len(wahl), "Fenster ->", len(spans), "Abschnitte,", sum(b - a for a, b in 
 ff = imageio_ffmpeg.get_ffmpeg_exe()
 import drossel  # Nutzer spielt oft nebenbei: Leerlauf, nur Kerne 8–11, wenige Threads
 drossel.an(0xF00, threads=3)
-model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=3)
+model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=int(__import__("os").environ.get("WHISPER_THREADS", "3")))
 with open(dst, "w", encoding="utf-8") as out:
     for a, b in spans:
         raw = subprocess.run([ff, "-v", "quiet", "-ss", str(a), "-t", str(b - a), "-i", src, "-ac", "1", "-ar", "16000",

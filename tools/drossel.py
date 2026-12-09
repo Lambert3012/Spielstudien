@@ -11,6 +11,9 @@ IDLE = 0x40
 
 
 def an(maske=0xF00, threads=None):
+    if os.environ.get("VOLLGAS") == "1":  # Nutzer erlaubt volle Leistung: keine Drossel
+        print("[drossel] VOLLGAS – alle Kerne, normale Priorität", flush=True)
+        return None
     if threads:
         for v in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
             os.environ[v] = str(threads)
