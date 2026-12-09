@@ -10,6 +10,7 @@ QUELLE = {  # getragene Last (unabhängig von der Drehzahl der Leitung)
     "Wasserrad": 256, "Wasserrad+1 Shabti": 320, "Wasserrad+2 Shabti": 360,
     "Tretrad (1 Shabti, 16 rpm)": 320, "Handkurbel (1 Shabti, 8 rpm)": 64,
 }
+TRETRAD_JE_RPM = 20  # Tretrad trägt rpm × 20: 16→320, 28→560 (Guide), 41→820 (Steam-Screenshot 3841041098, Shabti Tempo Lv7)
 LAST_JE_RPM = {"Presse": 12, "Lehmbagger": 10, "Wiege": 6, "Glasurofen": 4, "Blasebalg": 4,
                "Polierrad": 6}  # Polierrad direkt abgelesen: "Braucht 84 Belastung" bei 14 U/min (Steam-Screenshot 3847967974)
 # Jede Maschine zählt mit IHRER Drehzahl (nach Zahnrädern); Übersetzungen skalieren die Last nicht.
@@ -91,5 +92,7 @@ if __name__ == "__main__":
     # Alle 16 U/min bringen ×1 Tempo · Braucht 84 Belastung · Leitung nutzt 224 von 512"
     alles.append(pruefe("Polierrad 8 rpm × Zahnräder 1,75", 8 * 1.75, 14))
     alles.append(pruefe("Polierrad-Last bei 14 rpm", LAST_JE_RPM["Polierrad"] * 14, 84))
+    for rpm, soll in ((16, 320), (28, 560), (41, 820)):
+        alles.append(pruefe(f"Tretrad-Kapazität bei {rpm} rpm", TRETRAD_JE_RPM * rpm, soll))
     alles.append(pruefe("Polierrad-Tempo bei 14 rpm", tempo_handbetrieb_plus_welle(14), 1.88, tol=0.005))
     print("ALLES OK" if all(alles) else "ABWEICHUNG – Modell prüfen")
