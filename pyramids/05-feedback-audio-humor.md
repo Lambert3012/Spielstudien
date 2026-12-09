@@ -26,6 +26,25 @@
 - Mitspieler sind über die Karte hörbar (Hanteln klirren: „Was ist das für ein Geräusch? Dann sehe ich Luke Gewichte stemmen“). Das stiftet Koop-Bewusstsein ohne UI.
 - Schwäche: Manche Meldetöne sind mehrdeutig („klingt wie eine Türklingel – habe ich Besuch?“). Die Reviews nennen Ton und Musik bei Dauerbetrieb nervig (Gewicht 0,08) und raten, den Ton leiser zu stellen.
 
+### SFX-Katalog aus der Tonspur (09.12.)
+Methode: Tonspur eines Longplays **ohne Kommentar** (Stenwick _LsNi_iQdlE, 4,5 h) in 1.624 Fenstern à 10 s mit dem AudioSet-Modell AST etikettiert (`tools/audio_tags.py`, Auswertung `audio_auswertung.py`, Einzelklasse `audio_klasse.py`). Rätselhafte Etiketten wurden per 10-s-Bildausschnitt einem Spielobjekt zugeordnet (`tools/clips_bogen.py`). Häufigkeit = Fenster mit der Klasse unter den Top 4.
+
+| Etikett (Anzahl) | Was es im Spiel ist | Beleg |
+|---|---|---|
+| Thunk (291), Whack/Thwack (64) | Ziegel setzen / ablegen, Stapel aufnehmen – das häufigste Geräusch überhaupt | Ziegel-Bögen 0:02–0:03 |
+| Walk, footsteps (229) | Schritte im Sand (eigene Klangfarbe auf Holz/Stein) | durchgehend |
+| Ding (90), Clang (61), Chink (24) | Münz-/Belohnungsklang beim Setzen, Gold-Klang | gleiche Fenster wie Thunk |
+| Oink (48), Frog (27), Clip-clop (14), Horse (9), Grunt (9), Croak (8) | **Rattern und Quietschen der Holzräder am Königswagen** – das Modell hält es für Tiere | Bildcheck 0:45:10, 0:45:30, 1:17:50, 2:00:00: jedes Mal Karren-Schieben |
+| Ding-dong (14) | **zwei Glöckchen vorn am Königswagen** | Bildcheck 0:46:00 (die drei Treffer genau 45 min auseinander sind Zufall) |
+| Printer (34), Shuffle (34), Engine (51), Shatter (14), Sawing/Wood/Rub (~60) | **Schleifen am Polierstein** (Maustaste halten) – kratzendes Dauergeräusch | Bildcheck 0:23:40, 0:25:40, 0:35:20 |
+| Gunshot (21), Machine gun (12) | harte Einzelschläge: Lehm stechen, Form klatschen, Hammer | Bildcheck 0:07:30 (Tonstecher am Nil) |
+| Boat/Rowboat (49) | Händlerboot auf dem Nil (Ankunft/Abfahrt) | 0:39:00, 0:51:10 |
+| Pigeon/Bird/Coo (62), Wind (24), Liquid/Gurgling (15) | Ambient: Tauben an der Oase, Wind, Nilwasser | 0:05–0:13 |
+| Speech (130) | Shabti-Sprachzeilen und Händlerin (der Uploader spricht nicht) | ab 0:30 |
+| Stomach rumble (23) | tiefes Brummen/Knurren beim Lehm (Schlammgrube) | 0:00:10, 0:11:00 |
+
+**Lehre:** Die Klangwelt besteht zu fast der Hälfte aus **Bau-Rückmeldung** (Thunk + Ding je Ziegel). Jedes Werkzeug hat ein Dauergeräusch mit eigener Textur (Karren = Holzrattern + Glöckchen, Polierstein = Kratzen), sodass man **hört, was man gerade tut**. Die „Türklingel“, die ein Streamer für Besuch hielt, sind sehr wahrscheinlich die Karren-Glöckchen.
+
 ## Humor-Systeme (machen das Spiel teilbar)
 - Physik-Slapstick: Palmenschleuder, Freunde durch die Pyramide schleudern, Steine fallen auf Köpfe („Passt nur auf, dass ihr nicht darunter steht“).
 - Zitate aus Popkultur: EMERGENCY MEETING (Among Us), Conga-Trommel, Sänfte.

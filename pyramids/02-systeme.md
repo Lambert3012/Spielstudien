@@ -76,7 +76,7 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 ## 6. Logistik (Steine bewegen)
 
 - **Von Hand:** tragen (Stapel; Stärke + Koloss erhöhen: +3 / golden +33), werfen (Reichweite-Upgrade bis 12 m, „Long Reach“ +12 m Wurf), Leitern, Rampen, Gerüste, Laufband für Menschen (+4 m/s).
-- **Karren:** 30 Steine (bis 240), fährt Rampen hoch, zählt für Hand-Made-Bonus.
+- **Karren (Royal Trolley):** 30 Steine (bis 240, ein Streamer schätzt ~260 voll ausgebaut), fährt Rampen hoch, zählt für Hand-Made-Bonus. Schieben über der Baufläche **legt die Ladung von selbst ab: 30 Ziegel in ~6 s (≈ 5/s)**, Zähler 30/30 → 0/30 im HUD, Geld läuft dabei mit (Stenwick _LsNi_iQdlE 0:46:08–0:46:15). Eigenes Tempo, unabhängig vom Spieler-Tempo; das Upgrade „zwei Ziegel gleichzeitig“ wirkt beim Karren nicht (76ohvliLpF4 0:31:53). Zwei **Glöckchen** vorne bimmeln beim Schieben (AudioSet „Ding-dong“). Erfolg „Trolley Captain“.
 - **Bänder:** 2 m Stück, Rampe 1,2 m hoch, Zusammenführer, Verteiler, Sortierer (Regel je Ausgang, Taste F), Stapler (füllt Haufen bis 10–100 %, lässt bei anderem Gut sofort los). „In eine Maschine zeigend füttert, weg zeigend zieht.“ Bänder laufen sichtbar die Pyramidenflanke hoch.
 - **Fernlieferung:** Katapult (Lehm in Formen), Tribok (Salven bis 12 Steine, 63 m, höchstens 3 Stufen über sich), Palmenschleuder (wirft den Spieler samt Steinen), Taubenschlag (setzt alle 0,4 s einen Stein in jeder Höhe in 42 m), Schlittenaufzug an der Flanke.
 - *Absicht:* viele Wege, die alle **komisch und körperlich** sind. „Es gibt einfachere Wege. Aber wo bleibt da der Spaß?“ (Steam-Seite). Wer setzt, entscheidet den Hand-Made-Bonus – Logistik ist eine Wertungsentscheidung, nicht nur Tempo.

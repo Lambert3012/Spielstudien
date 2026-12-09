@@ -144,7 +144,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 |---|---|---|
 | Humor-Systeme | ✔ | 05 |
 | Musik (Stücke, Wechsel) | ◐ | |
-| SFX-Katalog | ◐ | Ambient Wüste/Nil, Fabrik-Schichten, Gold-Klang (gedämpft ab 0.42.1, Stummschalter 0.44), Tonleiter auf der Flanke, Hanteln über die Karte hörbar; vollständiger Katalog bräuchte Anhören (Grenze: nur Transkripte) |
+| SFX-Katalog | ✔ | Ambient Wüste/Nil, Fabrik-Schichten, Gold-Klang (gedämpft ab 0.42.1, Stummschalter 0.44), Tonleiter auf der Flanke, Hanteln über die Karte hörbar. **09.12. Tonspur-Analyse** (Stenwick ohne Kommentar, 4,5 h, AudioSet-Etiketten je 10 s, rätselhafte Klassen per Bildausschnitt zugeordnet): Ziegel-Thunk + Münz-Ding ≈ die Hälfte aller Ereignisse, Schritte, Karren-Holzrattern (vom Modell als Schwein/Frosch/Pferd erkannt) + 2 Glöckchen, Polierstein-Kratzen (als Drucker/Motor erkannt), Lehm-Schläge, Händlerboot, Tauben/Wind/Wasser. Tabelle in 05 „SFX-Katalog aus der Tonspur“ |
 | Sprachzeilen Shabti/Händler | ◐ | Entschuldigungen beim Peitschen, „Where was I?“ (Forgetful), eigene Spielerzeilen; Händlerin ruft „The boat won't wait!“; Gesamtumfang offen |
 
 ## L Onboarding, Steuerung, Optionen
