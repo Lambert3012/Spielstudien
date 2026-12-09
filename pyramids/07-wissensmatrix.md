@@ -14,7 +14,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
 | B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
-| D Shabti (Arbeiter) | 9 | 5 | 4 | 0 | 78 % |
+| D Shabti (Arbeiter) | 9 | 6 | 3 | 0 | 83 % |
 | E Spielerfigur | 6 | 4 | 2 | 0 | 83 % |
 | F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **66** | **17** | **0** | **89,8 %** |
+| **Gesamt** | **83** | **67** | **16** | **0** | **90,4 %** |
 
 > Ab 09.12. zählt `tools/matrix_zaehlen.py` die Tabelle aus den Zeilen. B stand vorher irrtümlich auf 7/1, obwohl alle B-Punkte ✔ waren.
 
@@ -77,7 +77,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
 | 7 Legenden | ◐ | Namen = echte historische Baumeister (Merer, Hemiunu, Imhotep …) als Designidee belegt; Spielwerte in keiner Quelle (Webrecherche 08.12. ergebnislos, SEO-Seiten widersprüchlich) |
 | Preisformel / Neuwürfeln | ✔ | **Preis = 350 × 1,18^n × Material** (n = Zahl der schon gekauften Shabti; Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold 4). Belege 09.12.: eine Theke mit Ton 945 / Fayence 1.415 / Gold 3.780 = n 6 (350·1,18⁶ = 945, ×1,5 = 1.417, ×4 = 3.779); gekaufter „Ton-Shabti #13“ für 2.550 = n 12 (2.551); ältere Werte Fayence 620 (n 1) und 1.200 (n 5) passen ebenso (Steam-Screenshots 3853166205, 3852745431). Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90 |
-| XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 3/4/5/6 → 174/197/218/237 XP (Stufe 3 neu am 09.12., Fit sagt 173 voraus), Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
+| XP- und Level-Kurve der Shabti | ✔ | **7 Punkte**: Stufe 3/4/5/6/8/12/16 → 174/197/218/237/271/329/378 XP (L8–16 aus Profil „Moses, Gold-Shabti #9“, Steam-Screenshot 3850330514). Fit **`103,5 · L^0,465`** trifft alle auf ±2 (`modell/shabti_xp_fit.py`); am Laufende stehen Shabti bei Gesamtstufe 14–17 (Abspann). Dazu die **Effizienzformel exakt nachgerechnet**: 60 % + 4 % × gewichteter Wert × Merkmal ergibt 143 %, 116 %, 78 % und 66 % wie angezeigt; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | laufende Münzkosten je Shabti („-1 Ration“-Text), Merkmale ½/×2; die Höhe zeigt das Spiel selbst nicht an (Forum fordert Anzeige) |
 | Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
 | Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
@@ -86,7 +86,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo „Top speed 9 m/s“ (L14), 9,2 m/s (L17, _IeH21HMqcY 0:24:33), **11,0 m/s (L131**, Banner „SPEED UP! Level 131 · top speed 11.0 m/s“, Steam-Screenshot 3850216801) → stark abnehmender Zuwachs (L14→17: 0,07/Stufe, L17→131: 0,016/Stufe); Ausdauer/Geschick über Ausrüstung (02 §7) |
-| Level-/XP-Kurve (über 100 hinaus) | ◐ | Drei direkte Punkte: L1 100, L13 457, **L131 688** („Speed Lv 131 · 264 / 688 XP“, ein Laufband-Lauf „+10,160 XP“, Steam-Screenshot 3850216801). **Kein** einzelnes Potenzgesetz: 100 · L^0,59 sagt für L131 ≈ 1.775 voraus. Die Kurve flacht also stark ab. Passend wäre ein Deckel, denn 100 · L^0,59 erreicht 688 bei L≈26, ab da konstant (ungeprüft). Stufen gehen deutlich über 100 hinaus (je Wert eigene Stufe). Offen: ein Punkt zwischen L20 und L60, der den Knick zeigt |
+| Level-/XP-Kurve (über 100 hinaus) | ◐ | **Je Wert eine eigene Kurve.** Stärke: L1 100, L13 457, **L82 1.356** („Stärke Lv 82 · 1,155 / 1,356 XP“, Banner „STRENGTH UP! Level 82 · trägt 75 Ziegel und 348 kg Lehm“, Hantel-Combo ×6 = ×160 XP, ein Lauf +63.570 XP, Steam-Screenshot 3849842257). **100 · L^0,59 trifft L82 mit 1.349** (±0,5 %), also über drei Größenordnungen der Spielzeit bestätigt. Tempo: **L131 688 XP** (3850216801), viel flacher (≈ 100 · L^0,40, nur 1 Punkt). Stufen gehen weit über 100. Offen: zweiter Tempo-Punkt; Tragewert 75 bei L82 passt nicht glatt zu 3 · L^0,67 (57; mit Segen „+33 Ziegel“ 90) |
 | Training-Minispiele | ✔ | 06 §1 |
 | Hitze: Stufen, Folgen, Gegenmittel | ◐ | startet erst ab 250 gesetzten Steinen (Forum); Sterne über dem Kopf (verschwinden im Stand) → **Herzschlag hörbar** (2 Streamer unabhängig, 1JZmwPrQKkg 0:21:51, dZIiRhCwfOQ 2:04:02) → Fata Morgana mit mehreren Motiven (Kamel, Goldhaufen VYJcqSnMb9o 0:25:19, Konkurrenz-Pyramide E2oV5dU2-os 1:08:44) → Hitzschlag „Too much sun“ ohne Verlust; Segen „Ausgeruht“ −20 % für 1:30, Oven Mitts −40 %; Aufheizrate in Zahlen offen |
 | Ausrüstung: vollständige Liste | ✔ | Kleiderschrank (300 Münzen, ab 150 Steinen), Reiter u. a. HEAD und CAPSTONE. 4 Schuhe (Reed Runners Gehen +5 %, Papyrus High-Tops Springen +10 %, Camel-Cushion Trainers Last −30 %, selten Golden Sole Kicks), 4 Handschuhe (Linen Wraps 2/Klick = Ziel + nächste freie Zelle, Oven Mitts 2/Klick + Hitze −40 %, Leather Mitts 3/Klick, selten Gilded Gauntlets 4/Klick); alle nur beim Händler; Wirkungen in 4 Transkripten bestätigt. Hüte nur kosmetisch (6 DLC-Hüte, Shabti-Hüte per Profil) |

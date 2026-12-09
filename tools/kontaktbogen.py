@@ -1,4 +1,4 @@
-"""Kontaktbögen aus einem Bildordner: python kontaktbogen.py <ordner> <ziel_prefix> [spalten=4] [zeilen=4] [breite=480]
+"""Kontaktbögen aus einem Bildordner: python kontaktbogen.py <ordner> <ziel_prefix> [spalten=4] [zeilen=4] [breite=480] [ab_bild=0]
 Jedes Bild bekommt seine Nummer (Reihenfolge wie index.tsv, sonst alphabetisch) links oben."""
 import os, sys
 from PIL import Image, ImageDraw
@@ -15,7 +15,8 @@ else:
     files = sorted(f for f in os.listdir(src) if f.lower().endswith((".jpg", ".png")))
 bh = bw * 9 // 16
 n = sp * ze
-for b in range(0, len(files), n):
+start = int(sys.argv[6]) if len(sys.argv) > 6 else 0  # ab Bild Nr. (für nachgeladene Bilder)
+for b in range(start, len(files), n):
     bogen = Image.new("RGB", (sp * bw, ze * bh), (20, 20, 20))
     d = ImageDraw.Draw(bogen)
     for k, f in enumerate(files[b:b + n]):
