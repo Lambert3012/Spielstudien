@@ -11,7 +11,13 @@ QUELLE = {  # getragene Last (unabhängig von der Drehzahl der Leitung)
     "Tretrad (1 Shabti, 16 rpm)": 320, "Handkurbel (1 Shabti, 8 rpm)": 64,
 }
 LAST_JE_RPM = {"Presse": 12, "Lehmbagger": 10, "Wiege": 6, "Glasurofen": 4, "Blasebalg": 4,
-               "Polierrad": 4}  # Polierrad aus Getriebe-Tooltip (Borg mmKJI_LIy1E 18:37) abgeleitet
+               "Polierrad": 6}  # Polierrad direkt abgelesen: "Braucht 84 Belastung" bei 14 U/min (Steam-Screenshot 3847967974)
+# Jede Maschine zählt mit IHRER Drehzahl (nach Zahnrädern); Übersetzungen skalieren die Last nicht.
+
+
+def tempo_handbetrieb_plus_welle(rpm):
+    """Polierrad-Tooltip: "Alle 16 U/min bringen ×1 Tempo", 14 U/min -> ×1.88: Grundtempo 1 (von Hand) + rpm/16."""
+    return 1 + min(rpm, 32) / 16
 MIN_RPM = {"Presse": 8, "Blasebalg": 4}  # darunter steht die Maschine
 MAX_NUTZ_RPM = 32                        # mehr bringt nichts
 
@@ -75,11 +81,15 @@ if __name__ == "__main__":
           f"oder {bedarf / 360:.1f} mit je 2 Shabti (Limit 16 je Gebäude)")
     # Getriebe-Tooltip (Grand, Schicht 1): "machines need 552 stress, the line makes 460 ·
     # On this line: Treadwheel +460, Treadwheel, Printing Press -414 and 1 more (Polishing Wheel)".
-    # Gleiche Welle = gleiche rpm -> Presse 414 / 12 = 34,5 rpm; Rest 138 / 34,5 = 4 je rpm.
-    rpm_welle = 414 / LAST_JE_RPM["Presse"]
-    _, _, bedarf, _ = leitung([], ["Presse", "Polierrad"], rpm_welle)
-    alles.append(pruefe("Presse + Polierrad auf einer Welle, Bedarf", bedarf, 552))
-    ist, kap, _, _ = leitung([], ["Presse", "Polierrad"], rpm_welle)
-    print(f"     bei 460 Kapazität liefe die Welle mit {rpm_welle * 460 / 552:.1f} statt {rpm_welle:.1f} rpm "
-          f"(das Spiel meldet trotzdem 'stopped': Mindest-rpm oder Aus bei Überlast)")
+    # Presse 414 / 12 = 34,5 rpm; Rest 138 = Polierrad 6/rpm bei 23 rpm, d. h. hinter Zahnrädern ×1,5
+    # (34,5 / 1,5 = 23). Früher als "4 je rpm bei gleicher Drehzahl" gedeutet – der direkte Tooltip widerlegt das.
+    rpm_presse = 414 / LAST_JE_RPM["Presse"]
+    bedarf = LAST_JE_RPM["Presse"] * rpm_presse + LAST_JE_RPM["Polierrad"] * rpm_presse / 1.5
+    alles.append(pruefe("Presse 34,5 rpm + Polierrad 23 rpm (Zahnräder ×1,5), Bedarf", bedarf, 552))
+    print(f"     bei 460 Kapazität: {460 / 552 * 100:.0f} % (das Spiel meldet 'stopped': Mindest-rpm oder Aus bei Überlast)")
+    # Polierrad-Tooltip (DE): "Welle 14 U/min -> ×1.88 Tempo · Durch Zahnräder ×1.75: 8 -> 14 U/min ·
+    # Alle 16 U/min bringen ×1 Tempo · Braucht 84 Belastung · Leitung nutzt 224 von 512"
+    alles.append(pruefe("Polierrad 8 rpm × Zahnräder 1,75", 8 * 1.75, 14))
+    alles.append(pruefe("Polierrad-Last bei 14 rpm", LAST_JE_RPM["Polierrad"] * 14, 84))
+    alles.append(pruefe("Polierrad-Tempo bei 14 rpm", tempo_handbetrieb_plus_welle(14), 1.88, tol=0.005))
     print("ALLES OK" if all(alles) else "ABWEICHUNG – Modell prüfen")

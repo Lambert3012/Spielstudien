@@ -43,14 +43,17 @@
 | Händler | am Kai | Kopf „THE NILE TRADER · Auntie Meritamun · leaves in 6:10“, 3–5 Karten, Status „DELIVERING… 0/300 glazed · ACCEPTED by X“, Erklärsatz in einer Zeile |
 | Sortierer | F | 3 Ausgänge, je eine Regel |
 | Architect's Table | E | Live-Wertung Zeile für Zeile + Abstand zu jedem Faktor |
-| TAB | Tab | Spieler, Rollen (Gast/Mitglied), befördern |
+| TAB „Arbeitskollegen“ | Tab halten | Kopf „Arbeitskollegen · 6 Arbeiter · 29.083/105.995 Ziegel“; Tabelle je Spieler mit Farbstreifen + Lautsprecher-Symbol (stummschalten): **Spieler · Titel · verdient · Ziegel · Lehm (kg) · Formen · Stapel · Tempo** (z. B. „1,25M · 7.296 · 1.842 kg · 82 · 75 · 26,4 m/s“). Titel sind Live-Awards („Ziegelmaschine“, „Lehmflüsterer“, „Formenmeister“). Fuß: „[Tab] halten · Maus zeigen: Spieler stummschalten“; dazu Rollen/befördern (Steam-Screenshot 3851721797) |
+| Shabti-Profil (gekauft) | F an Figur | wie oben, zusätzlich: „Ton-Shabti · **#13**“ + Kaufzeile „‹Spieler› hat 2.550 bezahlt“, Abschnitt JETZT („arbeitet am Nil-Schlammrad · 66 %“), je Wert „0/237 XP · trainiert an der Hantelbank“ bzw. „wird mit der Arbeit besser“, Merkmal mit Wirkung („Vergesslich – hält alle paar Minuten an (‚Wo war ich?‘); Maschinen −8 %“), AM BESTEN IN (Tragen 78 % · Lehm 78 % · Bauen 78 %), **Zeile STIMME mit rotem Aufnahmeknopf** (eigene Sprachzeile je Shabti), Fuß „Name anklicken zum Umbenennen · [F]/[Esc]“ (3852745431) |
+| Shabti-Markt (Theke) | anschauen | drei Figuren auf Sockeln, darüber **groß** Name, „MATERIAL · Preis“ in Materialfarbe, Merkmale +grün/−rot; Tooltip „[LMB] Buy ‹Name› · Fayence · 1.415 / [F] Profil“, Restzeit bis Neuwurf am Rand (3853166205) |
+| Gebäude-Upgrade mit Crew | F | unter den Achsenkarten eine Crew-Leiste „Crew 1/2 · Leerlauf +77 % · 1“ mit Shabti-Karte und Bonus „+77 %“ (3852745458) |
 | Gieß-Fenster (Herd) | nach BRAUEN | Rezeptname groß („TAVŞAN KANI“), Untertitel als Auftrag („Geheimnisbrühe – bis zur Linie gießen, in der Farbe des Gläschens“), links/rechts die zwei Kannen mit [LMB]/[RMB], Mitte Glas mit gelber LINIE, rechts Farbprobe „DIESE FARBE“, darunter „Farbe x % · Füllung y %“, Knopf FERTIG / [SPACE] |
 | Herd-Tooltip beim Brauen | anvisieren | „Brewing … 6 % · Perfect! (98 %) · Hitze 82 %“ + Aktionen (E brauen, E halten aufheben, Maus „Ins Feuer pusten“) |
 | Teetablett | anvisieren | „4 glasses of …“, Qualitätswort, Wirkung, Zustand „Dein Bauch ist voll“, „Drink a … (4 übrig)“ |
 | Hantelbank/Laufband | E | Timing-Balken mit Goldzone, „PERFECT! +12“, „COMBO ×11“, „×4 XP“, Tastenzeile |
 | Schlusskarte | nach dem Schlussstein | „THE PYRAMID OF ‹Name›“, PRESTIGE groß, Zeilen je Faktor („Masonry +234,000“), Untertitel mit Witz („every one honest plain stone“), [Space] schneller |
 | Weltkarte | nach dem Finale | drehbarer Globus mit allen Spieler-Pyramiden, „Klick irgendein Land an, um ‹Name› zu platzieren“, Zoom, Platz weltweit |
-| Hauptmenü | Start | Wüste unscharf im Hintergrund, Karten „Neue Pyramide · Leerer Bauplatz“, Weiterspielen-Slots, CAPSTONE-Knopf (DLC) |
+| Hauptmenü | Start | Wüste unscharf im Hintergrund, Karten „Neue Pyramide · Leerer Bauplatz“, Weiterspielen-Slots, CAPSTONE-Knopf (DLC); Knopfspalte links unten: STEAM-SPIEL HOSTEN · SPIEL SUCHEN · EINZELSPIELER · WELTGLOBUS · EINSTELLUNGEN | BEENDEN; rechts oben ausklappbare **PATCHNOTES**-Karte (Version + Datum + Spiegelstriche), darunter „IDEEN ODER FEEDBACK? Komm auf unseren Discord“; rechts unten **Spielstand-Karussell** ◀ ▶ „1/2“: Name, Status-Plakette „Abgereist“, „22h 5m gespielt · zuletzt 7 Dec 2026“, Prestige + Rangname, Team, „Weltweit Platz 8.034 · 56.426. schnellste Zeit“, Ort („bei Ushuaia, Argentinien“), Knopf AUF DEM GLOBUS ANSEHEN. Fertige Welten sind **schreibgeschützt**: „Diese Crew hat die Erde verlassen – ihre Pyramide kann nur angesehen werden.“ Hintergrund = die gewählte Pyramide unscharf (Steam-Screenshot 3852525399, v0.44.0) |
 
 ## Hinweis-System (wer sagt dem Spieler was, wann)
 

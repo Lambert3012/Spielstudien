@@ -12,9 +12,9 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
-| B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 94 % |
+| B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
 | C Produktion und Fabrik | 10 | 9 | 1 | 0 | 95 % |
-| D Shabti (Arbeiter) | 9 | 4 | 5 | 0 | 72 % |
+| D Shabti (Arbeiter) | 9 | 5 | 4 | 0 | 78 % |
 | E Spielerfigur | 6 | 4 | 2 | 0 | 83 % |
 | F Monumente, Küche, Ausrüstung | 5 | 5 | 0 | 0 | 100 % |
 | G Wertung, Ränge, Awards | 4 | 4 | 0 | 0 | 100 % |
@@ -24,7 +24,9 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | K Audio und Humor | 4 | 1 | 3 | 0 | 63 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **64** | **19** | **0** | **88,6 %** |
+| **Gesamt** | **83** | **66** | **17** | **0** | **89,8 %** |
+
+> Ab 09.12. zählt `tools/matrix_zaehlen.py` die Tabelle aus den Zeilen. B stand vorher irrtümlich auf 7/1, obwohl alle B-Punkte ✔ waren.
 
 (Gesamt = (✔ + ½·◐) / Punkte.)
 
@@ -61,7 +63,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Gold-Kette (Sieb, Wiege, Tiegel, Weißglut) | ✔ | 02 §4 |
 | Gravur: Qualität → Faktor, Presse, Shabti-Graveur | ✔ | ×0,5/0,9/1,6/3 bei schlampig/47/72/100; Presse Platte 3 = 95–100; Shabti 56–97 nach Geschick (notizen/transkripte-2026-12-08) |
 | Energie: Quellen, Lastmodell, Überlast | ✔ | 02 §5 |
-| Lastwerte **aller** Verbraucher | ◐ | Presse 12, Bagger 10, Wiege 6, Ofen 4, Blasebalg 4, **Polierrad 4** je rpm (aus Getriebe-Tooltip „needs 552 · Printing Press −414 and 1 more“, im Modell geprüft). Offen: Ziegelpresse, Zahnrad-Greifer. Widerspruch: Guide 0.44 sagt „Überlast = langsamer“, Grand-Frame zeigt „Overloaded … → stopped“ |
+| Lastwerte **aller** Verbraucher | ◐ | Presse 12, Bagger 10, Wiege 6, Ofen 4, Blasebalg 4, **Polierrad 6** je rpm (09.12. direkt abgelesen: „Braucht 84 Belastung“ bei 14 U/min, Steam-Screenshot 3847967974; die alte 4 aus dem Getriebe-Tooltip war falsch gedeutet – passt mit Polierrad hinter Zahnrädern ×1,5, im Modell geprüft). Offen: Ziegelpresse, Zahnrad-Greifer. Widerspruch: Guide 0.44 sagt „Überlast = langsamer“, Grand-Frame zeigt „Overloaded … → stopped“ |
 | Logistik (Bänder, Sortierer, Stapler, Fernlieferung) | ✔ | 02 §6 |
 | Crew-Plätze je Gebäude | ✔ | 46 Bauteile mit Plätzen (1–5); die übrigen 34 sind Bänder, Werkzeuge, Möbel und Upgrades ohne Arbeitsplatz. Kurbel 1, Wasserrad 2, Schreibtisch 1 am 08.12. nachgetragen |
 | Endfabrik-Rechnung | ✔ | 02 §4 |
@@ -74,8 +76,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Effizienzformel (60 % + 4 %/Level), Sitzplatz-Abfall | ✔ | ebd. |
 | Merkmale (24) | ✔ | alle mit Art und Wirkung; 6 ohne Gegenpaar sind wirklich Einzelmerkmale |
 | 7 Legenden | ◐ | Namen = echte historische Baumeister (Merer, Hemiunu, Imhotep …) als Designidee belegt; Spielwerte in keiner Quelle (Webrecherche 08.12. ergebnislos, SEO-Seiten widersprüchlich) |
-| Preisformel / Neuwürfeln | ◐ | Preis = Grundpreis × Material (Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold ≈4, aus Frames); Grundpreis wächst je Kauf (Fayence 620 → 1.200); Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90. Erster Ton-Shabti 350 (2 Läufe). Offen: Wachstumsrate je Kauf (wenn wie Gebäude ×1,18–1,25, wären 620 → 1.200 vier Käufe; nicht nachgezählt) |
-| XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 4/5/6 → 197/218/237 XP, Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
+| Preisformel / Neuwürfeln | ✔ | **Preis = 350 × 1,18^n × Material** (n = Zahl der schon gekauften Shabti; Ton 1 · Fayence 1,5 · Lapis 2,5 · Gold 4). Belege 09.12.: eine Theke mit Ton 945 / Fayence 1.415 / Gold 3.780 = n 6 (350·1,18⁶ = 945, ×1,5 = 1.417, ×4 = 3.779); gekaufter „Ton-Shabti #13“ für 2.550 = n 12 (2.551); ältere Werte Fayence 620 (n 1) und 1.200 (n 5) passen ebenso (Steam-Screenshots 3853166205, 3852745431). Auto-Neuwurf alle ~4 min, Neuwurf von Hand 60 → 90 |
+| XP- und Level-Kurve der Shabti | ◐ | Profilfenster: je Wert eigener XP-Balken, Stufe 3/4/5/6 → 174/197/218/237 XP (Stufe 3 neu am 09.12., Fit sagt 173 voraus), Fit `104,7 · L^0,456`; Stärke/Tempo trainieren an Hantel/Laufband, Ausdauer/Geschick durch Arbeit. Hohe Stufen (bis 20) ungeprüft |
 | Rationen (Essen) – Verbrauch, Folgen | ◐ | laufende Münzkosten je Shabti („-1 Ration“-Text), Merkmale ½/×2; die Höhe zeigt das Spiel selbst nicht an (Forum fordert Anzeige) |
 | Peitsche: Wirkung, Streik, Pflege | ◐ | +50 % für Sekunden, Überdosis → Protest/Streik, trifft auch Mitspieler, muss ständig wiederholt werden; Dauer und Schwelle in Zahlen offen |
 | Fehlerzustände („?!“), Arbeitsposten-Radius | ✔ | 06 §6, 02 §8 |
@@ -83,8 +85,8 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 ## E Spielerfigur
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
-| Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo „Top speed 9 m/s“ (L14), 9,2 m/s (L17, _IeH21HMqcY 0:24:33) → flache Kurve, wenige Zehntel je Stufe; Ausdauer/Geschick über Ausrüstung (02 §7) |
-| Level-/XP-Kurve (bis 100) | ◐ | XP je Stufe ≈ 100 · L^0,59 aus 2 Punkten (L1 100, L13 457); Summe bis L100 ≈ 95.000 passt zu gemessenen 13.000–50.000 XP je Laufband-Lauf mit ×50 und L97–100 in einer Sitzung. Dritter direkter Punkt fehlt |
+| Werte und Wirkung (Stärke, Tempo …) | ✔ | Tragekurve Steine ≈ 3 · L^0,67 aus 7 Messpunkten (±1); Tempo „Top speed 9 m/s“ (L14), 9,2 m/s (L17, _IeH21HMqcY 0:24:33), **11,0 m/s (L131**, Banner „SPEED UP! Level 131 · top speed 11.0 m/s“, Steam-Screenshot 3850216801) → stark abnehmender Zuwachs (L14→17: 0,07/Stufe, L17→131: 0,016/Stufe); Ausdauer/Geschick über Ausrüstung (02 §7) |
+| Level-/XP-Kurve (über 100 hinaus) | ◐ | Drei direkte Punkte: L1 100, L13 457, **L131 688** („Speed Lv 131 · 264 / 688 XP“, ein Laufband-Lauf „+10,160 XP“, Steam-Screenshot 3850216801). **Kein** einzelnes Potenzgesetz: 100 · L^0,59 sagt für L131 ≈ 1.775 voraus. Die Kurve flacht also stark ab. Passend wäre ein Deckel, denn 100 · L^0,59 erreicht 688 bei L≈26, ab da konstant (ungeprüft). Stufen gehen deutlich über 100 hinaus (je Wert eigene Stufe). Offen: ein Punkt zwischen L20 und L60, der den Knick zeigt |
 | Training-Minispiele | ✔ | 06 §1 |
 | Hitze: Stufen, Folgen, Gegenmittel | ◐ | startet erst ab 250 gesetzten Steinen (Forum); Sterne über dem Kopf (verschwinden im Stand) → **Herzschlag hörbar** (2 Streamer unabhängig, 1JZmwPrQKkg 0:21:51, dZIiRhCwfOQ 2:04:02) → Fata Morgana mit mehreren Motiven (Kamel, Goldhaufen VYJcqSnMb9o 0:25:19, Konkurrenz-Pyramide E2oV5dU2-os 1:08:44) → Hitzschlag „Too much sun“ ohne Verlust; Segen „Ausgeruht“ −20 % für 1:30, Oven Mitts −40 %; Aufheizrate in Zahlen offen |
 | Ausrüstung: vollständige Liste | ✔ | Kleiderschrank (300 Münzen, ab 150 Steinen), Reiter u. a. HEAD und CAPSTONE. 4 Schuhe (Reed Runners Gehen +5 %, Papyrus High-Tops Springen +10 %, Camel-Cushion Trainers Last −30 %, selten Golden Sole Kicks), 4 Handschuhe (Linen Wraps 2/Klick = Ziel + nächste freie Zelle, Oven Mitts 2/Klick + Hitze −40 %, Leather Mitts 3/Klick, selten Gilded Gauntlets 4/Klick); alle nur beim Händler; Wirkungen in 4 Transkripten bestätigt. Hüte nur kosmetisch (6 DLC-Hüte, Shabti-Hüte per Profil) |
@@ -133,7 +135,7 @@ Erste Messung: **70,5 %**. Danach kamen hinzu: Review-Auswertung (`08-spielersti
 | Formsprache, Material, Licht | ✔ | 03 Material und Licht; **kein Tag-Nacht-Zyklus** gemessen (7.381 Vorschaubilder aus 3 kompletten Läufen: keine dunklen Bilder, keine Periodizität; 09.12.) |
 | Welt-Layout (Karte: Nil, Basar, Bauplatz) | ✔ | Karte aus Endkamera (Titan100 8:05:52, Fabrik abgeräumt) + 4 Spielframes gezeichnet (03 Welt-Layout); keine Minimap im Spiel |
 | HUD-Layout | ✔ | 04 |
-| Alle Fenster/Menüs | ◐ | 19 Fenster mit Aufbau (04 Tabelle), neu: Gieß-Fenster, Herd-Tooltip, Tablett, Schlusskarte, Weltkarte, Hauptmenü; ungesehen: Einstellungs-/Pausemenü, Schreibtisch-Gravurfenster im Detail |
+| Alle Fenster/Menüs | ◐ | 19 Fenster mit Aufbau (04 Tabelle), neu: Gieß-Fenster, Herd-Tooltip, Tablett, Schlusskarte, Weltkarte, Hauptmenü; 09.12. aus Steam-Screenshots dazu: TAB-Tafel „Arbeitskollegen“ mit 8 Spalten, Shabti-Profil gekauft (Stimme aufnehmen, JETZT-Zeile), Theke mit Kauf-Tooltip, Upgrade mit Crew-Leiste, Hauptmenü vollständig (6 Knöpfe, Patchnotes, Discord, Spielstand-Karussell, schreibgeschützte fertige Welten), Gipfel-Karte, Aufräum-Karte; ungesehen: Einstellungs-/Pausemenü (nur „unstuck“ bekannt), Schreibtisch-Gravurfenster im Detail |
 | Texte/Tonfall | ✔ | 04 |
 | Animationen (Shabti, Steine, Kamera am Ende) | ◐ | beschrieben, nicht vermessen |
 
