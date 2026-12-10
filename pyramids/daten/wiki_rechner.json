@@ -1,0 +1,3685 @@
+{
+ "_hinweis": "Roh-Datenblock 'calc-data' aus https://howtheybuilt.wiki/calculator/ (Fan-Seite, 'Game data v0.44.0'), abgerufen 10.12.2026. Kurzschlüssel: b=Bauteile (u Preis, g Faktor, m Limit, ul frei ab, fl Flags), u=Gebäude-Upgrades (v Werte, c Stufenpreise), t=Team-, p=persönliche Upgrades, py.c/py.g=Classic/Grand (ms Meilensteine, bv Münzen je Stein je Schicht, lt Höhenbanner), py.pr=Prestige-Regeln (kp Steinpunkte, tt Zeitstufen, rk Ränge, cref/cexp Crew-Skalierung, aw Awards, wf Platzierungen). Auswertung: pyramids/notizen/wiki-abgleich-2026-12-10.md.",
+ "tabs": [
+  {
+   "s": "clay-and-molds",
+   "n": "Clay & Molds",
+   "c": "#9e5c40"
+  },
+  {
+   "s": "hauling",
+   "n": "Hauling",
+   "c": "#b28745"
+  },
+  {
+   "s": "belts",
+   "n": "Belts",
+   "c": "#73874f"
+  },
+  {
+   "s": "power",
+   "n": "Power",
+   "c": "#458080"
+  },
+  {
+   "s": "refining",
+   "n": "Refining",
+   "c": "#405c94"
+  },
+  {
+   "s": "gold",
+   "n": "Gold",
+   "c": "#c29942"
+  },
+  {
+   "s": "pyramid",
+   "n": "Pyramid",
+   "c": "#a88f66"
+  },
+  {
+   "s": "monuments",
+   "n": "Monuments",
+   "c": "#8c4d4d"
+  },
+  {
+   "s": "rest-and-gym",
+   "n": "Rest & Gym",
+   "c": "#5c7a8c"
+  },
+  {
+   "s": "fun-and-chaos",
+   "n": "Fun & Chaos",
+   "c": "#806142"
+  }
+ ],
+ "b": [
+  {
+   "s": "brick-press",
+   "n": "Brick Press",
+   "r": "/buildables/brick-press/",
+   "i": "/media/icons/1934.webp",
+   "t": 0,
+   "u": 3000,
+   "g": 1.3,
+   "m": 16,
+   "ul": 0,
+   "sh": "Squeezes clay straight into bricks. No molds, no wait.",
+   "a": 1,
+   "gr": 0,
+   "tr": 1,
+   "fl": [
+    "Nile trader blueprint"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "mold",
+   "n": "Clay Mold",
+   "r": "/buildables/mold/",
+   "i": "/media/icons/2138.webp",
+   "t": 0,
+   "u": 12,
+   "g": 1.05,
+   "m": 250,
+   "ul": 0,
+   "sh": "Pour in clay, wait a bit, out pops a brick.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "standing-fan",
+   "n": "Standing Fan",
+   "r": "/buildables/standing-fan/",
+   "i": "/media/icons/1963.webp",
+   "t": 0,
+   "u": 40,
+   "g": 1.1,
+   "m": 60,
+   "ul": 0,
+   "sh": "Blows on molds in front so they dry twice as fast.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "sun-obelisk",
+   "n": "Sun Obelisk",
+   "r": "/buildables/sun-obelisk/",
+   "i": "/media/icons/1970.webp",
+   "t": 0,
+   "u": 1200,
+   "g": 1.35,
+   "m": 16,
+   "ul": 0,
+   "sh": "Drinks in Ra's heat: molds within 7 m dry faster.",
+   "a": 1,
+   "gr": 0,
+   "tr": 1,
+   "fl": [
+    "Nile trader blueprint"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "mold-rack",
+   "n": "Mold Rack ×4",
+   "r": "/buildables/mold-rack/",
+   "i": "/media/icons/2042.webp",
+   "t": 0,
+   "u": 60,
+   "g": 1.08,
+   "m": 120,
+   "ul": 60,
+   "sh": "Four molds on one frame: four bricks per fill.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "clay-hopper",
+   "n": "Clay Hopper",
+   "r": "/buildables/clay-hopper/",
+   "i": "/media/icons/2027.webp",
+   "t": 0,
+   "u": 150,
+   "g": 1.25,
+   "m": 30,
+   "ul": 400,
+   "sh": "Swallows 20 kg of clay and lobs it into nearby molds.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "mud-pile",
+   "n": "Mud Pile",
+   "r": "/buildables/mud-pile/",
+   "i": "/media/icons/1974.webp",
+   "t": 0,
+   "u": 100,
+   "g": 1.2,
+   "m": 30,
+   "ul": 400,
+   "sh": "Stores 40 kg of clay; belts fill it and carry it off.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "kiln",
+   "n": "Kiln",
+   "r": "/buildables/kiln/",
+   "i": "/media/icons/1895.webp",
+   "t": 0,
+   "u": 1200,
+   "g": 1.35,
+   "m": 20,
+   "ul": 800,
+   "sh": "A cosy oven: molds within 2.4 m of it dry 4× as fast.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "mud-wheel",
+   "n": "Nile Mud Wheel",
+   "r": "/buildables/mud-wheel/",
+   "i": "/media/icons/2012.webp",
+   "t": 0,
+   "u": 500,
+   "g": 1.25,
+   "m": 16,
+   "ul": 1500,
+   "sh": "Scoops pit mud by itself and lobs it into molds.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "pot-bellows",
+   "n": "Pot Bellows",
+   "r": "/buildables/pot-bellows/",
+   "i": "/media/icons/1933.webp",
+   "t": 0,
+   "u": 900,
+   "g": 1.25,
+   "m": 16,
+   "ul": 3600,
+   "sh": "Needs a turning shaft: molds in its cone dry faster.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "clay-dredge",
+   "n": "Clay Dredge",
+   "r": "/buildables/clay-dredge/",
+   "i": "/media/icons/2125.webp",
+   "t": 0,
+   "u": 3000,
+   "g": 1.5,
+   "m": 16,
+   "ul": 6000,
+   "sh": "Mud wheel's big brother: drive it, feed a factory.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "travelator",
+   "n": "Royal Travelator",
+   "r": "/buildables/travelator/",
+   "i": "/media/icons/2085.webp",
+   "t": 1,
+   "u": 20,
+   "g": 1.05,
+   "m": 40,
+   "ul": 100,
+   "sh": "A moving walkway: step on and zoom along its arrow.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "brick-crate",
+   "n": "Brick Crate",
+   "r": "/buildables/brick-crate/",
+   "i": "/media/icons/1924.webp",
+   "t": 1,
+   "u": 40,
+   "g": 1.1,
+   "m": 60,
+   "ul": 150,
+   "sh": "Stores 40 bricks; ready molds beside it drop theirs in.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "trolley",
+   "n": "Royal Trolley",
+   "r": "/buildables/trolley/",
+   "i": "/media/icons/1944.webp",
+   "t": 1,
+   "u": 60,
+   "g": 1.3,
+   "m": 16,
+   "ul": 250,
+   "sh": "Push 30 bricks around in style. Supermarket tech.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "brick-loader",
+   "n": "Brick Loader",
+   "r": "/buildables/brick-loader/",
+   "i": "/media/icons/1877.webp",
+   "t": 1,
+   "u": 120,
+   "g": 1.2,
+   "m": 30,
+   "ul": 350,
+   "sh": "Retired: belts pull the bricks of ready molds and crates by themselves now. A Brick Loader from an old save is refunded in full and its basket is dropped where it stood.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Retired",
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "shabti-shrine",
+   "n": "Work Post",
+   "r": "/buildables/shabti-shrine/",
+   "i": "/media/icons/1999.webp",
+   "t": 1,
+   "u": 250,
+   "g": 1.2,
+   "m": 16,
+   "ul": 400,
+   "sh": "Give your Shabti a job: haul, mud or build — even up on the pyramid by a crate.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "storehouse",
+   "n": "Storehouse",
+   "r": "/buildables/storehouse/",
+   "i": "/media/icons/1988.webp",
+   "t": 1,
+   "u": 300,
+   "g": 1.4,
+   "m": 16,
+   "ul": 500,
+   "sh": "A granary for 400 bricks that belts fill and empty.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "nile-quay",
+   "n": "Nile Quay",
+   "r": "/buildables/nile-quay/",
+   "i": "/media/icons/1943.webp",
+   "t": 1,
+   "u": 1500,
+   "g": 1,
+   "m": 1,
+   "ul": 2000,
+   "sh": "A dock where the trader's boat calls with rare goods.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "geared-hand",
+   "n": "Geared Hand",
+   "r": "/buildables/geared-hand/",
+   "i": "/media/icons/2021.webp",
+   "t": 1,
+   "u": 1800,
+   "g": 1.3,
+   "m": 16,
+   "ul": 3200,
+   "sh": "A powered claw that plucks bricks out of the molds in front of it.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "belt-ramp",
+   "n": "Belt Ramp",
+   "r": "/buildables/belt-ramp/",
+   "i": "/media/icons/1954.webp",
+   "t": 2,
+   "u": 15,
+   "g": 1,
+   "m": 0,
+   "ul": 350,
+   "sh": "Carries a belt up or down one pyramid step.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Belt piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "conveyor",
+   "n": "Conveyor Belt",
+   "r": "/buildables/conveyor/",
+   "i": "/media/icons/2165.webp",
+   "t": 2,
+   "u": 6,
+   "g": 1,
+   "m": 400,
+   "ul": 350,
+   "sh": "2 m of belt. Put molds on it and they ride to the end. Belts placed end to end join up and can turn corners.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "conveyor-spool",
+   "n": "Conveyor Spool ×10",
+   "r": "/buildables/conveyor-spool/",
+   "i": "/media/icons/2160.webp",
+   "t": 2,
+   "u": 50,
+   "g": 1,
+   "m": 400,
+   "ul": 350,
+   "sh": "A reel of 10 conveyor belts: hold it and click to lay belt after belt in a row — no walking back to the Bazaar. Q puts the reel down.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "reed-belt",
+   "n": "Reed Belt",
+   "r": "/buildables/reed-belt/",
+   "i": "/media/icons/2035.webp",
+   "t": 2,
+   "u": 3,
+   "g": 1,
+   "m": 0,
+   "ul": 350,
+   "sh": "Drag a line; bricks, clay and molds ride along it.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "belt-merger",
+   "n": "Merger",
+   "r": "/buildables/belt-merger/",
+   "i": "/media/icons/2117.webp",
+   "t": 2,
+   "u": 40,
+   "g": 1,
+   "m": 0,
+   "ul": 600,
+   "sh": "Joins up to three belts into one, taking turns.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Belt piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "belt-splitter",
+   "n": "Splitter",
+   "r": "/buildables/belt-splitter/",
+   "i": "/media/icons/2079.webp",
+   "t": 2,
+   "u": 40,
+   "g": 1,
+   "m": 0,
+   "ul": 600,
+   "sh": "Deals a belt's items out front, left and right.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Belt piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "belt-sorter",
+   "n": "Sorter",
+   "r": "/buildables/belt-sorter/",
+   "i": "/media/icons/2152.webp",
+   "t": 2,
+   "u": 90,
+   "g": 1,
+   "m": 0,
+   "ul": 1200,
+   "sh": "Sends each kind to the exit you choose.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Belt piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "belt-stacker",
+   "n": "Stacker",
+   "r": "/buildables/belt-stacker/",
+   "i": "/media/icons/2141.webp",
+   "t": 2,
+   "u": 90,
+   "g": 1,
+   "m": 0,
+   "ul": 1200,
+   "sh": "Gathers what arrives into full piles, then sends them on.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Belt piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "power-gearbox",
+   "n": "Gearbox",
+   "r": "/buildables/power-gearbox/",
+   "i": "/media/icons/1938.webp",
+   "t": 3,
+   "u": 30,
+   "g": 1,
+   "m": 0,
+   "ul": 2500,
+   "sh": "Turns a shaft round a corner, or branches it.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Power piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "hand-crank",
+   "n": "Hand Crank",
+   "r": "/buildables/hand-crank/",
+   "i": "/media/icons/2108.webp",
+   "t": 3,
+   "u": 120,
+   "g": 1.05,
+   "m": 16,
+   "ul": 2500,
+   "sh": "Crank it: turns a shaft at 8 rpm, 64 stress.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "power-shaft",
+   "n": "Shaft",
+   "r": "/buildables/power-shaft/",
+   "i": "/media/icons/2076.webp",
+   "t": 3,
+   "u": 4,
+   "g": 1,
+   "m": 0,
+   "ul": 2500,
+   "sh": "Lay it from a crank or wheel to a machine's black box.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "treadwheel",
+   "n": "Treadwheel",
+   "r": "/buildables/treadwheel/",
+   "i": "/media/icons/2031.webp",
+   "t": 3,
+   "u": 700,
+   "g": 1.1,
+   "m": 16,
+   "ul": 2800,
+   "sh": "Run in it: turns a shaft 6–28 rpm, up to 560 stress.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "power-riser",
+   "n": "Shaft Riser",
+   "r": "/buildables/power-riser/",
+   "i": "/media/icons/2057.webp",
+   "t": 3,
+   "u": 40,
+   "g": 1,
+   "m": 0,
+   "ul": 3000,
+   "sh": "Carries shaft power up to the pyramid's steps.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Power piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "power-cogs",
+   "n": "Speed Cogs",
+   "r": "/buildables/power-cogs/",
+   "i": "/media/icons/1936.webp",
+   "t": 3,
+   "u": 80,
+   "g": 1,
+   "m": 0,
+   "ul": 3200,
+   "sh": "×2 speed, ÷2 strength; [F] slides the ratio (×8 upgraded).",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Power piece"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "water-wheel",
+   "n": "Nile Water Wheel",
+   "r": "/buildables/water-wheel/",
+   "i": "/media/icons/1972.webp",
+   "t": 3,
+   "u": 1600,
+   "g": 1.1,
+   "m": 16,
+   "ul": 3500,
+   "sh": "On the river bank: turns a shaft at 8 rpm, 256 stress.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "polishing-stone",
+   "n": "Polishing Stone",
+   "r": "/buildables/polishing-stone/",
+   "i": "/media/icons/2036.webp",
+   "t": 4,
+   "u": 80,
+   "g": 1.2,
+   "m": 20,
+   "ul": 300,
+   "sh": "Tap [E], scrub mud bricks shiny with the mouse: worth ×2 placed.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "polishing-wheel",
+   "n": "Polishing Wheel",
+   "r": "/buildables/polishing-wheel/",
+   "i": "/media/icons/1998.webp",
+   "t": 4,
+   "u": 900,
+   "g": 1.35,
+   "m": 16,
+   "ul": 1500,
+   "sh": "Polishes mud bricks by itself while Shabti push.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "scribes-bench",
+   "n": "Scribe's Bench",
+   "r": "/buildables/scribes-bench/",
+   "i": "/media/icons/1957.webp",
+   "t": 4,
+   "u": 900,
+   "g": 1.35,
+   "m": 16,
+   "ul": 1500,
+   "sh": "Carve bricks by hand (or a slow Shabti): ×3 for a master.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "glaze-kiln",
+   "n": "Glaze Kiln",
+   "r": "/buildables/glaze-kiln/",
+   "i": "/media/icons/1940.webp",
+   "t": 4,
+   "u": 2000,
+   "g": 1.4,
+   "m": 16,
+   "ul": 2601,
+   "sh": "Fires polished bricks into turquoise glaze: ×5.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "printing-press",
+   "n": "Printing Press",
+   "r": "/buildables/printing-press/",
+   "i": "/media/icons/1964.webp",
+   "t": 4,
+   "u": 4000,
+   "g": 1.35,
+   "m": 16,
+   "ul": 6000,
+   "sh": "A powered press that stamps fine carvings fast.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "gold-coffer",
+   "n": "Gold Coffer",
+   "r": "/buildables/gold-coffer/",
+   "i": "/media/icons/2048.webp",
+   "t": 5,
+   "u": 150,
+   "g": 1.2,
+   "m": 20,
+   "ul": 5002,
+   "sh": "A sturdy chest that keeps gold chips safe.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "gold-crucible",
+   "n": "Goldsmith's Crucible",
+   "r": "/buildables/gold-crucible/",
+   "i": "/media/icons/2128.webp",
+   "t": 5,
+   "u": 1500,
+   "g": 1.4,
+   "m": 16,
+   "ul": 5002,
+   "sh": "Gilds bricks with molten gold: worth ×30 placed.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "sifting-tray",
+   "n": "Sifting Tray",
+   "r": "/buildables/sifting-tray/",
+   "i": "/media/icons/1929.webp",
+   "t": 5,
+   "u": 250,
+   "g": 1.25,
+   "m": 16,
+   "ul": 5002,
+   "sh": "Rock clay in time with the water to pan for gold.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "gold-cradle",
+   "n": "Rocker Cradle",
+   "r": "/buildables/gold-cradle/",
+   "i": "/media/icons/2156.webp",
+   "t": 5,
+   "u": 2500,
+   "g": 1.4,
+   "m": 16,
+   "ul": 9236,
+   "sh": "Sifts clay for gold hands-free while Shabti rock it.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "architects-table",
+   "n": "Architect's Table",
+   "r": "/buildables/architects-table/",
+   "i": "/media/icons/1923.webp",
+   "t": 6,
+   "u": 400,
+   "g": 1.25,
+   "m": 4,
+   "ul": 0,
+   "sh": "Study your pyramid's prestige score and plan for the best combos.",
+   "a": 1,
+   "gr": 1,
+   "tr": 0,
+   "fl": [
+    "Grand Pyramid only"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "stone-ramp",
+   "n": "Stone Ramp",
+   "r": "/buildables/stone-ramp/",
+   "i": "/media/icons/1990.webp",
+   "t": 6,
+   "u": 25,
+   "g": 1.02,
+   "m": 300,
+   "ul": 150,
+   "sh": "A sloped path up one step. Trolleys welcome.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "masons-chisel",
+   "n": "Mason's Chisel",
+   "r": "/buildables/masons-chisel/",
+   "i": "/media/icons/2139.webp",
+   "t": 6,
+   "u": 150,
+   "g": 1.25,
+   "m": 16,
+   "ul": 300,
+   "sh": "Knock a brick back out, for free. The brick is lost.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "scaffold-platform",
+   "n": "Scaffold Platform",
+   "r": "/buildables/scaffold-platform/",
+   "i": "/media/icons/2009.webp",
+   "t": 6,
+   "u": 40,
+   "g": 1.08,
+   "m": 60,
+   "ul": 600,
+   "sh": "A timber deck on a pyramid step to build on.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "scaffold-platform-wide",
+   "n": "Wide Scaffold Platform",
+   "r": "/buildables/scaffold-platform-wide/",
+   "i": "/media/icons/1914.webp",
+   "t": 6,
+   "u": 70,
+   "g": 1.08,
+   "m": 60,
+   "ul": 600,
+   "sh": "A double-width step deck for bigger buildings.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "sledge-lift",
+   "n": "Sledge Lift",
+   "r": "/buildables/sledge-lift/",
+   "i": "/media/icons/1945.webp",
+   "t": 6,
+   "u": 200,
+   "g": 1.15,
+   "m": 16,
+   "ul": 800,
+   "sh": "A cage that hoists you and a building up a face.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "monument-obelisk",
+   "n": "Obelisk of Ra",
+   "r": "/buildables/monument-obelisk/",
+   "i": "/media/icons/2005.webp",
+   "t": 7,
+   "u": 300,
+   "g": 1,
+   "m": 1,
+   "ul": 500,
+   "sh": "Fill it with bricks: molds dry faster forever.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 1,
+   "bl": "Blessing of Ra"
+  },
+  {
+   "s": "monument-anubis",
+   "n": "Statue of Anubis",
+   "r": "/buildables/monument-anubis/",
+   "i": "/media/icons/1922.webp",
+   "t": 7,
+   "u": 800,
+   "g": 1,
+   "m": 1,
+   "ul": 1500,
+   "sh": "Fill it with bricks: the team walks and climbs faster.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 1,
+   "bl": "Swiftness of Anubis"
+  },
+  {
+   "s": "monument-temple",
+   "n": "Temple of Ptah",
+   "r": "/buildables/monument-temple/",
+   "i": "/media/icons/2078.webp",
+   "t": 7,
+   "u": 1500,
+   "g": 1,
+   "m": 1,
+   "ul": 3000,
+   "sh": "Fill it with bricks: refining runs faster forever.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 1,
+   "bl": "Craft of Ptah"
+  },
+  {
+   "s": "monument-sphinx",
+   "n": "Great Sphinx",
+   "r": "/buildables/monument-sphinx/",
+   "i": "/media/icons/2039.webp",
+   "t": 7,
+   "u": 3000,
+   "g": 1,
+   "m": 1,
+   "ul": 6000,
+   "sh": "Fill it with bricks: pyramid bricks pay more coins.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 1,
+   "bl": "Favour of the Sphinx"
+  },
+  {
+   "s": "monument-colossus",
+   "n": "Colossus of Ramesses",
+   "r": "/buildables/monument-colossus/",
+   "i": "/media/icons/2112.webp",
+   "t": 7,
+   "u": 6000,
+   "g": 1,
+   "m": 1,
+   "ul": 10000,
+   "sh": "Fill it with bricks: everyone carries more bricks.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 1,
+   "bl": "Might of Ramesses"
+  },
+  {
+   "s": "pharaohs-treadmill",
+   "n": "Pharaoh's Treadmill",
+   "r": "/buildables/pharaohs-treadmill/",
+   "i": "/media/icons/2001.webp",
+   "t": 8,
+   "u": 300,
+   "g": 1.25,
+   "m": 16,
+   "ul": 0,
+   "sh": "Gold-plated running: 2.5× training XP for all.",
+   "a": 1,
+   "gr": 0,
+   "tr": 1,
+   "fl": [
+    "Nile trader blueprint"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "treadmill",
+   "n": "Treadmill",
+   "r": "/buildables/treadmill/",
+   "i": "/media/icons/1905.webp",
+   "t": 8,
+   "u": 60,
+   "g": 1.15,
+   "m": 16,
+   "ul": 0,
+   "sh": "Keep up with the speeding belt to train Speed: walk faster (no limit).",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "weight-bench",
+   "n": "Weight Bench",
+   "r": "/buildables/weight-bench/",
+   "i": "/media/icons/2073.webp",
+   "t": 8,
+   "u": 50,
+   "g": 1.15,
+   "m": 16,
+   "ul": 0,
+   "sh": "Lift in time with the needle to train Strength: carry more (no limit).",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "sun-awning",
+   "n": "Sun Awning",
+   "r": "/buildables/sun-awning/",
+   "i": "/media/icons/2038.webp",
+   "t": 8,
+   "u": 60,
+   "g": 1.3,
+   "m": 16,
+   "ul": 150,
+   "sh": "Shade on four poles: stand under it to cool off.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "lunch-hearth",
+   "n": "Lunch Hearth",
+   "r": "/buildables/lunch-hearth/",
+   "i": "/media/icons/2097.webp",
+   "t": 8,
+   "u": 150,
+   "g": 1.4,
+   "m": 6,
+   "ul": 250,
+   "sh": "Brew drinks, serve the crew. Every glass is a blessing.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "water-jar",
+   "n": "Water Jar",
+   "r": "/buildables/water-jar/",
+   "i": "/media/icons/2151.webp",
+   "t": 8,
+   "u": 90,
+   "g": 1.3,
+   "m": 16,
+   "ul": 250,
+   "sh": "Tap [E] for a cool sip: heat gone at once.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "wardrobe",
+   "n": "Wardrobe",
+   "r": "/buildables/wardrobe/",
+   "i": "/media/icons/2153.webp",
+   "t": 8,
+   "u": 150,
+   "g": 1.25,
+   "m": 16,
+   "ul": 300,
+   "sh": "Try on your shoes and gloves at a bronze mirror.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "reed-lounger",
+   "n": "Reed Lounger",
+   "r": "/buildables/reed-lounger/",
+   "i": "/media/icons/1967.webp",
+   "t": 8,
+   "u": 140,
+   "g": 1.3,
+   "m": 16,
+   "ul": 400,
+   "sh": "Lie down, watch the sky, cool off fast. Zzz.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "overseer-whip",
+   "n": "Overseer's Whip",
+   "r": "/buildables/overseer-whip/",
+   "i": "/media/icons/2113.webp",
+   "t": 9,
+   "u": 40,
+   "g": 1.25,
+   "m": 16,
+   "ul": 100,
+   "sh": "Crack it at a crew: +50 % work. Overdo it: they protest.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "conga-drum",
+   "n": "Conga Drum",
+   "r": "/buildables/conga-drum/",
+   "i": "/media/icons/1958.webp",
+   "t": 9,
+   "u": 60,
+   "g": 1.25,
+   "m": 6,
+   "ul": 200,
+   "sh": "Beat it and the Shabti conga behind you.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "bastet",
+   "n": "Bastet, the Temple Cat",
+   "r": "/buildables/bastet/",
+   "i": "/media/icons/1952.webp",
+   "t": 9,
+   "u": 150,
+   "g": 2,
+   "m": 3,
+   "ul": 250,
+   "sh": "Pet the cat; her purring dries nearby molds faster.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "meeting-gong",
+   "n": "Meeting Gong",
+   "r": "/buildables/meeting-gong/",
+   "i": "/media/icons/1919.webp",
+   "t": 9,
+   "u": 80,
+   "g": 1,
+   "m": 1,
+   "ul": 400,
+   "sh": "Tap E: EMERGENCY MEETING. One Shabti gets voted out.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Retired",
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "pharaohs-litter",
+   "n": "Pharaoh's Litter",
+   "r": "/buildables/pharaohs-litter/",
+   "i": "/media/icons/2098.webp",
+   "t": 9,
+   "u": 250,
+   "g": 1.5,
+   "m": 2,
+   "ul": 400,
+   "sh": "Four Shabti carry you; crack the flail to hurry them.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "pharaohs-horn",
+   "n": "Pharaoh's Horn",
+   "r": "/buildables/pharaohs-horn/",
+   "i": "/media/icons/2006.webp",
+   "t": 9,
+   "u": 350,
+   "g": 1,
+   "m": 1,
+   "ul": 500,
+   "sh": "One blow: the whole team dries and runs faster.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "palm-flinger",
+   "n": "Palm Flinger",
+   "r": "/buildables/palm-flinger/",
+   "i": "/media/icons/1921.webp",
+   "t": 9,
+   "u": 120,
+   "g": 1.2,
+   "m": 16,
+   "ul": 800,
+   "sh": "Hop in and get flung onto the pyramid, bricks and all.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "clay-catapult",
+   "n": "Clay Catapult",
+   "r": "/buildables/clay-catapult/",
+   "i": "/media/icons/2052.webp",
+   "t": 9,
+   "u": 700,
+   "g": 1.4,
+   "m": 16,
+   "ul": 1000,
+   "sh": "Splats clay into a bunch of empty molds at once, or into a sifter that needs it.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "brick-trebuchet",
+   "n": "Brick Trebuchet",
+   "r": "/buildables/brick-trebuchet/",
+   "i": "/media/icons/2069.webp",
+   "t": 9,
+   "u": 1000,
+   "g": 1.4,
+   "m": 16,
+   "ul": 1200,
+   "sh": "Lobs volleys of bricks straight onto the pyramid.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "thoth-baboon",
+   "n": "Thoth's Baboon",
+   "r": "/buildables/thoth-baboon/",
+   "i": "/media/icons/2130.webp",
+   "t": 9,
+   "u": 1000,
+   "g": 1.5,
+   "m": 6,
+   "ul": 2601,
+   "sh": "Sit him next to a trebuchet or catapult and he fires it for you: the trebuchet every 5 s (with 6+ bricks, paid to you), the catapult every 8 s. You keep it loaded.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Retired",
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "pigeon-loft",
+   "n": "Pigeon Loft",
+   "r": "/buildables/pigeon-loft/",
+   "i": "/media/icons/1976.webp",
+   "t": 9,
+   "u": 2000,
+   "g": 1.4,
+   "m": 16,
+   "ul": 3000,
+   "sh": "Pigeons fly a steady stream of bricks, to any height.",
+   "a": 1,
+   "gr": 0,
+   "tr": 0,
+   "fl": [],
+   "mo": 0,
+   "bl": ""
+  },
+  {
+   "s": "sphinx",
+   "n": "Sphinx of the Top Earner",
+   "r": "/buildables/sphinx/",
+   "i": "/media/icons/2163.webp",
+   "t": 9,
+   "u": 12000,
+   "g": 1,
+   "m": 1,
+   "ul": 7211,
+   "sh": "Honours whoever has earned the most coins, in their colour — overtake them and watch its nose. Molds within 9 m dry 50% faster. Yes, you can carry it.",
+   "a": 0,
+   "gr": 0,
+   "tr": 0,
+   "fl": [
+    "Retired",
+    "Hidden from shop"
+   ],
+   "mo": 0,
+   "bl": ""
+  }
+ ],
+ "u": [
+  {
+   "k": "brick-press.tray",
+   "bs": "brick-press",
+   "id": "tray",
+   "l": "Tray",
+   "v": [
+    "16 bricks",
+    "40 bricks"
+   ],
+   "c": [
+    1500
+   ]
+  },
+  {
+   "k": "standing-fan.power",
+   "bs": "standing-fan",
+   "id": "power",
+   "l": "Fan power",
+   "v": [
+    "+100% drying",
+    "+150% drying",
+    "+200% drying",
+    "+300% drying"
+   ],
+   "c": [
+    60,
+    250,
+    1000
+   ]
+  },
+  {
+   "k": "standing-fan.range",
+   "bs": "standing-fan",
+   "id": "range",
+   "l": "Breeze reach",
+   "v": [
+    "4.5 m",
+    "5 m",
+    "5.5 m",
+    "6.5 m"
+   ],
+   "c": [
+    50,
+    200,
+    800
+   ]
+  },
+  {
+   "k": "sun-obelisk.heat",
+   "bs": "sun-obelisk",
+   "id": "heat",
+   "l": "Sun heat",
+   "v": [
+    "+60% drying",
+    "+80% drying",
+    "+105% drying",
+    "+135% drying"
+   ],
+   "c": [
+    1500,
+    5000,
+    14000
+   ]
+  },
+  {
+   "k": "sun-obelisk.radius",
+   "bs": "sun-obelisk",
+   "id": "radius",
+   "l": "Heat radius",
+   "v": [
+    "×1",
+    "×1.2",
+    "×1.4"
+   ],
+   "c": [
+    1200,
+    4500
+   ]
+  },
+  {
+   "k": "clay-hopper.capacity",
+   "bs": "clay-hopper",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "20 kg",
+    "40 kg",
+    "80 kg",
+    "160 kg"
+   ],
+   "c": [
+    200,
+    900,
+    3000
+   ]
+  },
+  {
+   "k": "clay-hopper.pour",
+   "bs": "clay-hopper",
+   "id": "pour",
+   "l": "Lob interval",
+   "v": [
+    "0.6 s",
+    "0.45 s",
+    "0.3 s",
+    "0.2 s"
+   ],
+   "c": [
+    250,
+    1000,
+    3500
+   ]
+  },
+  {
+   "k": "clay-hopper.reach",
+   "bs": "clay-hopper",
+   "id": "reach",
+   "l": "Lob reach",
+   "v": [
+    "3.5 m",
+    "4.5 m",
+    "6 m"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "mud-pile.capacity",
+   "bs": "mud-pile",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "40 kg",
+    "80 kg",
+    "160 kg",
+    "320 kg"
+   ],
+   "c": [
+    300,
+    1200,
+    4000
+   ]
+  },
+  {
+   "k": "kiln.heat",
+   "bs": "kiln",
+   "id": "heat",
+   "l": "Heat",
+   "v": [
+    "+300% drying",
+    "+400% drying",
+    "+550% drying",
+    "+750% drying"
+   ],
+   "c": [
+    1000,
+    4000,
+    12000
+   ]
+  },
+  {
+   "k": "kiln.radius",
+   "bs": "kiln",
+   "id": "radius",
+   "l": "Heat radius",
+   "v": [
+    "×1",
+    "×1.2",
+    "×1.45",
+    "×1.7"
+   ],
+   "c": [
+    800,
+    3000,
+    9000
+   ]
+  },
+  {
+   "k": "mud-wheel.output",
+   "bs": "mud-wheel",
+   "id": "output",
+   "l": "Mud output",
+   "v": [
+    "×1",
+    "×1.6",
+    "×2.6",
+    "×4",
+    "×5.5"
+   ],
+   "c": [
+    500,
+    2000,
+    6000,
+    15000
+   ]
+  },
+  {
+   "k": "mud-wheel.trough",
+   "bs": "mud-wheel",
+   "id": "trough",
+   "l": "Trough",
+   "v": [
+    "12 kg",
+    "24 kg",
+    "48 kg"
+   ],
+   "c": [
+    400,
+    1500
+   ]
+  },
+  {
+   "k": "mud-wheel.reach",
+   "bs": "mud-wheel",
+   "id": "reach",
+   "l": "Pour reach",
+   "v": [
+    "3.5 m",
+    "4.5 m",
+    "6 m"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "mud-wheel.pour",
+   "bs": "mud-wheel",
+   "id": "pour",
+   "l": "Lob interval",
+   "v": [
+    "0.6 s",
+    "0.4 s",
+    "0.25 s"
+   ],
+   "c": [
+    600,
+    2500
+   ]
+  },
+  {
+   "k": "pot-bellows.draught",
+   "bs": "pot-bellows",
+   "id": "draught",
+   "l": "Draught",
+   "v": [
+    "×1",
+    "×1.3",
+    "×1.6"
+   ],
+   "c": [
+    1200,
+    4000
+   ]
+  },
+  {
+   "k": "pot-bellows.cone",
+   "bs": "pot-bellows",
+   "id": "cone",
+   "l": "Cone",
+   "v": [
+    "4 m",
+    "5.5 m",
+    "7 m"
+   ],
+   "c": [
+    900,
+    3000
+   ]
+  },
+  {
+   "k": "clay-dredge.output",
+   "bs": "clay-dredge",
+   "id": "output",
+   "l": "Dredge output",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2",
+    "×3"
+   ],
+   "c": [
+    3000,
+    9000,
+    24000
+   ]
+  },
+  {
+   "k": "clay-dredge.trough",
+   "bs": "clay-dredge",
+   "id": "trough",
+   "l": "Trough",
+   "v": [
+    "40 kg",
+    "80 kg",
+    "160 kg"
+   ],
+   "c": [
+    1500,
+    5000
+   ]
+  },
+  {
+   "k": "clay-dredge.reach",
+   "bs": "clay-dredge",
+   "id": "reach",
+   "l": "Pour reach",
+   "v": [
+    "3.5 m",
+    "4.5 m",
+    "6 m"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "clay-dredge.pour",
+   "bs": "clay-dredge",
+   "id": "pour",
+   "l": "Lob interval",
+   "v": [
+    "0.4 s",
+    "0.25 s",
+    "0.15 s"
+   ],
+   "c": [
+    800,
+    3000
+   ]
+  },
+  {
+   "k": "travelator.speed",
+   "bs": "travelator",
+   "id": "speed",
+   "l": "Deck speed",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.6"
+   ],
+   "c": [
+    50,
+    200
+   ]
+  },
+  {
+   "k": "brick-crate.capacity",
+   "bs": "brick-crate",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "40 bricks",
+    "80 bricks",
+    "150 bricks",
+    "250 bricks"
+   ],
+   "c": [
+    80,
+    400,
+    1500
+   ]
+  },
+  {
+   "k": "brick-crate.collect",
+   "bs": "brick-crate",
+   "id": "collect",
+   "l": "Collect radius",
+   "v": [
+    "2.2 m",
+    "3 m",
+    "4 m"
+   ],
+   "c": [
+    100,
+    500
+   ]
+  },
+  {
+   "k": "trolley.capacity",
+   "bs": "trolley",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "30 bricks",
+    "60 bricks",
+    "90 bricks",
+    "140 bricks",
+    "180 bricks",
+    "240 bricks"
+   ],
+   "c": [
+    150,
+    400,
+    1000,
+    2500,
+    6000
+   ]
+  },
+  {
+   "k": "trolley.wheels",
+   "bs": "trolley",
+   "id": "wheels",
+   "l": "Wheels",
+   "v": [
+    "×1",
+    "×1.08",
+    "×1.16"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "brick-loader.pull",
+   "bs": "brick-loader",
+   "id": "pull",
+   "l": "Pull",
+   "v": [
+    "4 bricks",
+    "8 bricks",
+    "16 bricks"
+   ],
+   "c": [
+    150,
+    700
+   ]
+  },
+  {
+   "k": "brick-loader.interval",
+   "bs": "brick-loader",
+   "id": "interval",
+   "l": "Interval",
+   "v": [
+    "0.5 s",
+    "0.35 s",
+    "0.25 s"
+   ],
+   "c": [
+    150,
+    700
+   ]
+  },
+  {
+   "k": "shabti-shrine.workers",
+   "bs": "shabti-shrine",
+   "id": "workers",
+   "l": "Slots",
+   "v": [
+    "2 slots",
+    "3 slots",
+    "4 slots",
+    "6 slots"
+   ],
+   "c": [
+    250,
+    800,
+    2500
+   ]
+  },
+  {
+   "k": "shabti-shrine.radius",
+   "bs": "shabti-shrine",
+   "id": "radius",
+   "l": "Work radius",
+   "v": [
+    "14 m",
+    "18 m",
+    "24 m"
+   ],
+   "c": [
+    300,
+    1000
+   ]
+  },
+  {
+   "k": "storehouse.capacity",
+   "bs": "storehouse",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "400 bricks",
+    "1,000 bricks",
+    "2,500 bricks",
+    "6,000 bricks"
+   ],
+   "c": [
+    800,
+    3000,
+    10000
+   ]
+  },
+  {
+   "k": "nile-quay.offers",
+   "bs": "nile-quay",
+   "id": "offers",
+   "l": "Trade cards",
+   "v": [
+    "3 cards",
+    "4 cards",
+    "5 cards"
+   ],
+   "c": [
+    5000,
+    15000
+   ]
+  },
+  {
+   "k": "nile-quay.visits",
+   "bs": "nile-quay",
+   "id": "visits",
+   "l": "Wait between boats",
+   "v": [
+    "×1",
+    "×0.8",
+    "×0.65"
+   ],
+   "c": [
+    4000,
+    12000
+   ]
+  },
+  {
+   "k": "nile-quay.mooring",
+   "bs": "nile-quay",
+   "id": "mooring",
+   "l": "Mooring time",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5"
+   ],
+   "c": [
+    2000,
+    6000
+   ]
+  },
+  {
+   "k": "geared-hand.reach",
+   "bs": "geared-hand",
+   "id": "reach",
+   "l": "Reach",
+   "v": [
+    "4.5 m",
+    "6 m",
+    "7.5 m"
+   ],
+   "c": [
+    1500,
+    5000
+   ]
+  },
+  {
+   "k": "geared-hand.tray",
+   "bs": "geared-hand",
+   "id": "tray",
+   "l": "Tray",
+   "v": [
+    "24 bricks",
+    "60 bricks",
+    "120 bricks"
+   ],
+   "c": [
+    800,
+    3000
+   ]
+  },
+  {
+   "k": "treadwheel.crew",
+   "bs": "treadwheel",
+   "id": "crew",
+   "l": "Runners",
+   "v": [
+    "2 runners",
+    "3 runners"
+   ],
+   "c": [
+    1500
+   ]
+  },
+  {
+   "k": "polishing-stone.bins",
+   "bs": "polishing-stone",
+   "id": "bins",
+   "l": "Bins",
+   "v": [
+    "×1",
+    "×2",
+    "×4"
+   ],
+   "c": [
+    100,
+    400
+   ]
+  },
+  {
+   "k": "polishing-stone.scrub",
+   "bs": "polishing-stone",
+   "id": "scrub",
+   "l": "Scrub time",
+   "v": [
+    "0.35 s",
+    "0.28 s",
+    "0.2 s"
+   ],
+   "c": [
+    150,
+    600
+   ]
+  },
+  {
+   "k": "polishing-wheel.speed",
+   "bs": "polishing-wheel",
+   "id": "speed",
+   "l": "Polish time",
+   "v": [
+    "2 s/brick",
+    "1.4 s/brick",
+    "0.9 s/brick",
+    "0.6 s/brick"
+   ],
+   "c": [
+    600,
+    2500,
+    8000
+   ]
+  },
+  {
+   "k": "polishing-wheel.bins",
+   "bs": "polishing-wheel",
+   "id": "bins",
+   "l": "Bins",
+   "v": [
+    "×1",
+    "×2",
+    "×4"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "polishing-wheel.crew",
+   "bs": "polishing-wheel",
+   "id": "crew",
+   "l": "Crew",
+   "v": [
+    "2 seats",
+    "3 seats",
+    "4 seats"
+   ],
+   "c": [
+    2500,
+    8000
+   ]
+  },
+  {
+   "k": "glaze-kiln.speed",
+   "bs": "glaze-kiln",
+   "id": "speed",
+   "l": "Glaze time",
+   "v": [
+    "3 s/brick",
+    "2 s/brick",
+    "1.4 s/brick",
+    "0.9 s/brick"
+   ],
+   "c": [
+    2000,
+    7000,
+    20000
+   ]
+  },
+  {
+   "k": "glaze-kiln.batch",
+   "bs": "glaze-kiln",
+   "id": "batch",
+   "l": "Batch",
+   "v": [
+    "20 bricks",
+    "30 bricks",
+    "45 bricks",
+    "60 bricks"
+   ],
+   "c": [
+    1500,
+    5000,
+    15000
+   ]
+  },
+  {
+   "k": "glaze-kiln.crew",
+   "bs": "glaze-kiln",
+   "id": "crew",
+   "l": "Crew",
+   "v": [
+    "2 seats",
+    "3 seats"
+   ],
+   "c": [
+    4000
+   ]
+  },
+  {
+   "k": "printing-press.speed",
+   "bs": "printing-press",
+   "id": "speed",
+   "l": "Speed",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2.2"
+   ],
+   "c": [
+    2500,
+    8000
+   ]
+  },
+  {
+   "k": "printing-press.plate",
+   "bs": "printing-press",
+   "id": "plate",
+   "l": "Stamp plate",
+   "v": [
+    "85 %",
+    "90 %",
+    "95 %"
+   ],
+   "c": [
+    2000,
+    6000
+   ]
+  },
+  {
+   "k": "gold-coffer.capacity",
+   "bs": "gold-coffer",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "300 chips",
+    "800 chips",
+    "2,000 chips",
+    "5,000 chips"
+   ],
+   "c": [
+    200,
+    800,
+    3000
+   ]
+  },
+  {
+   "k": "gold-crucible.pot",
+   "bs": "gold-crucible",
+   "id": "pot",
+   "l": "Crucible",
+   "v": [
+    "40 chips of gold",
+    "80 chips of gold",
+    "160 chips of gold"
+   ],
+   "c": [
+    800,
+    3000
+   ]
+  },
+  {
+   "k": "gold-crucible.pour",
+   "bs": "gold-crucible",
+   "id": "pour",
+   "l": "Pour time",
+   "v": [
+    "2 s",
+    "1.5 s",
+    "1 s"
+   ],
+   "c": [
+    1000,
+    4000
+   ]
+  },
+  {
+   "k": "gold-crucible.insulation",
+   "bs": "gold-crucible",
+   "id": "insulation",
+   "l": "Heat loss",
+   "v": [
+    "4%/s",
+    "3%/s",
+    "2%/s"
+   ],
+   "c": [
+    600,
+    2500
+   ]
+  },
+  {
+   "k": "gold-crucible.bins",
+   "bs": "gold-crucible",
+   "id": "bins",
+   "l": "Brick bins",
+   "v": [
+    "×1",
+    "×2",
+    "×4"
+   ],
+   "c": [
+    500,
+    2000
+   ]
+  },
+  {
+   "k": "gold-crucible.crew",
+   "bs": "gold-crucible",
+   "id": "crew",
+   "l": "Crew",
+   "v": [
+    "2 seats",
+    "3 seats",
+    "4 seats"
+   ],
+   "c": [
+    1500,
+    5000
+   ]
+  },
+  {
+   "k": "sifting-tray.speed",
+   "bs": "sifting-tray",
+   "id": "speed",
+   "l": "Wash speed",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5",
+    "×1.8"
+   ],
+   "c": [
+    400,
+    1500,
+    5000
+   ]
+  },
+  {
+   "k": "sifting-tray.luck",
+   "bs": "sifting-tray",
+   "id": "luck",
+   "l": "Gold per kg",
+   "v": [
+    "4.0 chips/kg",
+    "4.6 chips/kg",
+    "5.3 chips/kg",
+    "6.0 chips/kg"
+   ],
+   "c": [
+    600,
+    2500,
+    8000
+   ]
+  },
+  {
+   "k": "sifting-tray.hopper",
+   "bs": "sifting-tray",
+   "id": "hopper",
+   "l": "Clay bin",
+   "v": [
+    "6 kg",
+    "12 kg",
+    "24 kg"
+   ],
+   "c": [
+    200,
+    800
+   ]
+  },
+  {
+   "k": "sifting-tray.bowl",
+   "bs": "sifting-tray",
+   "id": "bowl",
+   "l": "Bowl",
+   "v": [
+    "60 chips",
+    "120 chips",
+    "250 chips"
+   ],
+   "c": [
+    150,
+    600
+   ]
+  },
+  {
+   "k": "sifting-tray.crew",
+   "bs": "sifting-tray",
+   "id": "crew",
+   "l": "Crew",
+   "v": [
+    "1 seats",
+    "2 seats"
+   ],
+   "c": [
+    1500
+   ]
+  },
+  {
+   "k": "gold-cradle.speed",
+   "bs": "gold-cradle",
+   "id": "speed",
+   "l": "Rocking speed",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2",
+    "×3"
+   ],
+   "c": [
+    2000,
+    6000,
+    18000
+   ]
+  },
+  {
+   "k": "gold-cradle.luck",
+   "bs": "gold-cradle",
+   "id": "luck",
+   "l": "Gold per kg",
+   "v": [
+    "3.0 chips/kg",
+    "3.4 chips/kg",
+    "3.8 chips/kg"
+   ],
+   "c": [
+    1500,
+    6000
+   ]
+  },
+  {
+   "k": "gold-cradle.hopper",
+   "bs": "gold-cradle",
+   "id": "hopper",
+   "l": "Clay bin",
+   "v": [
+    "12 kg",
+    "24 kg",
+    "48 kg"
+   ],
+   "c": [
+    500,
+    2000
+   ]
+  },
+  {
+   "k": "gold-cradle.bowl",
+   "bs": "gold-cradle",
+   "id": "bowl",
+   "l": "Bowl",
+   "v": [
+    "120 chips",
+    "250 chips",
+    "500 chips"
+   ],
+   "c": [
+    400,
+    1500
+   ]
+  },
+  {
+   "k": "gold-cradle.crew",
+   "bs": "gold-cradle",
+   "id": "crew",
+   "l": "Crew",
+   "v": [
+    "2 seats",
+    "3 seats",
+    "4 seats"
+   ],
+   "c": [
+    3000,
+    9000
+   ]
+  },
+  {
+   "k": "sledge-lift.height",
+   "bs": "sledge-lift",
+   "id": "height",
+   "l": "Track height",
+   "v": [
+    "6 steps",
+    "10 steps",
+    "16 steps",
+    "21 steps",
+    "26 steps"
+   ],
+   "c": [
+    150,
+    500,
+    1500,
+    3000
+   ]
+  },
+  {
+   "k": "sledge-lift.speed",
+   "bs": "sledge-lift",
+   "id": "speed",
+   "l": "Winch speed",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2.2",
+    "×3"
+   ],
+   "c": [
+    150,
+    500,
+    1500
+   ]
+  },
+  {
+   "k": "monument-obelisk.crew",
+   "bs": "monument-obelisk",
+   "id": "crew",
+   "l": "Prayer mats",
+   "v": [
+    "2 mats",
+    "3 mats",
+    "4 mats"
+   ],
+   "c": [
+    1000,
+    3000
+   ]
+  },
+  {
+   "k": "monument-anubis.crew",
+   "bs": "monument-anubis",
+   "id": "crew",
+   "l": "Prayer mats",
+   "v": [
+    "2 mats",
+    "3 mats",
+    "4 mats"
+   ],
+   "c": [
+    1000,
+    3000
+   ]
+  },
+  {
+   "k": "monument-temple.crew",
+   "bs": "monument-temple",
+   "id": "crew",
+   "l": "Prayer mats",
+   "v": [
+    "2 mats",
+    "3 mats",
+    "4 mats"
+   ],
+   "c": [
+    1500,
+    4500
+   ]
+  },
+  {
+   "k": "monument-sphinx.crew",
+   "bs": "monument-sphinx",
+   "id": "crew",
+   "l": "Prayer mats",
+   "v": [
+    "2 mats",
+    "3 mats",
+    "4 mats"
+   ],
+   "c": [
+    3000,
+    9000
+   ]
+  },
+  {
+   "k": "monument-colossus.crew",
+   "bs": "monument-colossus",
+   "id": "crew",
+   "l": "Prayer mats",
+   "v": [
+    "2 mats",
+    "3 mats",
+    "4 mats"
+   ],
+   "c": [
+    6000,
+    18000
+   ]
+  },
+  {
+   "k": "pharaohs-treadmill.xp",
+   "bs": "pharaohs-treadmill",
+   "id": "xp",
+   "l": "Training XP",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5",
+    "×2"
+   ],
+   "c": [
+    300,
+    1200,
+    4500
+   ]
+  },
+  {
+   "k": "pharaohs-treadmill.crew",
+   "bs": "pharaohs-treadmill",
+   "id": "crew",
+   "l": "Lanes",
+   "v": [
+    "1 trainees",
+    "2 trainees"
+   ],
+   "c": [
+    1500
+   ]
+  },
+  {
+   "k": "treadmill.xp",
+   "bs": "treadmill",
+   "id": "xp",
+   "l": "Training XP",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5",
+    "×2"
+   ],
+   "c": [
+    100,
+    400,
+    1500
+   ]
+  },
+  {
+   "k": "treadmill.crew",
+   "bs": "treadmill",
+   "id": "crew",
+   "l": "Lanes",
+   "v": [
+    "1 trainees",
+    "2 trainees"
+   ],
+   "c": [
+    600
+   ]
+  },
+  {
+   "k": "weight-bench.xp",
+   "bs": "weight-bench",
+   "id": "xp",
+   "l": "Training XP",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5",
+    "×2"
+   ],
+   "c": [
+    100,
+    400,
+    1500
+   ]
+  },
+  {
+   "k": "bastet.aura",
+   "bs": "bastet",
+   "id": "aura",
+   "l": "Aura",
+   "v": [
+    "×1",
+    "×1.4",
+    "×1.75"
+   ],
+   "c": [
+    150,
+    600
+   ]
+  },
+  {
+   "k": "bastet.purr",
+   "bs": "bastet",
+   "id": "purr",
+   "l": "Purr",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2"
+   ],
+   "c": [
+    300,
+    1200
+   ]
+  },
+  {
+   "k": "pharaohs-horn.duration",
+   "bs": "pharaohs-horn",
+   "id": "duration",
+   "l": "Favour",
+   "v": [
+    "×1",
+    "×1.35",
+    "×1.8"
+   ],
+   "c": [
+    500,
+    2000
+   ]
+  },
+  {
+   "k": "pharaohs-horn.cooldown",
+   "bs": "pharaohs-horn",
+   "id": "cooldown",
+   "l": "Cooldown",
+   "v": [
+    "×1",
+    "×0.8",
+    "×0.65"
+   ],
+   "c": [
+    600,
+    2400
+   ]
+  },
+  {
+   "k": "palm-flinger.range",
+   "bs": "palm-flinger",
+   "id": "range",
+   "l": "Range",
+   "v": [
+    "×1",
+    "×1.35",
+    "×1.8"
+   ],
+   "c": [
+    200,
+    800
+   ]
+  },
+  {
+   "k": "clay-catapult.capacity",
+   "bs": "clay-catapult",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2.5"
+   ],
+   "c": [
+    700,
+    2500
+   ]
+  },
+  {
+   "k": "clay-catapult.range",
+   "bs": "clay-catapult",
+   "id": "range",
+   "l": "Range",
+   "v": [
+    "×1",
+    "×1.35",
+    "×1.8"
+   ],
+   "c": [
+    800,
+    3000
+   ]
+  },
+  {
+   "k": "brick-trebuchet.capacity",
+   "bs": "brick-trebuchet",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2.5"
+   ],
+   "c": [
+    1000,
+    3500
+   ]
+  },
+  {
+   "k": "brick-trebuchet.volley",
+   "bs": "brick-trebuchet",
+   "id": "volley",
+   "l": "Volley",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2"
+   ],
+   "c": [
+    600,
+    2000
+   ]
+  },
+  {
+   "k": "brick-trebuchet.crew",
+   "bs": "brick-trebuchet",
+   "id": "crew",
+   "l": "Gunners",
+   "v": [
+    "2 gunners",
+    "3 gunners",
+    "4 gunners"
+   ],
+   "c": [
+    2000,
+    6000
+   ]
+  },
+  {
+   "k": "brick-trebuchet.range",
+   "bs": "brick-trebuchet",
+   "id": "range",
+   "l": "Range",
+   "v": [
+    "×1",
+    "×1.3",
+    "×1.65"
+   ],
+   "c": [
+    3000,
+    9000
+   ]
+  },
+  {
+   "k": "thoth-baboon.zeal",
+   "bs": "thoth-baboon",
+   "id": "zeal",
+   "l": "Zeal",
+   "v": [
+    "×1",
+    "×0.7",
+    "×0.5"
+   ],
+   "c": [
+    800,
+    2500
+   ]
+  },
+  {
+   "k": "thoth-baboon.reach",
+   "bs": "thoth-baboon",
+   "id": "reach",
+   "l": "Reach",
+   "v": [
+    "×1",
+    "×1.4",
+    "×1.8"
+   ],
+   "c": [
+    600,
+    2000
+   ]
+  },
+  {
+   "k": "pigeon-loft.flock",
+   "bs": "pigeon-loft",
+   "id": "flock",
+   "l": "Flock",
+   "v": [
+    "×1",
+    "×1.5",
+    "×2.2"
+   ],
+   "c": [
+    2000,
+    6000
+   ]
+  },
+  {
+   "k": "pigeon-loft.capacity",
+   "bs": "pigeon-loft",
+   "id": "capacity",
+   "l": "Capacity",
+   "v": [
+    "×1",
+    "×2",
+    "×3"
+   ],
+   "c": [
+    1500,
+    5000
+   ]
+  },
+  {
+   "k": "pigeon-loft.reach",
+   "bs": "pigeon-loft",
+   "id": "reach",
+   "l": "Reach",
+   "v": [
+    "×1",
+    "×1.25",
+    "×1.5"
+   ],
+   "c": [
+    2500,
+    7500
+   ]
+  },
+  {
+   "k": "sphinx.aura",
+   "bs": "sphinx",
+   "id": "aura",
+   "l": "Aura",
+   "v": [
+    "×1",
+    "×1.35",
+    "×1.8"
+   ],
+   "c": [
+    3000,
+    9000
+   ]
+  }
+ ],
+ "t": [
+  {
+   "s": "gym-gear",
+   "n": "Gym Gear",
+   "r": "/upgrades/team/gym-gear/",
+   "i": "/media/icons/2044.webp",
+   "c": [
+    60,
+    300,
+    1500,
+    6000,
+    40000
+   ],
+   "lv": [
+    {
+     "n": "Sweatband",
+     "d": "Everyone's training XP ×2. Coins can't buy stats — but they can buy sweat."
+    },
+    {
+     "n": "Lifting Belt",
+     "d": "Everyone's training XP ×4."
+    },
+    {
+     "n": "Bronze Dumbbells",
+     "d": "Everyone's training XP ×10."
+    },
+    {
+     "n": "Golden Protein Amphora",
+     "d": "Everyone's training XP ×25. Pharaoh-grade gains."
+    },
+    {
+     "n": "Sphinx-Grade Gear",
+     "d": "Everyone's training XP ×50. Built like a sphinx."
+    }
+   ]
+  },
+  {
+   "s": "sun-drying-lore",
+   "n": "Sun-Drying Lore",
+   "r": "/upgrades/team/sun-drying-lore/",
+   "i": "/media/icons/2084.webp",
+   "c": [
+    200,
+    800,
+    3000,
+    9000,
+    25000
+   ],
+   "lv": [
+    {
+     "n": "Sun-Drying Lore I",
+     "d": "Every mold dries 20 % faster."
+    },
+    {
+     "n": "Sun-Drying Lore II",
+     "d": "Every mold dries 40 % faster."
+    },
+    {
+     "n": "Sun-Drying Lore III",
+     "d": "Every mold dries 60 % faster."
+    },
+    {
+     "n": "Sun-Drying Lore IV",
+     "d": "Every mold dries 80 % faster."
+    },
+    {
+     "n": "Sun-Drying Lore V",
+     "d": "Every mold dries twice as fast. Ra himself approves."
+    }
+   ]
+  },
+  {
+   "s": "shabti-spells",
+   "n": "Shabti Spells",
+   "r": "/upgrades/team/shabti-spells/",
+   "i": "/media/icons/2106.webp",
+   "c": [
+    600,
+    2500,
+    9000
+   ],
+   "lv": [
+    {
+     "n": "Shabti Spells I",
+     "d": "Shabti walk and carry 25 % more."
+    },
+    {
+     "n": "Shabti Spells II",
+     "d": "Shabti walk and carry 50 % more."
+    },
+    {
+     "n": "Shabti Spells III",
+     "d": "Shabti walk and carry 75 % more. Heh-HO!"
+    }
+   ]
+  },
+  {
+   "s": "belt-rollers",
+   "n": "Greased Rollers",
+   "r": "/upgrades/team/belt-rollers/",
+   "i": "/media/icons/2114.webp",
+   "c": [
+    400,
+    1500,
+    5000
+   ],
+   "lv": [
+    {
+     "n": "Greased Rollers I",
+     "d": "Every conveyor runs 25 % faster."
+    },
+    {
+     "n": "Greased Rollers II",
+     "d": "Every conveyor runs 50 % faster."
+    },
+    {
+     "n": "Greased Rollers III",
+     "d": "Every conveyor runs 75 % faster. Mind your fingers."
+    }
+   ]
+  },
+  {
+   "s": "reach",
+   "n": "Long Reach",
+   "r": "/upgrades/team/reach/",
+   "i": "/media/icons/2116.webp",
+   "c": [
+    300,
+    1200,
+    4000,
+    12000
+   ],
+   "lv": [
+    {
+     "n": "Long Reach I",
+     "d": "Lend bricks up to 12 m away (was 9) · catch at ±95° · place 1.5 m further."
+    },
+    {
+     "n": "Long Reach II",
+     "d": "Lend bricks up to 15 m away · catch at ±120° · place 3 m further."
+    },
+    {
+     "n": "Long Reach III",
+     "d": "Lend bricks up to 18 m away · catch at ±145° · place 4.5 m further."
+    },
+    {
+     "n": "Long Reach IV",
+     "d": "Lend bricks up to 21 m away · catch at ±170°, almost blind · place 6 m further. Pharaoh's own arm."
+    }
+   ]
+  }
+ ],
+ "p": [
+  {
+   "s": "clay-bucket",
+   "n": "Clay Bucket",
+   "r": "/buildables/clay-bucket/",
+   "i": "/media/icons/2142.webp",
+   "a": 1,
+   "fl": [],
+   "lv": [
+    {
+     "n": "Clay Bucket",
+     "d": "Carry 3 kg of clay, scoop 375 g every 0.15 s (more as you grow stronger).",
+     "c": 35,
+     "ul": 0
+    },
+    {
+     "n": "Amphora",
+     "d": "Carry 8 kg of clay, scoop 600 g every 0.14 s (more as you grow stronger).",
+     "c": 250,
+     "ul": 0
+    },
+    {
+     "n": "Clay Barrel",
+     "d": "Carry 16 kg of clay, scoop 900 g every 0.13 s (more as you grow stronger).",
+     "c": 12000,
+     "ul": 5002
+    },
+    {
+     "n": "Bronze-Banded Barrel",
+     "d": "Carry 24 kg of clay, scoop 1.5 kg every 0.12 s (more as you grow stronger).",
+     "c": 30000,
+     "ul": 8000
+    },
+    {
+     "n": "Great Pithos",
+     "d": "Carry 36 kg of clay, scoop 2.4 kg every 0.11 s (more as you grow stronger).",
+     "c": 75000,
+     "ul": 12000
+    },
+    {
+     "n": "Pharaoh's Golden Urn",
+     "d": "Carry 50 kg of clay, scoop 3.6 kg every 0.1 s (more as you grow stronger).",
+     "c": 180000,
+     "ul": 16000
+    }
+   ]
+  },
+  {
+   "s": "extra-hands",
+   "n": "Extra Hands",
+   "r": "/buildables/extra-hands/",
+   "i": "/media/icons/2040.webp",
+   "a": 1,
+   "fl": [],
+   "lv": [
+    {
+     "n": "Extra Hands I",
+     "d": "Each click places 2 bricks at once (yours only). Gloves add more.",
+     "c": 300,
+     "ul": 120
+    },
+    {
+     "n": "Extra Hands II",
+     "d": "Each click places 3 bricks at once (yours only).",
+     "c": 2500,
+     "ul": 1500
+    },
+    {
+     "n": "Extra Hands III",
+     "d": "Each click places 4 bricks at once (yours only).",
+     "c": 12000,
+     "ul": 6000
+    },
+    {
+     "n": "Extra Hands IV",
+     "d": "Each click places 5 bricks at once (yours only). A one-person work gang.",
+     "c": 45000,
+     "ul": 14000
+    }
+   ]
+  },
+  {
+   "s": "gym-gear",
+   "n": "Gym Gear",
+   "r": "/buildables/gym-gear/",
+   "i": "/media/icons/1879.webp",
+   "a": 0,
+   "fl": [
+    "Hidden from shop"
+   ],
+   "lv": [
+    {
+     "n": "Sweatband",
+     "d": "All your training XP ×2. Coins can't buy stats — but they can buy sweat.",
+     "c": 60,
+     "ul": 0
+    },
+    {
+     "n": "Lifting Belt",
+     "d": "All your training XP ×4.",
+     "c": 300,
+     "ul": 0
+    },
+    {
+     "n": "Bronze Dumbbells",
+     "d": "All your training XP ×10.",
+     "c": 1500,
+     "ul": 0
+    },
+    {
+     "n": "Golden Protein Amphora",
+     "d": "All your training XP ×25. Pharaoh-grade gains.",
+     "c": 6000,
+     "ul": 0
+    },
+    {
+     "n": "Sphinx-Grade Gear",
+     "d": "All your training XP ×50. Built like a sphinx.",
+     "c": 40000,
+     "ul": 9236
+    }
+   ]
+  },
+  {
+   "s": "long-arms",
+   "n": "Long Arms",
+   "r": "/buildables/long-arms/",
+   "i": "/media/icons/2134.webp",
+   "a": 1,
+   "fl": [],
+   "lv": [
+    {
+     "n": "Long Arms I",
+     "d": "Place bricks from 10 m away.",
+     "c": 25,
+     "ul": 0
+    },
+    {
+     "n": "Long Arms II",
+     "d": "Place bricks from 15 m away.",
+     "c": 100,
+     "ul": 0
+    },
+    {
+     "n": "Long Arms III",
+     "d": "Place bricks from 22 m away.",
+     "c": 450,
+     "ul": 0
+    },
+    {
+     "n": "Long Arms IV",
+     "d": "Place bricks from 30 m away.",
+     "c": 20000,
+     "ul": 7211
+    }
+   ]
+  },
+  {
+   "s": "hand-fan",
+   "n": "Papyrus Hand Fan",
+   "r": "/buildables/hand-fan/",
+   "i": "/media/icons/2109.webp",
+   "a": 1,
+   "fl": [],
+   "lv": [
+    {
+     "n": "Papyrus Hand Fan",
+     "d": "Hold RMB to fan every drying mold in front of you at 2.5× speed.",
+     "c": 15,
+     "ul": 0
+    },
+    {
+     "n": "Ostrich-Feather Fan",
+     "d": "Fans up to 8 molds at 3.5× speed from 4.5 m away. Fit for a pharaoh.",
+     "c": 3000,
+     "ul": 2601
+    }
+   ]
+  }
+ ],
+ "py": {
+  "c": {
+   "n": "Classic Pyramid",
+   "bs": 51,
+   "lc": 26,
+   "tb": 23426,
+   "ex": 2601,
+   "all": 0,
+   "ms": [
+    25,
+    50,
+    100,
+    175,
+    250,
+    350,
+    500,
+    650,
+    800,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2300,
+    3000,
+    3500,
+    4000,
+    4500,
+    5000,
+    5500,
+    6000,
+    6500,
+    7000,
+    7500,
+    8000,
+    8500,
+    9000,
+    9500,
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    20000,
+    21000,
+    22000,
+    23000
+   ],
+   "bv": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    9,
+    10,
+    100
+   ],
+   "lt": [
+    [
+     1,
+     "THE FOUNDATION IS LAID!",
+     "The whole base, by hand. Well, mostly."
+    ],
+    [
+     2,
+     "TALLER THAN A GIRAFFE!",
+     "Five metres of solid stone"
+    ],
+    [
+     5,
+     "TALLER THAN THE PALMS!",
+     "Twelve and a half metres up"
+    ],
+    [
+     9,
+     "ABOVE THE DUNES!",
+     "Over twenty metres of pyramid"
+    ],
+    [
+     13,
+     "HALFWAY TO THE SKY!",
+     "Half of the layers are done"
+    ],
+    [
+     17,
+     "FORTY METRES UP!",
+     "The yard looks tiny from here"
+    ],
+    [
+     26,
+     "THE CAPSTONE!",
+     "The Great Pyramid stands"
+    ]
+   ]
+  },
+  "g": {
+   "n": "Grand Pyramid",
+   "bs": 85,
+   "lc": 43,
+   "tb": 105995,
+   "ex": 7225,
+   "all": 1,
+   "ms": [
+    100,
+    250,
+    450,
+    800,
+    1000,
+    1500,
+    2500,
+    3000,
+    3500,
+    4500,
+    5500,
+    7000,
+    8000,
+    9000,
+    10000,
+    14000,
+    16000,
+    18000,
+    20000,
+    23000,
+    25000,
+    27000,
+    29000,
+    32000,
+    34000,
+    36000,
+    38000,
+    41000,
+    43000,
+    45000,
+    50000,
+    54000,
+    59000,
+    63000,
+    68000,
+    72000,
+    77000,
+    81000,
+    86000,
+    90000,
+    95000,
+    100000,
+    104000
+   ],
+   "bv": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8,
+    9,
+    9,
+    10,
+    100
+   ],
+   "lt": [
+    [
+     1,
+     "THE GRAND FOUNDATION IS LAID!",
+     "Seven thousand bricks in one layer"
+    ],
+    [
+     2,
+     "TALLER THAN A GIRAFFE!",
+     "Five metres of solid stone"
+    ],
+    [
+     5,
+     "TALLER THAN THE PALMS!",
+     "Twelve and a half metres up"
+    ],
+    [
+     9,
+     "ABOVE THE DUNES!",
+     "Over twenty metres of pyramid"
+    ],
+    [
+     17,
+     "FORTY METRES UP!",
+     "The yard looks tiny from here"
+    ],
+    [
+     22,
+     "HALFWAY TO THE SKY!",
+     "Half of the layers are done"
+    ],
+    [
+     27,
+     "TALLER THAN THE FIRST ONE!",
+     "Higher than a whole classic pyramid"
+    ],
+    [
+     33,
+     "EIGHTY METRES UP!",
+     "The river is a ribbon from here"
+    ],
+    [
+     40,
+     "A HUNDRED METRES UP!",
+     "The pigeons can't keep up"
+    ],
+    [
+     43,
+     "THE GRAND CAPSTONE!",
+     "The Grand Pyramid stands"
+    ]
+   ]
+  },
+  "pr": {
+   "kp": [
+    10,
+    25,
+    60,
+    300
+   ],
+   "mt": "Masonry",
+   "mf": "{count} blocks · {detail}",
+   "map": "every one honest plain stone",
+   "gwt": "Gold in the Walls",
+   "gwf": "{count} golden bricks, shining in the sun",
+   "gwf1": "1 golden brick, shining in the sun",
+   "rpp": 15,
+   "rgp": 45,
+   "rop": 160,
+   "rf": 500,
+   "rpt": "Polished Ring",
+   "rgt": "Glazed Ring",
+   "rot": "Golden Ring",
+   "rfl": "{layers} · {count} bricks all round",
+   "crp": 120,
+   "frf": 1.5,
+   "crt": "Carved Frieze",
+   "crf": "{layers} · every face of it carved",
+   "tff": "{layers} · one unbroken frieze all round",
+   "gsp": 100000,
+   "gsm": 2,
+   "gst": "GOLDEN SKIN",
+   "gsf": "Every outside brick is gold. The sun is jealous.",
+   "mp": 40000,
+   "mm": 1.1,
+   "mt2": "Mirror Finish",
+   "mf2": "Not one plain brick on the outside",
+   "zml": 6,
+   "zpl": 2500,
+   "zt": "Zebra",
+   "zf": "{count} layers striped in two kinds",
+   "gcp": 7500,
+   "gct": "Gilded Cap",
+   "gcf": "A golden capstone, as tradition demands",
+   "pcp": 1000,
+   "pct": "The Capstone",
+   "pcf": "Crowned with a {kind} brick",
+   "gtl": 5,
+   "gtp": 40000,
+   "gtm": 1.15,
+   "gtt": "Golden Tip",
+   "gtf": "The top {count} layers in solid gold",
+   "gpq": 3,
+   "gt2": "Hieroglyph Gallery",
+   "gf2": "{count} carvings · average quality {quality}",
+   "frm": 4,
+   "frp": 250,
+   "frt": "Frieze Master",
+   "aw": [
+    {
+     "id": "architect",
+     "t": "Chief Architect",
+     "pts": 2500,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "midas",
+     "t": "Midas",
+     "pts": 2500,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "scribe",
+     "t": "The Scribe",
+     "pts": 2000,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "mudslinger",
+     "t": "Mudslinger",
+     "pts": 1500,
+     "mp": 1,
+     "mv": 1000
+    },
+    {
+     "id": "trebuchet",
+     "t": "Trebuchet Enthusiast",
+     "pts": 1500,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "manager",
+     "t": "Middle Manager",
+     "pts": 1500,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "tycoon",
+     "t": "Bazaar Tycoon",
+     "pts": 1000,
+     "mp": 1,
+     "mv": 1
+    },
+    {
+     "id": "trolley",
+     "t": "Trolley Captain",
+     "pts": 1000,
+     "mp": 1,
+     "mv": 50
+    },
+    {
+     "id": "napper",
+     "t": "Professional Napper",
+     "pts": 1,
+     "mp": 2,
+     "mv": 0
+    },
+    {
+     "id": "cayci",
+     "t": "Best Çaycı",
+     "pts": 1500,
+     "mp": 1,
+     "mv": 1
+    }
+   ],
+   "wft": "Who Built It?",
+   "wf": [
+    {
+     "id": "handmade",
+     "t": "Hand-Made",
+     "f": "{pct} laid by hand. Artisanal.",
+     "ms": 0.9,
+     "m": 1.15,
+     "pts": 0
+    },
+    {
+     "id": "shabti",
+     "t": "The Shabti Did Everything",
+     "f": "{pct} by Shabti. Did you even come to work?",
+     "ms": 0.7,
+     "m": 1.05,
+     "pts": 0
+    },
+    {
+     "id": "siege",
+     "t": "Siege Engineering",
+     "f": "{pct} of the pyramid was thrown at itself",
+     "ms": 0.25,
+     "m": 1.1,
+     "pts": 0
+    },
+    {
+     "id": "pigeon",
+     "t": "Pigeon Post",
+     "f": "{pct} delivered by pigeons. Somehow.",
+     "ms": 0.15,
+     "m": 1.05,
+     "pts": 0
+    }
+   ],
+   "cref": 4,
+   "cexp": 0.5,
+   "tt": [
+    {
+     "mh": 4,
+     "m": 1.5,
+     "t": "Pharaoh's Rush",
+     "f": "Built in {time} — the overseers are speechless"
+    },
+    {
+     "mh": 8,
+     "m": 1.25,
+     "t": "Brisk Dynasty",
+     "f": "Built in {time}"
+    },
+    {
+     "mh": 15,
+     "m": 1,
+     "t": "Right On Schedule",
+     "f": "Built in {time}"
+    },
+    {
+     "mh": 1000000000,
+     "m": 0.9,
+     "t": "Took A Dynasty",
+     "f": "Built in {time}. Several pharaohs came and went."
+    }
+   ],
+   "ft": "PRESTIGE",
+   "rk": [
+    {
+     "mp": 0,
+     "t": "Mud Hut",
+     "g": "D",
+     "f": "It's… a pile. A very large pile."
+    },
+    {
+     "mp": 300000,
+     "t": "Respectable Tomb",
+     "g": "C",
+     "f": "Any pharaoh would rest easy in there."
+    },
+    {
+     "mp": 450000,
+     "t": "Pharaoh-Approved",
+     "g": "B",
+     "f": "The Pharaoh nodded. Once. That's huge."
+    },
+    {
+     "mp": 700000,
+     "t": "Wonder of the World",
+     "g": "A",
+     "f": "Historians will argue about this for millennia."
+    },
+    {
+     "mp": 1500000,
+     "t": "Literally Visible From Space",
+     "g": "S",
+     "f": "Someone up there definitely noticed."
+    }
+   ]
+  }
+ }
+}

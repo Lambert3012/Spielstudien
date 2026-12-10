@@ -30,6 +30,35 @@ w("# How They Built the Pyramids – Datentabellen\n")
 w("> [!info] Automatisch erzeugt aus `Spielstudien/pyramids/daten/*.json` (`tools/obsidian_daten.py`), Stand v0.44.")
 w("> Erklärungen und Zusammenhänge stehen im Hauptbaum [[How They Built the Pyramids]]. Hier nur die vollständigen Werte.\n")
 
+# Zusatzdaten (Fan-Rechner, v0.44.0): Stufen je Achse, Antrieb, Flags
+stufen = {b["name"].replace("×", "x"): b for b in lade("bauteile_stufen")["bauteile"]}
+rech = lade("wiki_rechner")
+flags = {b["n"].replace("×", "x"): b["fl"] for b in rech["b"]}
+ROLLE = {"Consumer": "Verbraucher", "Generator": "Quelle"}
+
+
+def stufen_zeilen(n):
+    b = stufen.get(n)
+    if not b:
+        return
+    a = b["antrieb"]
+    if a:
+        teile = [ROLLE.get(a.get("Role", ""), a.get("Role", ""))]
+        for k, t in (("Stress load", "Last"), ("Stress capacity", "Kapazität"), ("Base speed", "Grund"),
+                     ("Minimum speed", "min."), ("Reference speed", "Bezug"), ("Max effective speed", "max."),
+                     ("Speed boost", "Tempo-Bonus"), ("Requires shaft power", "braucht Welle")):
+            if k in a:
+                v = a[k].replace(" (Stress / 1 rpm)", " je rpm").replace("Yes", "ja").replace("No", "nein (Hand/Shabti möglich)")
+                teile.append(f"{t} {v}")
+        w("\t\t- Antrieb: " + " · ".join(teile))
+    for ach in b["upgrade_achsen"]:
+        werte = " → ".join(x["wert"] for x in ach["stufen"])
+        preise = " / ".join(zahl(str(x["preis"]).replace(",", "")) if "K" not in str(x["preis"]) else str(x["preis"])
+                            for x in ach["stufen"][1:])
+        zus = " (kleiner ist besser)" if ach["kleiner_besser"] else ""
+        w(f"\t\t- Upgrade **{ach['achse']}**{zus}: {werte} · Stufenpreise {preise} · Summe {ach['summe']} – {ach['beschreibung']}")
+
+
 # 1 Bauteile
 d = lade("bauteile")
 w("## 1. Bauteile (80) nach Kategorie\n")
@@ -46,6 +75,11 @@ for kat in sorted(gr):
         lim = "unbegrenzt" if lim == "inf" else lim
         crew = "keine" if crew in ("-", "") else crew
         w(f"\t\t- frei ab {frei} · Preis {zahl(preis)} · Faktor ×{zahl(fak)} · Limit {lim} · Crew {crew}")
+        if flags.get(n):
+            w("\t\t- Status: " + ", ".join(flags[n]).replace("Retired", "ausgemustert").replace("Hidden from shop", "nicht im Baumenü")
+              .replace("Nile trader blueprint", "Blaupause vom Händler").replace("Grand Pyramid only", "nur Grand")
+              .replace("Belt piece", "Bandteil").replace("Power piece", "Antriebsteil"))
+        stufen_zeilen(n)
 
 # 2 Upgrades
 d = lade("upgrades")
@@ -60,6 +94,15 @@ for g in sorted(gr):
         w(f"\t- **{n}** – {st} Stufen")
         w(f"\t\t- Endwert: {end}")
         w(f"\t\t- Kosten: erste Stufe {zahl(k1)}, gesamt {zahl(kg)}")
+        for quelle, key in ((rech["t"], "Team"), (rech["p"], "Persönlich")):
+            if g != key:
+                continue
+            for q in quelle:
+                if q["n"] == n.replace(" (alt)", ""):
+                    for i, lv in enumerate(q["lv"]):
+                        preis = q["c"][i] if "c" in q and isinstance(q["c"], list) else lv.get("c")
+                        frei = f", ab {zahl(lv['ul'])} Steinen" if lv.get("ul") else ""
+                        w(f"\t\t- Stufe {i + 1} **{lv['n']}** ({zahl(preis)} Münzen{frei}): {lv['d']}")
 
 # 3 Schichten
 d = lade("schichten")
@@ -155,6 +198,32 @@ for kanal, vs in reihe:
     w(f"- **{kanal}** – {zahl(summe)} Aufrufe in {len(vs)} Video(s)")
     for vid, titel, _, laenge, auf in vs:
         w(f"\t- „{titel}“ ({laenge}, {zahl(auf)}) – `{vid}`")
+
+# 10 Rechenregeln + Pyramiden-Daten aus dem Fan-Rechner
+pr, pc, pg = rech["py"]["pr"], rech["py"]["c"], rech["py"]["g"]
+w("\n## 10. Rechenregeln, Meilensteine und Pyramiden-Daten (Fan-Rechner v0.44.0)\n")
+w("- **Quelle**: Datenblock des Rechners auf howtheybuilt.wiki (`daten/wiki_rechner.json`); enthält ausgemusterte und versteckte Einträge – wirkt wie aus den Spieldaten gezogen.")
+w("- **Preis des n-ten Stücks**: Grundpreis × Faktor^(Anzahl schon gebaut), Faktor als 32-Bit-Float, Ergebnis auf ganze Münzen gerundet (bei ,5 zur geraden Zahl); Verkauf erstattet 50 %.")
+w("- **Upgrades**: feste Preisliste je Stufe (keine Formel) – siehe Abschnitt 1 und 2.")
+for name, py in (("Classic", pc), ("Grand", pg)):
+    w(f"- **{name}-Pyramide**: {py['bs']}×{py['bs']}, {py['lc']} Schichten, {zahl(py['tb'])} Steine, Außenring der ersten Schicht {zahl(py['ex'])}" +
+      (" · alle Baupläne und der Shabti-Markt ab dem ersten Stein offen" if py["all"] else ""))
+    w(f"\t- Steinzahl-Meilensteine ({len(py['ms'])}): " + ", ".join(zahl(x) for x in py["ms"]))
+    w("\t- Münzen je gesetztem Lehmstein, Schicht 1 → oben: " + " ".join(str(x) for x in py["bv"]) + " (Schlussstein 100)")
+    w("\t- Höhen-Banner: " + " · ".join(f"Schicht {a} „{b}“ ({c})" for a, b, c in py["lt"]))
+w("- **Prestige-Konstanten**")
+w(f"\t- Steinpunkte Lehm/poliert/glasiert/Gold: {' / '.join(str(x) for x in pr['kp'])} · Gravur Anzahl × Qualität × {pr['gpq']}")
+w(f"\t- Außenring poliert/glasiert/Gold {pr['rpp']}/{pr['rgp']}/{pr['rop']} je Stein + {pr['rf']} je fertigem Ring · gravierter Ring {pr['crp']} je Stein, Fries ×{zahl(pr['frf'])}")
+w(f"\t- Frieze Master ab {pr['frm']} Steinen, {pr['frp']} je Stein · Zebra ab {pr['zml']} Schichten, {zahl(pr['zpl'])} je Schicht")
+w(f"\t- Schlussstein {zahl(pr['pcp'])}, golden {zahl(pr['gcp'])} · Mirror Finish +{zahl(pr['mp'])} und ×{zahl(pr['mm'])} · Golden Skin +{zahl(pr['gsp'])} und ×{pr['gsm']} · Golden Tip (oberste {pr['gtl']} Schichten) +{zahl(pr['gtp'])} und ×{zahl(pr['gtm'])}")
+w(f"\t- **Zeitstufe**: effektive Stunden = Spielzeit × (Crew / {pr['cref']})^{zahl(pr['cexp'])}; Grenzen " +
+  " · ".join(f"{t['t']} ≤ {t['mh'] if t['mh'] < 1e6 else '∞'} h → ×{zahl(t['m'])}" for t in pr["tt"]))
+w("\t- **Größen-Skalierung**: Grand-Grenzen (Zeitstufen und Ränge) × Steinzahl Grand/Classic = 105.995/23.426 = 4,525; Rang wird mit Punkte ÷ 4,525 bestimmt.")
+w("\t- Ränge: " + " · ".join(f"{r['g']} {r['t']} ab {zahl(r['mp'])}" for r in pr["rk"]))
+w("\t- Faktoren werden multipliziert, auf 5 Nachkommastellen gerundet, dann Punkte × Faktor auf ganze Zahl (bei ,5 zur geraden).")
+w("\t- Awards mit Mindestbedingung: " + " · ".join(f"{a['t']} {zahl(a['pts'])}" + (f" (ab {a['mp']} Spielern)" if a['mp'] > 1 else "") +
+  (f" (ab Wert {zahl(a['mv'])})" if a['mv'] > 1 else "") for a in pr["aw"]))
+w("\t- Platzierungen: " + " · ".join(f"{x['t']} ab {int(x['ms'] * 100)} % → ×{zahl(x['m'])}" for x in pr["wf"]))
 
 with open(ziel, "w", encoding="utf-8", newline="\n") as f:
     f.write("\n".join(o) + "\n")

@@ -75,6 +75,6 @@ Muster: **dicht am Anfang** (alle 50–100 Steine etwas Neues), dann alle ~500�
 ## Geldkurve
 
 - Erster Stein 1–2 Münzen, Gebäudepreise beginnen bei 12–60 → nach 10–30 Steinen das erste Upgrade.
-- Meilenstein-Boni (solo): 160 / 240 / 320 Münzen bei 100 / 250 / 450 Steinen – bezahlen den Start.
+- Meilenstein-Boni (Grand solo): 160 / 240 / 320 Münzen bei 100 / 250 / 450 Steinen – bezahlen den Start. Regel (10.12.): Steine seit letztem Meilenstein × Schichtwert × 1,6 (Schicht 1) bzw. 0,6 (danach), zu zweit ×4/3; Schicht-Abschluss ⌈0,8 × Schichtsteine × Schichtwert⌉ (02 §2).
 - Preisfaktor je weiterem Exemplar 1,02 (Rampe) bis 2,0 (Katze); typisch 1,2–1,4. Monumente einmalig.
 - Einnahme-Multiplikatoren stapeln: Lagenwert (1→10) × Sorte (1/2/5/30) × Sphinx (bis ×3,3) × Gravur (bis ×3). Ein Endspiel-Goldstein zahlt ~270–300 Münzen statt 2 → 150-facher Zuwachs, Spielergeld bis 11 Mio.

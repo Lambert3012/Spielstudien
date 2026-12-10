@@ -1,0 +1,4367 @@
+{
+ "_hinweis": "Alle 80 Bauteile mit Upgrade-Stufen, ausgelesen 10.12.2026 von howtheybuilt.wiki (Fan-Seite, nennt 'Game data v0.44.0', Methode nicht angegeben). Sekundärquelle: Werte gegen Guide/Frames geprüft, Abgleich in pyramids/notizen/wiki-abgleich-2026-12-10.md.",
+ "bauteile": [
+  {
+   "name": "Architect's Table",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Architect's Table Copy link Copy page URL: Pyramid Buildable Grand Pyramid only Grand Pyramid only. Tap [E] at the table: see every line of the prestige your pyramid would score if it were crowned now, and how far it is toward Golden Skin, Mirror Finish, the Golden Tip, dressed rings and the next rank. Study your pyramid's prestige score and plan for the best combos.",
+   "spezifikation": {
+    "Tab": "le Copy link Copy page URL: Pyramid Buildable Grand Pyramid only Grand Pyramid only. Tap [E] at the table: see every line of the prestige your pyramid would score if it were crowned now, and how far it is toward Golden Skin, Mirror Finish, the Golden Tip, dressed rings and the next rank. Study your pyramid's prestige score and plan for the best combos. Specs Copy Costs Pyramid Unlock Guides Related Game Specifications Specifications Game data v0.44.0",
+    "Kind": "Buildable Tab Pyramid",
+    "Unlock threshold": "Start",
+    "Unit cost": "400 coins",
+    "Cost growth": "×1.25",
+    "Max count": "4",
+    "Carry speed": "80%",
+    "Sell refund": "50% Flags Grand Pyramid only"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/architects-table/"
+  },
+  {
+   "name": "Bastet, the Temple Cat",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Bastet, the Temple Cat Copy link Copy page URL: Fun & Chaos Buildable Yes, you can pet the cat. While she purrs, molds within 4 m dry 50% faster. Don't overdo it. Pet the cat; her purring dries nearby molds faster.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "250 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×2",
+    "Max count": "3",
+    "Carry speed": "95%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 250 bricks (1.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Aura",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "750",
+     "beschreibung": "How far her calm reaches.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.4",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.75",
+       "preis": "600",
+       "summe": "750"
+      }
+     ]
+    },
+    {
+     "achse": "Purr",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "1,500",
+     "beschreibung": "Extra drying from her purring.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/bastet/"
+  },
+  {
+   "name": "Merger",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Merger Copy link Copy page URL: Belts Belt piece Belt piece Joins belts coming in from the left, the right and behind into one line out front, taking turns fairly. Drop it on a belt to swap it in; a free side facing a building pulls from it. Joins up to three belts into one, taking turns.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "600 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Reed Belt",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Belt piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 600 bricks (2.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/belt-merger/"
+  },
+  {
+   "name": "Belt Ramp",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Belt Ramp Copy link Copy page URL: Belts Belt piece Belt piece Carries a belt up one pyramid step (1.2 m) — up a tread's face, or from one raised level to the next. 1 wide, 2 long. R turns it. Carries a belt up or down one pyramid step.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "Start",
+    "Unit cost": "15 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Reed Belt",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Belt piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/belt-ramp/"
+  },
+  {
+   "name": "Sorter",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sorter Copy link Copy page URL: Belts Belt piece Belt piece Sends each kind of brick, clay or gold to the exit you choose: front, left or right. Drop it on a belt to swap it in; [F] sets its exits. Sends each kind to the exit you choose.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "1,200 bricks",
+    "Unit cost": "90 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Reed Belt",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Belt piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,200 bricks (5.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/belt-sorter/"
+  },
+  {
+   "name": "Splitter",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Splitter Copy link Copy page URL: Belts Belt piece Belt piece Deals a belt's items out front, left and right in turn, skipping full or jammed outputs. Drop it on a belt to swap it in. Deals a belt's items out front, left and right.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "600 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Reed Belt",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Belt piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 600 bricks (2.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/belt-splitter/"
+  },
+  {
+   "name": "Stacker",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Stacker Copy link Copy page URL: Belts Belt piece Belt piece Gathers what the belt brings into one pile and sends it on once the pile is full. [F] sets how full: 10 to 100 % of a full pile. Drop it on a belt to swap it in. Gathers what arrives into full piles, then sends them on.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "1,200 bricks",
+    "Unit cost": "90 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Reed Belt",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Belt piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,200 bricks (5.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/belt-stacker/"
+  },
+  {
+   "name": "Brick Crate",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Brick Crate Copy link Copy page URL: Hauling Buildable Holds 40 bricks ( [F] upgrades it to 250). [LMB] puts bricks in, [RMB] takes a stack out. Ready molds beside it drop theirs in. Stores 40 bricks; ready molds beside it drop theirs in.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "150 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1.1",
+    "Max count": "60",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 150 bricks (0.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,980",
+     "beschreibung": "Bricks it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "40 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "80 bricks",
+       "preis": "80",
+       "summe": "80"
+      },
+      {
+       "stufe": 3,
+       "wert": "150 bricks",
+       "preis": "400",
+       "summe": "480"
+      },
+      {
+       "stufe": 4,
+       "wert": "250 bricks",
+       "preis": "1,500",
+       "summe": "1,980"
+      }
+     ]
+    },
+    {
+     "achse": "Collect radius",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "600",
+     "beschreibung": "Ready bricks it gathers on its own.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2.2 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 m",
+       "preis": "100",
+       "summe": "100"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 m",
+       "preis": "500",
+       "summe": "600"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/brick-crate/"
+  },
+  {
+   "name": "Brick Loader",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Brick Loader Copy link Copy page URL: Hauling Buildable Retired Hidden from shop Retired: belts pull the bricks of ready molds and crates by themselves now. A Brick Loader from an old save is refunded in full and its basket is dropped where it stood. Retired: Belts pull from molds and crates by themselves now.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "350 bricks",
+    "Unit cost": "120 coins",
+    "Cost growth": "×1.2",
+    "Max count": "30",
+    "Carry speed": "75%",
+    "Sell refund": "50% Flags Retired Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 350 bricks (1.5% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Pull",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "850",
+     "beschreibung": "Bricks per pull.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "8 bricks",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "16 bricks",
+       "preis": "700",
+       "summe": "850"
+      }
+     ]
+    },
+    {
+     "achse": "Interval",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "850",
+     "beschreibung": "Seconds between pulls.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "0.5 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "0.35 s",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.25 s",
+       "preis": "700",
+       "summe": "850"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/brick-loader/"
+  },
+  {
+   "name": "Brick Press",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Brick Press Copy link Copy page URL: Clay & Molds Buildable Nile trader blueprint A trader's screw press that squeezes clay straight into bricks: no molds, no drying. 900 g of clay a brick; it needs a shaft at 8 rpm or more. Squeezes clay straight into bricks. No molds, no wait.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "Start",
+    "Unit cost": "3,000 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50% Flags Nile trader blueprint Trader blueprint Brick Press"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "16 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "8 rpm",
+    "Requires shaft power": "Yes",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Tray",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "Pressed bricks its tray holds before it stops.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "16 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "40 bricks",
+       "preis": "1,500",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/brick-press/"
+  },
+  {
+   "name": "Brick Trebuchet",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Brick Trebuchet Copy link Copy page URL: Fun & Chaos Pyramid Buildable Load it with bricks, then LAUNCH: volleys of up to 12 land in empty spots up to 63 m away, but only 3 steps above it. Two Shabti gunners or a shaft fire it by itself. Lobs volleys of bricks straight onto the pyramid.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos Also listed in Pyramid",
+    "Unlock threshold": "1,200 bricks",
+    "Unit cost": "1,000 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "65%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "10 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,200 bricks (5.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "4,500",
+     "beschreibung": "Bricks it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "1,000",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.5",
+       "preis": "3,500",
+       "summe": "4,500"
+      }
+     ]
+    },
+    {
+     "achse": "Volley",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,600",
+     "beschreibung": "Bricks per volley.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2",
+       "preis": "2,000",
+       "summe": "2,600"
+      }
+     ]
+    },
+    {
+     "achse": "Gunners",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "8,000",
+     "beschreibung": "Shabti gunners it seats — each extra gunner adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 gunners",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 gunners",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 gunners",
+       "preis": "6,000",
+       "summe": "8,000"
+      }
+     ]
+    },
+    {
+     "achse": "Range",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "12.0K",
+     "beschreibung": "How far it throws.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.3",
+       "preis": "3,000",
+       "summe": "3,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.65",
+       "preis": "9,000",
+       "summe": "12.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/brick-trebuchet/"
+  },
+  {
+   "name": "Clay Bucket",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Personal Upgrade",
+    "Tab": "Personal upgrades",
+    "Unlock threshold": "Start Levels 6 First level cost 35 coins Max level cost 180K coins All levels total 297K coins"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/clay-bucket/"
+  },
+  {
+   "name": "Clay Catapult",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Clay Catapult Copy link Copy page URL: Fun & Chaos Buildable Load it with clay, then FIRE: it splats the lot into the biggest bunch of empty molds in range. A Shabti gunner or a shaft fires it by itself. Splats clay into a bunch of empty molds at once, or into a sifter that needs it.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "1,000 bricks",
+    "Unit cost": "700 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "6 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,000 bricks (4.3% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "3,200",
+     "beschreibung": "Clay it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "700",
+       "summe": "700"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.5",
+       "preis": "2,500",
+       "summe": "3,200"
+      }
+     ]
+    },
+    {
+     "achse": "Range",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "3,800",
+     "beschreibung": "How far it throws.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.35",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.8",
+       "preis": "3,000",
+       "summe": "3,800"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/clay-catapult/"
+  },
+  {
+   "name": "Clay Dredge",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Clay Dredge Copy link Copy page URL: Clay & Molds Buildable The Mud Wheel's big brother. Drive it with a shaft or Shabti runners: it digs 72 kg of mud a minute into molds, hoppers and belts. Undriven it does nothing. Mud wheel's big brother: drive it, feed a factory.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "6,000 bricks",
+    "Unit cost": "3,000 coins",
+    "Cost growth": "×1.5",
+    "Max count": "16",
+    "Carry speed": "55%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "10 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 6,000 bricks (26% complete)",
+   "upgrade_achsen": [
+    {
+     "achse": "Dredge output",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "36.0K",
+     "beschreibung": "Clay it digs per unit of drive (1,200 g/s at drive ×1 as bought).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "3,000",
+       "summe": "3,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2",
+       "preis": "9,000",
+       "summe": "12.0K"
+      },
+      {
+       "stufe": 4,
+       "wert": "×3",
+       "preis": "24.0K",
+       "summe": "36.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Trough",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "6,500",
+     "beschreibung": "Clay its trough holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "40 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "80 kg",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "160 kg",
+       "preis": "5,000",
+       "summe": "6,500"
+      }
+     ]
+    },
+    {
+     "achse": "Pour reach",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "How far it pours clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3.5 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "4.5 m",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "6 m",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    },
+    {
+     "achse": "Lob interval",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "3,800",
+     "beschreibung": "Seconds between the trough's lobs into molds and hoppers.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "0.4 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "0.25 s",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.15 s",
+       "preis": "3,000",
+       "summe": "3,800"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/clay-dredge/"
+  },
+  {
+   "name": "Clay Hopper",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Clay Hopper Copy link Copy page URL: Clay & Molds Buildable Dump all your clay in at once (holds 20 kg). It lobs clay into every empty mold within 3.5 m — even molds riding past on a belt — and loads a catapult when no mold needs clay. Swallows 20 kg of clay and lobs it into nearby molds.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×1.25",
+    "Max count": "30",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "4,100",
+     "beschreibung": "Clay it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "20 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "40 kg",
+       "preis": "200",
+       "summe": "200"
+      },
+      {
+       "stufe": 3,
+       "wert": "80 kg",
+       "preis": "900",
+       "summe": "1,100"
+      },
+      {
+       "stufe": 4,
+       "wert": "160 kg",
+       "preis": "3,000",
+       "summe": "4,100"
+      }
+     ]
+    },
+    {
+     "achse": "Lob interval",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "4,750",
+     "beschreibung": "Seconds between clay lobs into molds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "0.6 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "0.45 s",
+       "preis": "250",
+       "summe": "250"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.3 s",
+       "preis": "1,000",
+       "summe": "1,250"
+      },
+      {
+       "stufe": 4,
+       "wert": "0.2 s",
+       "preis": "3,500",
+       "summe": "4,750"
+      }
+     ]
+    },
+    {
+     "achse": "Lob reach",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "How far it lobs clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3.5 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "4.5 m",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "6 m",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/clay-hopper/"
+  },
+  {
+   "name": "Conga Drum",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Conga Drum Copy link Copy page URL: Fun & Chaos Buildable A darbuka. Pick it up with [E] and play it with [LMB]: nearby Shabti drop everything and conga behind you. [LMB] again and they stop. Beat it and the Shabti conga behind you.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "200 bricks",
+    "Unit cost": "60 coins",
+    "Cost growth": "×1.25",
+    "Max count": "6",
+    "Carry speed": "100%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 200 bricks (0.9% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/conga-drum/"
+  },
+  {
+   "name": "Conveyor Spool ×10",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Conveyor Spool ×10 Copy link Copy page URL: Belts Buildable Hidden from shop A reel of 10 conveyor belts: hold it and click to lay belt after belt in a row — no walking back to the Bazaar. Q puts the reel down.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Belts",
+    "Unlock threshold": "350 bricks",
+    "Unit cost": "50 coins",
+    "Cost growth": "×1",
+    "Max count": "400 Requires item Conveyor Belt",
+    "Carry speed": "80%",
+    "Sell refund": "50% Flags Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 350 bricks (1.5% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/conveyor-spool/"
+  },
+  {
+   "name": "Conveyor Belt",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Conveyor Belt Copy link Copy page URL: Belts Buildable Hidden from shop 2 m of belt. Put molds on it and they ride to the end. Belts placed end to end join up and can turn corners.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Belts",
+    "Unlock threshold": "350 bricks",
+    "Unit cost": "6 coins",
+    "Cost growth": "×1",
+    "Max count": "400 Required by Conveyor Spool ×10",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 350 bricks (1.5% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/conveyor/"
+  },
+  {
+   "name": "Extra Hands",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Personal Upgrade",
+    "Tab": "Personal upgrades",
+    "Unlock threshold": "120 bricks Levels 4 First level cost 300 coins Max level cost 45.0K coins All levels total 59.8K coins"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/extra-hands/"
+  },
+  {
+   "name": "Geared Hand",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Geared Hand Copy link Copy page URL: Hauling Buildable A powered bronze claw: it lifts ready bricks out of the molds in its area, 3 m in front of it, into its tray. Needs a turning shaft; [F] upgrades reach and tray. A powered claw that plucks bricks out of the molds in front of it.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "3,200 bricks",
+    "Unit cost": "1,800 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "8 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "Yes",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,200 bricks (14% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Reach",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "6,500",
+     "beschreibung": "The size of its work area ahead (the area moves further out as it grows).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4.5 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "6 m",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "7.5 m",
+       "preis": "5,000",
+       "summe": "6,500"
+      }
+     ]
+    },
+    {
+     "achse": "Tray",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "3,800",
+     "beschreibung": "Bricks its tray holds before it stops grabbing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "24 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "60 bricks",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "120 bricks",
+       "preis": "3,000",
+       "summe": "3,800"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/geared-hand/"
+  },
+  {
+   "name": "Glaze Kiln",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Glaze Kiln Copy link Copy page URL: Refining Buildable Fires POLISHED bricks into turquoise glaze: glazed bricks pay ×5 when placed. Belt polished bricks in and glazed ones out; a Shabti or a shaft fires faster. Fires polished bricks into turquoise glaze: ×5.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Refining",
+    "Unlock threshold": "2,601 bricks",
+    "Unit cost": "2,000 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "65%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "4 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+50% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,601 bricks (11% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Glaze time",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "29.0K",
+     "beschreibung": "Seconds per brick.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3 s/brick",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "2 s/brick",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "1.4 s/brick",
+       "preis": "7,000",
+       "summe": "9,000"
+      },
+      {
+       "stufe": 4,
+       "wert": "0.9 s/brick",
+       "preis": "20.0K",
+       "summe": "29.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Batch",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "21.5K",
+     "beschreibung": "Bricks per firing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "20 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "30 bricks",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "45 bricks",
+       "preis": "5,000",
+       "summe": "6,500"
+      },
+      {
+       "stufe": 4,
+       "wert": "60 bricks",
+       "preis": "15.0K",
+       "summe": "21.5K"
+      }
+     ]
+    },
+    {
+     "achse": "Crew",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "4,000",
+     "beschreibung": "Shabti seats it offers — each extra Shabti adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 seats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 seats",
+       "preis": "4,000",
+       "summe": "4,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/glaze-kiln/"
+  },
+  {
+   "name": "Gold Coffer",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Gold Coffer Copy link Copy page URL: Gold Buildable A chest for gold chips (300 to start). [LMB] puts, [RMB] takes; belts fill it and pull from it. A sturdy chest that keeps gold chips safe.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Gold",
+    "Unlock threshold": "5,002 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×1.2",
+    "Max count": "20",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 5,002 bricks (21% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "4,000",
+     "beschreibung": "Gold chips it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "300 chips",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "800 chips",
+       "preis": "200",
+       "summe": "200"
+      },
+      {
+       "stufe": 3,
+       "wert": "2,000 chips",
+       "preis": "800",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 4,
+       "wert": "5,000 chips",
+       "preis": "3,000",
+       "summe": "4,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/gold-coffer/"
+  },
+  {
+   "name": "Rocker Cradle",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Rocker Cradle Copy link Copy page URL: Gold Buildable Sifts clay for GOLD by itself while two Shabti rock it, or a shaft drives it. Slower than a Sifting Tray, but hands-free. Belt clay in and chips out. Sifts clay for gold hands-free while Shabti rock it.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Gold",
+    "Unlock threshold": "9,236 bricks",
+    "Unit cost": "2,500 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "65%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "6 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 9,236 bricks (39% complete)",
+   "upgrade_achsen": [
+    {
+     "achse": "Rocking speed",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "26.0K",
+     "beschreibung": "How fast its Shabti rock the cradle and wash the clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2",
+       "preis": "6,000",
+       "summe": "8,000"
+      },
+      {
+       "stufe": 4,
+       "wert": "×3",
+       "preis": "18.0K",
+       "summe": "26.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Gold per kg",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "7,500",
+     "beschreibung": "Average gold chips in a kilo of clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3.0 chips/kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3.4 chips/kg",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "3.8 chips/kg",
+       "preis": "6,000",
+       "summe": "7,500"
+      }
+     ]
+    },
+    {
+     "achse": "Clay bin",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "2,500",
+     "beschreibung": "Clay waiting to be sifted.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "12 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "24 kg",
+       "preis": "500",
+       "summe": "500"
+      },
+      {
+       "stufe": 3,
+       "wert": "48 kg",
+       "preis": "2,000",
+       "summe": "2,500"
+      }
+     ]
+    },
+    {
+     "achse": "Bowl",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,900",
+     "beschreibung": "Chips the bowl holds before the washing stops.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "120 chips",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "250 chips",
+       "preis": "400",
+       "summe": "400"
+      },
+      {
+       "stufe": 3,
+       "wert": "500 chips",
+       "preis": "1,500",
+       "summe": "1,900"
+      }
+     ]
+    },
+    {
+     "achse": "Crew",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "12.0K",
+     "beschreibung": "Shabti seats it offers — each extra Shabti adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 seats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 seats",
+       "preis": "3,000",
+       "summe": "3,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 seats",
+       "preis": "9,000",
+       "summe": "12.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/gold-cradle/"
+  },
+  {
+   "name": "Goldsmith's Crucible",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Goldsmith's Crucible Copy link Copy page URL: Gold Buildable Melts gold chips over bricks: GOLDEN bricks pay ×30 when placed. Blow on the fire [RMB] together: white-hot pours use 25 % less gold. Gilds bricks with molten gold: worth ×30 placed.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Gold",
+    "Unlock threshold": "5,002 bricks",
+    "Unit cost": "1,500 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "65%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Touched by Ra — Put a golden brick into the pyramid.",
+   "freischaltung_classic": "Unlocks at 5,002 bricks (21% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Crucible",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "3,800",
+     "beschreibung": "Molten gold the pot holds, and the gold chips its dish takes (both grow together).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "40 chips of gold",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "80 chips of gold",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "160 chips of gold",
+       "preis": "3,000",
+       "summe": "3,800"
+      }
+     ]
+    },
+    {
+     "achse": "Pour time",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "5,000",
+     "beschreibung": "Seconds per gilded brick.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "1.5 s",
+       "preis": "1,000",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "1 s",
+       "preis": "4,000",
+       "summe": "5,000"
+      }
+     ]
+    },
+    {
+     "achse": "Heat loss",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "3,100",
+     "beschreibung": "Heat the fire loses every second.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4%/s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3%/s",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "2%/s",
+       "preis": "2,500",
+       "summe": "3,100"
+      }
+     ]
+    },
+    {
+     "achse": "Brick bins",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,500",
+     "beschreibung": "Bricks waiting to be gilded and golden ones waiting to be taken.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×2",
+       "preis": "500",
+       "summe": "500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×4",
+       "preis": "2,000",
+       "summe": "2,500"
+      }
+     ]
+    },
+    {
+     "achse": "Crew",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "6,500",
+     "beschreibung": "Shabti seats it offers — each extra Shabti adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 seats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 seats",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 seats",
+       "preis": "5,000",
+       "summe": "6,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/gold-crucible/"
+  },
+  {
+   "name": "Gym Gear",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Personal Upgrade",
+    "Tab": "Personal upgrades",
+    "Unlock threshold": "Start Levels 5 First level cost 60 coins Max level cost 40.0K coins All levels total 47.9K coins Flags Hidden from shop Team upgrade Gym Gear (5 levels)"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/gym-gear/"
+  },
+  {
+   "name": "Hand Crank",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Hand Crank Copy link Copy page URL: Power Buildable Hold [LMB] to crank, or seat a Shabti: 64 Stress at 8 rpm, enough for one Polishing Wheel. Run a shaft from it to a machine. Crank it: turns a shaft at 8 rpm, 64 stress.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Power",
+    "Unlock threshold": "2,500 bricks",
+    "Unit cost": "120 coins",
+    "Cost growth": "×1.05",
+    "Max count": "16",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Generator",
+    "Stress capacity": "8 (Stress / 1 rpm)",
+    "Base speed": "8 rpm",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,500 bricks (11% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/hand-crank/"
+  },
+  {
+   "name": "Papyrus Hand Fan",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Personal Upgrade",
+    "Tab": "Personal upgrades",
+    "Unlock threshold": "Start Levels 2 First level cost 15 coins Max level cost 3,000 coins All levels total 3,015 coins"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/hand-fan/"
+  },
+  {
+   "name": "Kiln",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Kiln Copy link Copy page URL: Clay & Molds Buildable A roaring little oven: molds within 2.4 m of it dry 4× as fast. Stacks with fans (less each). A cosy oven: molds within 2.4 m of it dry 4× as fast.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "800 bricks",
+    "Unit cost": "1,200 coins",
+    "Cost growth": "×1.35",
+    "Max count": "20",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 800 bricks (3.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Heat",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "17.0K",
+     "beschreibung": "Extra drying speed for molds around it.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "+300% drying",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "+400% drying",
+       "preis": "1,000",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "+550% drying",
+       "preis": "4,000",
+       "summe": "5,000"
+      },
+      {
+       "stufe": 4,
+       "wert": "+750% drying",
+       "preis": "12.0K",
+       "summe": "17.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Heat radius",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "12.8K",
+     "beschreibung": "How far its heat reaches.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.2",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.45",
+       "preis": "3,000",
+       "summe": "3,800"
+      },
+      {
+       "stufe": 4,
+       "wert": "×1.7",
+       "preis": "9,000",
+       "summe": "12.8K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/kiln/"
+  },
+  {
+   "name": "Long Arms",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Personal Upgrade",
+    "Tab": "Personal upgrades",
+    "Unlock threshold": "Start Levels 4 First level cost 25 coins Max level cost 20.0K coins All levels total 20.6K coins"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/long-arms/"
+  },
+  {
+   "name": "Lunch Hearth",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Lunch Hearth Copy link Copy page URL: Rest & Gym Buildable A hearth with a double Turkish teapot. Tap [E] to brew two ingredients into a drink, then serve the tray round: every glass is a blessing (with a side effect). Brew drinks, serve the crew. Every glass is a blessing.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "250 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×1.4",
+    "Max count": "6",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 250 bricks (1.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/lunch-hearth/"
+  },
+  {
+   "name": "Mason's Chisel",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Mason's Chisel Copy link Copy page URL: Pyramid Buildable Experimental. Aim at a brick and press [E]: strike in the gold, then pry it out. Free, but the brick is lost, and a brick laid in its place pays no coins. Knock a brick back out, for free. The brick is lost.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Pyramid",
+    "Unlock threshold": "300 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "100%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 300 bricks (1.3% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/masons-chisel/"
+  },
+  {
+   "name": "Meeting Gong",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Meeting Gong Copy link Copy page URL: Fun & Chaos Buildable Retired Hidden from shop A bronze gong with an alarm lamp. Tap [E] to call an EMERGENCY MEETING: every Shabti standing nearby drops everything and hurries over, the crew votes, and one of them is thrown out toward the Nile. It was not The Impostor. One Impostor remains. Tap E: EMERGENCY MEETING. One Shabti gets voted out. Retired: The Meeting Gong was taken down: the Shabti voted, and the gong was thrown out. Its coins came back.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "80 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Retired Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/meeting-gong/"
+  },
+  {
+   "name": "Mold Rack ×4",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Mold Rack ×4 Copy link Copy page URL: Clay & Molds Buildable Four molds in one: fill it with 2.4 kg of clay and collect four bricks at once. Too wide for belts. Four molds on one frame: four bricks per fill.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "60 bricks",
+    "Unit cost": "60 coins",
+    "Cost growth": "×1.08",
+    "Max count": "120",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 60 bricks (0.3% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/mold-rack/"
+  },
+  {
+   "name": "Clay Mold",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Clay Mold Copy link Copy page URL: Clay & Molds Buildable Pour in 600 g of clay to make a brick. Carry it anywhere — even onto a conveyor belt. Pour in clay, wait a bit, out pops a brick.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "Start",
+    "Unit cost": "12 coins",
+    "Cost growth": "×1.05",
+    "Max count": "250",
+    "Carry speed": "88%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Brick One — Put your first brick into the pyramid.",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/mold/"
+  },
+  {
+   "name": "Statue of Anubis",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Statue of Anubis Copy link Copy page URL: Monuments Buildable Fill it with 228 bricks: the whole team gets Walk & climb +12 % forever, more with better bricks. One per team. Fill it with bricks: the team walks and climbs faster.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Monuments",
+    "Unlock threshold": "1,500 bricks",
+    "Unit cost": "800 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "30%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,500 bricks (6.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Prayer mats",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "4,000",
+     "beschreibung": "Shabti who can kneel and pray here once it stands complete — each one strengthens its blessing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 mats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 mats",
+       "preis": "1,000",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 mats",
+       "preis": "3,000",
+       "summe": "4,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/monument-anubis/"
+  },
+  {
+   "name": "Colossus of Ramesses",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Colossus of Ramesses Copy link Copy page URL: Monuments Buildable Fill it with 755 bricks: the whole team gets Carry +3 bricks forever, more with better bricks. One per team. Fill it with bricks: everyone carries more bricks.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Monuments",
+    "Unlock threshold": "10,000 bricks",
+    "Unit cost": "6,000 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "30%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 10,000 bricks (43% complete) TALLER THAN THE PALMS!",
+   "upgrade_achsen": [
+    {
+     "achse": "Prayer mats",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "24.0K",
+     "beschreibung": "Shabti who can kneel and pray here once it stands complete — each one strengthens its blessing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 mats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 mats",
+       "preis": "6,000",
+       "summe": "6,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 mats",
+       "preis": "18.0K",
+       "summe": "24.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/monument-colossus/"
+  },
+  {
+   "name": "Obelisk of Ra",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Obelisk of Ra Copy link Copy page URL: Monuments Buildable Fill it with 151 bricks: the whole team gets Drying +25 % forever, more with better bricks. One per team. Fill it with bricks: molds dry faster forever.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Monuments",
+    "Unlock threshold": "500 bricks",
+    "Unit cost": "300 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "30%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 500 bricks (2.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Prayer mats",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "4,000",
+     "beschreibung": "Shabti who can kneel and pray here once it stands complete — each one strengthens its blessing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 mats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 mats",
+       "preis": "1,000",
+       "summe": "1,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 mats",
+       "preis": "3,000",
+       "summe": "4,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/monument-obelisk/"
+  },
+  {
+   "name": "Great Sphinx",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Great Sphinx Copy link Copy page URL: Monuments Buildable Fill it with 460 bricks: the whole team gets Coins per pyramid brick +15 % forever, more with better bricks. One per team. Fill it with bricks: pyramid bricks pay more coins.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Monuments",
+    "Unlock threshold": "6,000 bricks",
+    "Unit cost": "3,000 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "30%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Blessed — Complete a monument.",
+   "freischaltung_classic": "Unlocks at 6,000 bricks (26% complete)",
+   "upgrade_achsen": [
+    {
+     "achse": "Prayer mats",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "12.0K",
+     "beschreibung": "Shabti who can kneel and pray here once it stands complete — each one strengthens its blessing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 mats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 mats",
+       "preis": "3,000",
+       "summe": "3,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 mats",
+       "preis": "9,000",
+       "summe": "12.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/monument-sphinx/"
+  },
+  {
+   "name": "Temple of Ptah",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Temple of Ptah Copy link Copy page URL: Monuments Buildable Fill it with 407 bricks: the whole team gets Refining +25 % forever, more with better bricks. One per team. Fill it with bricks: refining runs faster forever.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Monuments",
+    "Unlock threshold": "3,000 bricks",
+    "Unit cost": "1,500 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "30%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,000 bricks (13% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Prayer mats",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "6,000",
+     "beschreibung": "Shabti who can kneel and pray here once it stands complete — each one strengthens its blessing.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 mats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 mats",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 mats",
+       "preis": "4,500",
+       "summe": "6,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/monument-temple/"
+  },
+  {
+   "name": "Mud Pile",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Mud Pile Copy link Copy page URL: Clay & Molds Hauling Buildable Stores 40 kg of clay ( [F] raises it). [LMB] tips your pot in, [RMB] fills it. Belts fill it and carry clay off; Shabti on Mud use it. Stores 40 kg of clay; belts fill it and carry it off.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds Also listed in Hauling",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "100 coins",
+    "Cost growth": "×1.2",
+    "Max count": "30",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "5,500",
+     "beschreibung": "Clay it stores.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "40 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "80 kg",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "160 kg",
+       "preis": "1,200",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 4,
+       "wert": "320 kg",
+       "preis": "4,000",
+       "summe": "5,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/mud-pile/"
+  },
+  {
+   "name": "Nile Mud Wheel",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Nile Mud Wheel Copy link Copy page URL: Clay & Molds Buildable Stand it in the clay pit: it scoops 15 kg of mud a minute and lobs it into molds within 3.5 m. Run inside it, or seat two Shabti, for 4× the mud. Scoops pit mud by itself and lobs it into molds.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "1,500 bricks",
+    "Unit cost": "500 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "60%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "6 (Stress / 1 rpm)",
+    "Reference speed": "32 rpm",
+    "Max effective speed": "32 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+300% (32 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,500 bricks (6.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Mud output",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "23.5K",
+     "beschreibung": "Clay it churns out of the Nile (250 g/s as bought).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.6",
+       "preis": "500",
+       "summe": "500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.6",
+       "preis": "2,000",
+       "summe": "2,500"
+      },
+      {
+       "stufe": 4,
+       "wert": "×4",
+       "preis": "6,000",
+       "summe": "8,500"
+      },
+      {
+       "stufe": 5,
+       "wert": "×5.5",
+       "preis": "15.0K",
+       "summe": "23.5K"
+      }
+     ]
+    },
+    {
+     "achse": "Trough",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,900",
+     "beschreibung": "Clay its trough holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "12 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "24 kg",
+       "preis": "400",
+       "summe": "400"
+      },
+      {
+       "stufe": 3,
+       "wert": "48 kg",
+       "preis": "1,500",
+       "summe": "1,900"
+      }
+     ]
+    },
+    {
+     "achse": "Pour reach",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "How far it pours clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3.5 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "4.5 m",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "6 m",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    },
+    {
+     "achse": "Lob interval",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "3,100",
+     "beschreibung": "Seconds between the trough's lobs into molds and hoppers.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "0.6 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "0.4 s",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.25 s",
+       "preis": "2,500",
+       "summe": "3,100"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/mud-wheel/"
+  },
+  {
+   "name": "Nile Quay",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Nile Quay Copy link Copy page URL: Hauling Buildable A dock where the trader's boat calls with rare goods: blueprints, blessings, team upgrades, Shabti, shoes and gloves. Tap [E] to trade. One per world. A dock where the trader's boat calls with rare goods. Maxed message: One quay is enough — the trader only calls at one",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "2,000 bricks",
+    "Unit cost": "1,500 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Down the Nile — Seal a trade with the Nile trader.",
+   "freischaltung_classic": "Unlocks at 2,000 bricks (8.5% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Trade cards",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "20.0K",
+     "beschreibung": "Trades the boat brings on each visit.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "3 cards",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "4 cards",
+       "preis": "5,000",
+       "summe": "5,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "5 cards",
+       "preis": "15.0K",
+       "summe": "20.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Wait between boats",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "16.0K",
+     "beschreibung": "How long until the next boat calls.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×0.8",
+       "preis": "4,000",
+       "summe": "4,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×0.65",
+       "preis": "12.0K",
+       "summe": "16.0K"
+      }
+     ]
+    },
+    {
+     "achse": "Mooring time",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "8,000",
+     "beschreibung": "How long the boat stays to trade.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "6,000",
+       "summe": "8,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/nile-quay/"
+  },
+  {
+   "name": "Overseer's Whip",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Overseer's Whip Copy link Copy page URL: Fun & Chaos Buildable Crack it with [LMB] at a Shabti crew: they work +50 % faster for a few seconds. Overdo it and they down tools in protest. Crack it at a crew: +50 % work. Overdo it: they protest.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "100 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "100%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 100 bricks (0.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/overseer-whip/"
+  },
+  {
+   "name": "Palm Flinger",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Palm Flinger Copy link Copy page URL: Fun & Chaos Buildable Hop in, bricks and all: the palm throws you onto the closest open gap of the pyramid, or as far as you set with [F]. Hold [LMB] to fling just the bricks. Hop in and get flung onto the pyramid, bricks and all.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "800 bricks",
+    "Unit cost": "120 coins",
+    "Cost growth": "×1.2",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 800 bricks (3.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Range",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "1,000",
+     "beschreibung": "How far it flings you.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.35",
+       "preis": "200",
+       "summe": "200"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.8",
+       "preis": "800",
+       "summe": "1,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/palm-flinger/"
+  },
+  {
+   "name": "Pharaoh's Horn",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Pharaoh's Horn Copy link Copy page URL: Fun & Chaos Buildable One blow: PHARAOH'S FAVOUR for the whole team — every mold dries 60% faster and everyone runs 20% faster for 45 s. Then the Pharaoh needs 3 minutes to recover. One blow: the whole team dries and runs faster.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "500 bricks",
+    "Unit cost": "350 coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 500 bricks (2.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Favour",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,500",
+     "beschreibung": "How long Pharaoh's favour lasts.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.35",
+       "preis": "500",
+       "summe": "500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.8",
+       "preis": "2,000",
+       "summe": "2,500"
+      }
+     ]
+    },
+    {
+     "achse": "Cooldown",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "3,000",
+     "beschreibung": "Time before it can sound again.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×0.8",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "×0.65",
+       "preis": "2,400",
+       "summe": "3,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/pharaohs-horn/"
+  },
+  {
+   "name": "Pharaoh's Litter",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Pharaoh's Litter Copy link Copy page URL: Fun & Chaos Buildable A gilded palanquin carried by up to four Shabti. Climb on with [E] and steer with WASD; crack the flail [LMB] to hurry them, but not too often. Four Shabti carry you; crack the flail to hurry them.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "250 coins",
+    "Cost growth": "×1.5",
+    "Max count": "2",
+    "Carry speed": "100%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/pharaohs-litter/"
+  },
+  {
+   "name": "Pharaoh's Treadmill",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Pharaoh's Treadmill Copy link Copy page URL: Rest & Gym Buildable Nile trader blueprint A gold-plated treadmill fit for a pharaoh: 2.5× training XP for players and Shabti alike. Tap W to run. A trader's blueprint. Gold-plated running: 2.5× training XP for all.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "Start",
+    "Unit cost": "300 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50% Flags Nile trader blueprint Trader blueprint Pharaoh's Treadmill"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Training XP",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "6,000",
+     "beschreibung": "XP gained on it (×2.5 built in: it's Pharaoh's).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "1,200",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 4,
+       "wert": "×2",
+       "preis": "4,500",
+       "summe": "6,000"
+      }
+     ]
+    },
+    {
+     "achse": "Lanes",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "Shabti that can train on it at once (one behind the other).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "1 trainees",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "2 trainees",
+       "preis": "1,500",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/pharaohs-treadmill/"
+  },
+  {
+   "name": "Pigeon Loft",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Pigeon Loft Copy link Copy page URL: Fun & Chaos Buildable Pigeons fly bricks one at a time onto the pyramid, 150 a minute, to any height within 42 m. No crew or power needed, and every brick pays the team. Run a belt into it (or unload a trolley) to keep it fed. Pigeons fly a steady stream of bricks, to any height.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "3,000 bricks",
+    "Unit cost": "2,000 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "60%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,000 bricks (13% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Flock",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "8,000",
+     "beschreibung": "How often its pigeons fly.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.2",
+       "preis": "6,000",
+       "summe": "8,000"
+      }
+     ]
+    },
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "6,500",
+     "beschreibung": "Bricks it holds.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×2",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×3",
+       "preis": "5,000",
+       "summe": "6,500"
+      }
+     ]
+    },
+    {
+     "achse": "Reach",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "10.0K",
+     "beschreibung": "How far its pigeons fly.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "2,500",
+       "summe": "2,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "7,500",
+       "summe": "10.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/pigeon-loft/"
+  },
+  {
+   "name": "Polishing Stone",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Polishing Stone Copy link Copy page URL: Refining Buildable Put mud bricks on it [LMB], tap [E] and scrub with the mouse: polished bricks pay ×2 when placed. A Shabti or a shaft polishes slowly by itself. Tap [E], scrub mud bricks shiny with the mouse: worth ×2 placed.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Refining",
+    "Unlock threshold": "300 bricks",
+    "Unit cost": "80 coins",
+    "Cost growth": "×1.2",
+    "Max count": "20",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "3 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 300 bricks (1.3% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Bins",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "500",
+     "beschreibung": "Bricks its input and output hold.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×2",
+       "preis": "100",
+       "summe": "100"
+      },
+      {
+       "stufe": 3,
+       "wert": "×4",
+       "preis": "400",
+       "summe": "500"
+      }
+     ]
+    },
+    {
+     "achse": "Scrub time",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "750",
+     "beschreibung": "Seconds per scrub.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "0.35 s",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "0.28 s",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.2 s",
+       "preis": "600",
+       "summe": "750"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/polishing-stone/"
+  },
+  {
+   "name": "Polishing Wheel",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Polishing Wheel Copy link Copy page URL: Refining Buildable Polishes mud bricks by itself (×2 value) while two Shabti push it, or a shaft turns it. Belt mud bricks in; a belt from its side takes the polished ones. Polishes mud bricks by itself while Shabti push.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Refining",
+    "Unlock threshold": "1,500 bricks",
+    "Unit cost": "900 coins",
+    "Cost growth": "×1.35",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "6 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 1,500 bricks (6.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Polish time",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "11.1K",
+     "beschreibung": "Seconds per brick.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 s/brick",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "1.4 s/brick",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "0.9 s/brick",
+       "preis": "2,500",
+       "summe": "3,100"
+      },
+      {
+       "stufe": 4,
+       "wert": "0.6 s/brick",
+       "preis": "8,000",
+       "summe": "11.1K"
+      }
+     ]
+    },
+    {
+     "achse": "Bins",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "1,500",
+     "beschreibung": "Bricks its input and output hold.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×2",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "×4",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    },
+    {
+     "achse": "Crew",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "10.5K",
+     "beschreibung": "Shabti seats it offers — each extra Shabti adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 seats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 seats",
+       "preis": "2,500",
+       "summe": "2,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 seats",
+       "preis": "8,000",
+       "summe": "10.5K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/polishing-wheel/"
+  },
+  {
+   "name": "Pot Bellows",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Pot Bellows Copy link Copy page URL: Clay & Molds Buildable A powered blower: molds in its 4 m cone dry +80 % faster and a crucible in it heats up. [R] aims it while you place it. Needs a turning shaft. Needs a turning shaft: molds in its cone dry faster.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "3,600 bricks",
+    "Unit cost": "900 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "4 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "4 rpm",
+    "Requires shaft power": "Yes",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,600 bricks (15% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Draught",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "5,200",
+     "beschreibung": "How hard it blows: the molds' drying bonus and the crucible's heat.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.3",
+       "preis": "1,200",
+       "summe": "1,200"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.6",
+       "preis": "4,000",
+       "summe": "5,200"
+      }
+     ]
+    },
+    {
+     "achse": "Cone",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "3,900",
+     "beschreibung": "How far its blast reaches.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "5.5 m",
+       "preis": "900",
+       "summe": "900"
+      },
+      {
+       "stufe": 3,
+       "wert": "7 m",
+       "preis": "3,000",
+       "summe": "3,900"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/pot-bellows/"
+  },
+  {
+   "name": "Speed Cogs",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Speed Cogs Copy link Copy page URL: Power Power piece Power piece Speeds the far side of a shaft up ×2, and each machine there uses twice the Stress. [F] slides the ratio from ÷2 to ×3; upgrades reach ×8. ×2 speed, ÷2 strength; [F] slides the ratio (×8 upgraded).",
+   "spezifikation": {
+    "Kind": "Power piece",
+    "Tab": "Power",
+    "Unlock threshold": "3,200 bricks",
+    "Unit cost": "80 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Shaft",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Power piece"
+   },
+   "antrieb": {},
+   "erfolge": "Spin Doctor — Turn a shaft at 32 rpm.",
+   "freischaltung_classic": "Unlocks at 3,200 bricks (14% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/power-cogs/"
+  },
+  {
+   "name": "Gearbox",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Gearbox Copy link Copy page URL: Power Power piece Power piece Turns a shaft line round a corner or branches it (all four sides). Lines put one in their corners by themselves; click one onto a shaft to branch there. Turns a shaft round a corner, or branches it.",
+   "spezifikation": {
+    "Kind": "Power piece",
+    "Tab": "Power",
+    "Unlock threshold": "2,500 bricks",
+    "Unit cost": "30 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Shaft",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Power piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,500 bricks (11% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/power-gearbox/"
+  },
+  {
+   "name": "Shaft Riser",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Shaft Riser Copy link Copy page URL: Power Power piece Power piece Carries shaft power up to a pyramid step or a platform deck: click it at the end of a shaft line beside the step. 40 a level. Carries shaft power up to the pyramid's steps.",
+   "spezifikation": {
+    "Kind": "Power piece",
+    "Tab": "Power",
+    "Unlock threshold": "3,000 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Requires item Shaft",
+    "Carry speed": "85%",
+    "Sell refund": "50% Flags Power piece"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,000 bricks (13% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/power-riser/"
+  },
+  {
+   "name": "Shaft",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Shaft Copy link Copy page URL: Power Power piece Carries turning from a crank, treadwheel or water wheel to machines with a black input box. Drag a line straight into a box; asking too much Stress slows it. Lay it from a crank or wheel to a machine's black box.",
+   "spezifikation": {
+    "Kind": "Power piece",
+    "Tab": "Power",
+    "Unlock threshold": "2,500 bricks",
+    "Unit cost": "4 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Required by Gearbox Shaft Riser Speed Cogs",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,500 bricks (11% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/power-shaft/"
+  },
+  {
+   "name": "Printing Press",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Printing Press Copy link Copy page URL: Refining Buildable A powered press that stamps a hieroglyph frieze into each brick (85 to 100 % quality), one every 10 s at 16 rpm. Needs a shaft; [F] upgrades it. A powered press that stamps fine carvings fast.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Refining",
+    "Unlock threshold": "6,000 bricks",
+    "Unit cost": "4,000 coins",
+    "Cost growth": "×1.35",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "12 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm",
+    "Minimum speed": "8 rpm",
+    "Requires shaft power": "Yes",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "Steady Chisel — Carve an engraving with a perfect 100 quality.",
+   "freischaltung_classic": "Unlocks at 6,000 bricks (26% complete)",
+   "upgrade_achsen": [
+    {
+     "achse": "Speed",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "10.5K",
+     "beschreibung": "How fast it presses (× bricks a minute at the same rpm).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "2,500",
+       "summe": "2,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.2",
+       "preis": "8,000",
+       "summe": "10.5K"
+      }
+     ]
+    },
+    {
+     "achse": "Stamp plate",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "8,000",
+     "beschreibung": "The lowest quality its plate cuts (the best is always 100 %).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "85 %",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "90 %",
+       "preis": "2,000",
+       "summe": "2,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "95 %",
+       "preis": "6,000",
+       "summe": "8,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/printing-press/"
+  },
+  {
+   "name": "Reed Belt",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Reed Belt Copy link Copy page URL: Belts Belt piece Drag a line of belt, corners and all: bricks, clay, molds and riders travel along it. A belt pointing into a machine feeds it, one pointing away pulls from it. Drag a line; bricks, clay and molds ride along it.",
+   "spezifikation": {
+    "Kind": "Belt piece",
+    "Tab": "Belts",
+    "Unlock threshold": "350 bricks",
+    "Unit cost": "3 coins",
+    "Cost growth": "×1",
+    "Max count": "Unlimited Required by Belt Ramp Merger Splitter Sorter Stacker",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Reed Highway — Have 100 belt tiles running in your world.",
+   "freischaltung_classic": "Unlocks at 350 bricks (1.5% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/reed-belt/"
+  },
+  {
+   "name": "Reed Lounger",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Reed Lounger Copy link Copy page URL: Rest & Gym Buildable A lion-legged day bed with a woven reed mat and a proper Egyptian headrest. Tap [E] to lie down and watch the sky: you cool off very fast (and snore). Any move key gets you up. One napper at a time. Lie down, watch the sky, cool off fast. Zzz.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "140 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/reed-lounger/"
+  },
+  {
+   "name": "Wide Scaffold Platform",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Wide Scaffold Platform Copy link Copy page URL: Pyramid Buildable A wide timber deck on a pyramid step, 4 × 4 m: room for bigger buildings up the pyramid. Clear it before taking it down. A double-width step deck for bigger buildings.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Pyramid",
+    "Unlock threshold": "600 bricks",
+    "Unit cost": "70 coins",
+    "Cost growth": "×1.08",
+    "Max count": "60",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 600 bricks (2.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/scaffold-platform-wide/"
+  },
+  {
+   "name": "Scaffold Platform",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Scaffold Platform Copy link Copy page URL: Pyramid Buildable A timber deck on a pyramid step, 2 × 4 m, half of it hanging over the step below. Walk onto it and build on it. Clear it before taking it down. A timber deck on a pyramid step to build on.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Pyramid",
+    "Unlock threshold": "600 bricks",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1.08",
+    "Max count": "60",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Ten Courses Up — Finish ten layers of the pyramid.",
+   "freischaltung_classic": "Unlocks at 600 bricks (2.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/scaffold-platform/"
+  },
+  {
+   "name": "Scribe's Bench",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Scribe's Bench Copy link Copy page URL: Refining Buildable Put a brick on it [LMB] and tap [E] to carve a drawing into it. Trace the faint hieroglyph with a steady hand: a master's carving pays up to ×3 placed. Carve bricks by hand (or a slow Shabti): ×3 for a master.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Refining",
+    "Unlock threshold": "1,500 bricks",
+    "Unit cost": "900 coins",
+    "Cost growth": "×1.35",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Scribe — Carve your first engraving at a Scribe's Bench.",
+   "freischaltung_classic": "Unlocks at 1,500 bricks (6.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/scribes-bench/"
+  },
+  {
+   "name": "Work Post",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Work Post Copy link Copy page URL: Hauling Buildable Carry Shabti here and press [LMB] to give them a job: haul, mud or build within its range. Tap [E] to change the job, [F] for more slots. Give your Shabti a job: haul, mud or build — even up on the pyramid by a crate.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "400 bricks",
+    "Unit cost": "250 coins",
+    "Cost growth": "×1.2",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 400 bricks (1.7% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Slots",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "3,550",
+     "beschreibung": "Shabti it can work with.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 slots",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 slots",
+       "preis": "250",
+       "summe": "250"
+      },
+      {
+       "stufe": 3,
+       "wert": "4 slots",
+       "preis": "800",
+       "summe": "1,050"
+      },
+      {
+       "stufe": 4,
+       "wert": "6 slots",
+       "preis": "2,500",
+       "summe": "3,550"
+      }
+     ]
+    },
+    {
+     "achse": "Work radius",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,300",
+     "beschreibung": "How far its Shabti roam.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "14 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "18 m",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "24 m",
+       "preis": "1,000",
+       "summe": "1,300"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/shabti-shrine/"
+  },
+  {
+   "name": "Sifting Tray",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sifting Tray Copy link Copy page URL: Gold Buildable Tip clay in and rock the tray with A / D in time with the water: gold chips surface. Belt clay in and chips out; a Shabti sifts too, more slowly. Rock clay in time with the water to pan for gold.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Gold",
+    "Unlock threshold": "5,002 bricks",
+    "Unit cost": "250 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Gold Fever — Hold gold chips in your hands.",
+   "freischaltung_classic": "Unlocks at 5,002 bricks (21% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Wash speed",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "6,900",
+     "beschreibung": "How fast the mud washes away at a full swirl.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "400",
+       "summe": "400"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "1,500",
+       "summe": "1,900"
+      },
+      {
+       "stufe": 4,
+       "wert": "×1.8",
+       "preis": "5,000",
+       "summe": "6,900"
+      }
+     ]
+    },
+    {
+     "achse": "Gold per kg",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "11.1K",
+     "beschreibung": "Average gold chips in a kilo of clay.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4.0 chips/kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "4.6 chips/kg",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "5.3 chips/kg",
+       "preis": "2,500",
+       "summe": "3,100"
+      },
+      {
+       "stufe": 4,
+       "wert": "6.0 chips/kg",
+       "preis": "8,000",
+       "summe": "11.1K"
+      }
+     ]
+    },
+    {
+     "achse": "Clay bin",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,000",
+     "beschreibung": "Clay waiting to be sifted.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "6 kg",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "12 kg",
+       "preis": "200",
+       "summe": "200"
+      },
+      {
+       "stufe": 3,
+       "wert": "24 kg",
+       "preis": "800",
+       "summe": "1,000"
+      }
+     ]
+    },
+    {
+     "achse": "Bowl",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "750",
+     "beschreibung": "Chips the bowl holds before the washing stops.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "60 chips",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "120 chips",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "250 chips",
+       "preis": "600",
+       "summe": "750"
+      }
+     ]
+    },
+    {
+     "achse": "Crew",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "Shabti seats it offers — each extra Shabti adds a little less (×1, +0.6, +0.4, +0.3).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "1 seats",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "2 seats",
+       "preis": "1,500",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/sifting-tray/"
+  },
+  {
+   "name": "Sledge Lift",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sledge Lift Copy link Copy page URL: Pyramid Buildable A hoist that hauls a cage up a pyramid face, carrying you and one building. Shuttle runs by itself, Manual goes where you send it; a shaft doubles its speed. A cage that hoists you and a building up a face.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Pyramid",
+    "Unlock threshold": "800 bricks",
+    "Unit cost": "200 coins",
+    "Cost growth": "×1.15",
+    "Max count": "16",
+    "Carry speed": "60%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Consumer",
+    "Stress load": "12 (Stress / 1 rpm)",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "16 rpm",
+    "Requires shaft power": "No",
+    "Speed boost": "+100% (16 rpm)"
+   },
+   "erfolge": "Above the Palms — Finish twenty layers of the pyramid.",
+   "freischaltung_classic": "Unlocks at 800 bricks (3.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Track height",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "5,150",
+     "beschreibung": "How many steps up the face the cage may climb (the column's blocks must be built).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "6 steps",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "10 steps",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "16 steps",
+       "preis": "500",
+       "summe": "650"
+      },
+      {
+       "stufe": 4,
+       "wert": "21 steps",
+       "preis": "1,500",
+       "summe": "2,150"
+      },
+      {
+       "stufe": 5,
+       "wert": "26 steps",
+       "preis": "3,000",
+       "summe": "5,150"
+      }
+     ]
+    },
+    {
+     "achse": "Winch speed",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,150",
+     "beschreibung": "How fast the cage travels.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.5",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "×2.2",
+       "preis": "500",
+       "summe": "650"
+      },
+      {
+       "stufe": 4,
+       "wert": "×3",
+       "preis": "1,500",
+       "summe": "2,150"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/sledge-lift/"
+  },
+  {
+   "name": "Sphinx of the Top Earner",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sphinx of the Top Earner Copy link Copy page URL: Fun & Chaos Buildable Retired Hidden from shop Honours whoever has earned the most coins, in their colour — overtake them and watch its nose. Molds within 9 m dry 50% faster. Yes, you can carry it. Retired: Build it again as a Monument!",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "7,211 bricks",
+    "Unit cost": "12.0K coins",
+    "Cost growth": "×1",
+    "Max count": "1",
+    "Carry speed": "50%",
+    "Sell refund": "50% Flags Retired Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 7,211 bricks (31% complete)",
+   "upgrade_achsen": [
+    {
+     "achse": "Aura",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "12.0K",
+     "beschreibung": "How far its blessing reaches.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.35",
+       "preis": "3,000",
+       "summe": "3,000"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.8",
+       "preis": "9,000",
+       "summe": "12.0K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/sphinx/"
+  },
+  {
+   "name": "Standing Fan",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Standing Fan Copy link Copy page URL: Clay & Molds Buildable Molds in front of it dry twice as fast — also molds riding past on a belt. More fans stack (less each). Blows on molds in front so they dry twice as fast.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "Start",
+    "Unit cost": "40 coins",
+    "Cost growth": "×1.1",
+    "Max count": "60",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Fan power",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,310",
+     "beschreibung": "Extra drying speed for molds in its breeze.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "+100% drying",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "+150% drying",
+       "preis": "60",
+       "summe": "60"
+      },
+      {
+       "stufe": 3,
+       "wert": "+200% drying",
+       "preis": "250",
+       "summe": "310"
+      },
+      {
+       "stufe": 4,
+       "wert": "+300% drying",
+       "preis": "1,000",
+       "summe": "1,310"
+      }
+     ]
+    },
+    {
+     "achse": "Breeze reach",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,050",
+     "beschreibung": "How far the breeze carries.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "4.5 m",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "5 m",
+       "preis": "50",
+       "summe": "50"
+      },
+      {
+       "stufe": 3,
+       "wert": "5.5 m",
+       "preis": "200",
+       "summe": "250"
+      },
+      {
+       "stufe": 4,
+       "wert": "6.5 m",
+       "preis": "800",
+       "summe": "1,050"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/standing-fan/"
+  },
+  {
+   "name": "Stone Ramp",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Stone Ramp Copy link Copy page URL: Pyramid Buildable A sloped stone path one step high, three blocks long. Walk or push a trolley up it and roll off the landing onto the next step; zig-zag them to climb. A sloped path up one step. Trolleys welcome.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Pyramid",
+    "Unlock threshold": "150 bricks",
+    "Unit cost": "25 coins",
+    "Cost growth": "×1.02",
+    "Max count": "300",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Foundations — Finish the pyramid's first layer.",
+   "freischaltung_classic": "Unlocks at 150 bricks (0.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/stone-ramp/"
+  },
+  {
+   "name": "Storehouse",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Storehouse Copy link Copy page URL: Hauling Buildable A mud-brick granary for 400 bricks (up to 6000 with upgrades). Belts ending beside it unload into it and a belt starting at its wall takes bricks out. [LMB] puts, [RMB] takes; trolleys fill up here. A granary for 400 bricks that belts fill and empty.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "500 bricks",
+    "Unit cost": "300 coins",
+    "Cost growth": "×1.4",
+    "Max count": "16",
+    "Carry speed": "55%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 500 bricks (2.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "13.8K",
+     "beschreibung": "Bricks it stores.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "400 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "1,000 bricks",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "2,500 bricks",
+       "preis": "3,000",
+       "summe": "3,800"
+      },
+      {
+       "stufe": 4,
+       "wert": "6,000 bricks",
+       "preis": "10.0K",
+       "summe": "13.8K"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/storehouse/"
+  },
+  {
+   "name": "Sun Awning",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sun Awning Copy link Copy page URL: Rest & Gym Buildable A striped canopy on four poles. Stand under it and the sun can't reach you: heat drains fast. Put one over the yard for the crew. Shade on four poles: stand under it to cool off.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "150 bricks",
+    "Unit cost": "60 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Too Much Sun — Faint from the desert heat.",
+   "freischaltung_classic": "Unlocks at 150 bricks (0.6% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/sun-awning/"
+  },
+  {
+   "name": "Sun Obelisk",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Sun Obelisk Copy link Copy page URL: Clay & Molds Buildable Nile trader blueprint A gilded obelisk that drinks in Ra's heat: every mold within 7 m dries 60 % faster. A trader's blueprint. Drinks in Ra's heat: molds within 7 m dry faster.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Clay & Molds",
+    "Unlock threshold": "Start",
+    "Unit cost": "1,200 coins",
+    "Cost growth": "×1.35",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50% Flags Nile trader blueprint Trader blueprint Sun Obelisk"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Sun heat",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "20.5K",
+     "beschreibung": "Extra drying speed for molds around it.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "+60% drying",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "+80% drying",
+       "preis": "1,500",
+       "summe": "1,500"
+      },
+      {
+       "stufe": 3,
+       "wert": "+105% drying",
+       "preis": "5,000",
+       "summe": "6,500"
+      },
+      {
+       "stufe": 4,
+       "wert": "+135% drying",
+       "preis": "14.0K",
+       "summe": "20.5K"
+      }
+     ]
+    },
+    {
+     "achse": "Heat radius",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "5,700",
+     "beschreibung": "How far its heat reaches.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.2",
+       "preis": "1,200",
+       "summe": "1,200"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.4",
+       "preis": "4,500",
+       "summe": "5,700"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/sun-obelisk/"
+  },
+  {
+   "name": "Tea Tray",
+   "version": "v0.44.0",
+   "beschreibung": "",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "Start",
+    "Unit cost": "Free",
+    "Max count": "Unlimited",
+    "Carry speed": "95%",
+    "Sell refund": "50% Flags Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/tea-tray/"
+  },
+  {
+   "name": "Thoth's Baboon",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Thoth's Baboon Copy link Copy page URL: Fun & Chaos Buildable Retired Hidden from shop Sit him next to a trebuchet or catapult and he fires it for you: the trebuchet every 5 s (with 6+ bricks, paid to you), the catapult every 8 s. You keep it loaded. Retired: Shabti gunners fire the siege engines now — a veteran took each baboon's place.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Fun & Chaos",
+    "Unlock threshold": "2,601 bricks",
+    "Unit cost": "1,000 coins",
+    "Cost growth": "×1.5",
+    "Max count": "6",
+    "Carry speed": "90%",
+    "Sell refund": "50% Flags Retired Hidden from shop"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,601 bricks (11% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Zeal",
+     "kleiner_besser": true,
+     "multiplikator": false,
+     "summe": "3,300",
+     "beschreibung": "Time between its checks and shots.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×0.7",
+       "preis": "800",
+       "summe": "800"
+      },
+      {
+       "stufe": 3,
+       "wert": "×0.5",
+       "preis": "2,500",
+       "summe": "3,300"
+      }
+     ]
+    },
+    {
+     "achse": "Reach",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,600",
+     "beschreibung": "How far its links reach.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.4",
+       "preis": "600",
+       "summe": "600"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.8",
+       "preis": "2,000",
+       "summe": "2,600"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/thoth-baboon/"
+  },
+  {
+   "name": "Royal Travelator",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Royal Travelator Copy link Copy page URL: Hauling Buildable Ancient airport tech: step on and it carries you along its arrow, +4 m/s. Lay a lane from the yard to the pyramid — and one back. A moving walkway: step on and zoom along its arrow.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "100 bricks",
+    "Unit cost": "20 coins",
+    "Cost growth": "×1.05",
+    "Max count": "40",
+    "Carry speed": "85%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 100 bricks (0.4% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Deck speed",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "250",
+     "beschreibung": "How fast it carries you.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "50",
+       "summe": "50"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.6",
+       "preis": "200",
+       "summe": "250"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/travelator/"
+  },
+  {
+   "name": "Treadmill",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Treadmill Copy link Copy page URL: Rest & Gym Buildable Tap [E] to step on, then tap W to run while the belt keeps speeding up — fall behind and you're flung off the back. Trains Speed. One runner at a time. Keep up with the speeding belt to train Speed: walk faster (no limit).",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "Start",
+    "Unit cost": "60 coins",
+    "Cost growth": "×1.15",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Training XP",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,000",
+     "beschreibung": "XP gained on it.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "100",
+       "summe": "100"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "400",
+       "summe": "500"
+      },
+      {
+       "stufe": 4,
+       "wert": "×2",
+       "preis": "1,500",
+       "summe": "2,000"
+      }
+     ]
+    },
+    {
+     "achse": "Lanes",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "600",
+     "beschreibung": "Shabti that can train on it at once (one behind the other).",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "1 trainees",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "2 trainees",
+       "preis": "600",
+       "summe": "600"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/treadmill/"
+  },
+  {
+   "name": "Treadwheel",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Treadwheel Copy link Copy page URL: Power Buildable Step in (tap [E]) and tap W, or A / D, to run: 6 to 28 rpm, up to 560 Stress. Keep up or you fly out! Shabti runners keep it turning too. Run in it: turns a shaft 6–28 rpm, up to 560 stress.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Power",
+    "Unlock threshold": "2,800 bricks",
+    "Unit cost": "700 coins",
+    "Cost growth": "×1.1",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Generator",
+    "Stress capacity": "20 (Stress / 1 rpm)",
+    "Base speed": "6 rpm",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 2,800 bricks (12% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [
+    {
+     "achse": "Runners",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "1,500",
+     "beschreibung": "Shabti that run in its drum side by side — each extra runner adds a little less.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "2 runners",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "3 runners",
+       "preis": "1,500",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/treadwheel/"
+  },
+  {
+   "name": "Royal Trolley",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Royal Trolley Copy link Copy page URL: Hauling Buildable Ancient supermarket tech: push 30 bricks around ( [F] up to 240). [E] grabs it, [LMB] unloads into stores, [RMB] fills it. It hops up steps and rides ramps. Push 30 bricks around in style. Supermarket tech.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Hauling",
+    "Unlock threshold": "250 bricks",
+    "Unit cost": "60 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "95%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "Brick by Brick — Put 1,000 bricks into the pyramid.",
+   "freischaltung_classic": "Unlocks at 250 bricks (1.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Capacity",
+     "kleiner_besser": false,
+     "multiplikator": false,
+     "summe": "10.1K",
+     "beschreibung": "Bricks it carries.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "30 bricks",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "60 bricks",
+       "preis": "150",
+       "summe": "150"
+      },
+      {
+       "stufe": 3,
+       "wert": "90 bricks",
+       "preis": "400",
+       "summe": "550"
+      },
+      {
+       "stufe": 4,
+       "wert": "140 bricks",
+       "preis": "1,000",
+       "summe": "1,550"
+      },
+      {
+       "stufe": 5,
+       "wert": "180 bricks",
+       "preis": "2,500",
+       "summe": "4,050"
+      },
+      {
+       "stufe": 6,
+       "wert": "240 bricks",
+       "preis": "6,000",
+       "summe": "10.1K"
+      }
+     ]
+    },
+    {
+     "achse": "Wheels",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "1,500",
+     "beschreibung": "Pushing speed.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.08",
+       "preis": "300",
+       "summe": "300"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.16",
+       "preis": "1,200",
+       "summe": "1,500"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/trolley/"
+  },
+  {
+   "name": "Wardrobe",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Wardrobe Copy link Copy page URL: Rest & Gym Buildable A painted chest with a bronze mirror. Tap [E] to try on your shoes and gloves, with their perks, then WEAR the ones you like. Try on your shoes and gloves at a bronze mirror.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "300 bricks",
+    "Unit cost": "150 coins",
+    "Cost growth": "×1.25",
+    "Max count": "16",
+    "Carry speed": "80%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 300 bricks (1.3% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/wardrobe/"
+  },
+  {
+   "name": "Water Jar",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Water Jar Copy link Copy page URL: Rest & Gym Buildable A big painted amphora of cool river water. Tap [E] for a sip: a big chunk of heat gone at once. It holds 4 sips and slowly refills itself. Tap [E] for a cool sip: heat gone at once.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "250 bricks",
+    "Unit cost": "90 coins",
+    "Cost growth": "×1.3",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 250 bricks (1.1% complete) THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/water-jar/"
+  },
+  {
+   "name": "Nile Water Wheel",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Nile Water Wheel Copy link Copy page URL: Power Buildable Free power, day and night: build it on the river bank and it drives 256 Stress at 8 rpm. Two Shabti tenders add up to 40 %. On the river bank: turns a shaft at 8 rpm, 256 stress.",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Power",
+    "Unlock threshold": "3,500 bricks",
+    "Unit cost": "1,600 coins",
+    "Cost growth": "×1.1",
+    "Max count": "16",
+    "Carry speed": "70%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {
+    "Role": "Generator",
+    "Stress capacity": "32 (Stress / 1 rpm)",
+    "Base speed": "8 rpm",
+    "Reference speed": "16 rpm",
+    "Max effective speed": "32 rpm"
+   },
+   "erfolge": "",
+   "freischaltung_classic": "Unlocks at 3,500 bricks (15% complete) TALLER THAN A GIRAFFE!",
+   "upgrade_achsen": [],
+   "seite": "https://howtheybuilt.wiki/buildables/water-wheel/"
+  },
+  {
+   "name": "Weight Bench",
+   "version": "v0.44.0",
+   "beschreibung": "Game data v0.44.0 Weight Bench Copy link Copy page URL: Rest & Gym Buildable Tap [E] to lie down, then press [LMB] when the needle is in the gold: reps build a combo, misses break it. Trains Strength (more bricks and clay). One lifter at a time. Lift in time with the needle to train Strength: carry more (no limit).",
+   "spezifikation": {
+    "Kind": "Buildable",
+    "Tab": "Rest & Gym",
+    "Unlock threshold": "Start",
+    "Unit cost": "50 coins",
+    "Cost growth": "×1.15",
+    "Max count": "16",
+    "Carry speed": "75%",
+    "Sell refund": "50%"
+   },
+   "antrieb": {},
+   "erfolge": "",
+   "freischaltung_classic": "available from the start THE FOUNDATION IS LAID!",
+   "upgrade_achsen": [
+    {
+     "achse": "Training XP",
+     "kleiner_besser": false,
+     "multiplikator": true,
+     "summe": "2,000",
+     "beschreibung": "XP gained on it.",
+     "stufen": [
+      {
+       "stufe": 1,
+       "wert": "×1",
+       "preis": 0,
+       "summe": 0
+      },
+      {
+       "stufe": 2,
+       "wert": "×1.25",
+       "preis": "100",
+       "summe": "100"
+      },
+      {
+       "stufe": 3,
+       "wert": "×1.5",
+       "preis": "400",
+       "summe": "500"
+      },
+      {
+       "stufe": 4,
+       "wert": "×2",
+       "preis": "1,500",
+       "summe": "2,000"
+      }
+     ]
+    }
+   ],
+   "seite": "https://howtheybuilt.wiki/buildables/weight-bench/"
+  }
+ ]
+}

@@ -64,7 +64,7 @@ with open(ziel, "w", encoding="utf-8") as out:
         img = np.frombuffer(b, dtype=np.uint8).reshape(H, W, 3)
         band = img[TITEL[0]:TITEL[1], X0:X1].astype(int)
         r, g, bl = band[..., 0], band[..., 1], band[..., 2]
-        if ((r > 200) & (g > 110) & (g < 190) & (bl < 80)).sum() > 150:
+        if ((r > 200) & (g > 110) & (g < 190) & (bl < 80)).sum() > 300:
             titel, _ = lies(img, TITEL, 2)
             unter, ausschnitt = lies(img, UNTER, 3)
             kern = re.sub(r"\W", "", titel.lower())[:12]
