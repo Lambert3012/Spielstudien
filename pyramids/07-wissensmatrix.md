@@ -7,12 +7,12 @@
 
 ## Stand: 09.12.2026 abends (3. Runde abgeschlossen)
 
-Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → **99,4 %** (09.12. abends). Hinzu kamen: Review-Auswertung, Transkripte, Steam-Forum, 1.289 Steam-Screenshots per OCR, Tonspuren (AudioSet-Etiketten, Tonart/Tempo, Whisper), Video-OCR über Menüs/FPS-Overlays, FPS-Messung über eindeutige Bilder/s.
+Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → 99,4 % (09.12. abends) → **98,8 %** (10.12., Prüfdurchgang: Meilenstein-Skalierung als Fehlschluss erkannt und zurückgestuft). Hinzu kamen: Review-Auswertung, Transkripte, Steam-Forum, 1.289 Steam-Screenshots per OCR, Tonspuren (AudioSet-Etiketten, Tonart/Tempo, Whisper), Video-OCR über Menüs/FPS-Overlays, FPS-Messung über eindeutige Bilder/s.
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
-| B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
+| B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 93,8 % |
 | C Produktion und Fabrik | 10 | 10 | 0 | 0 | 100 % |
 | D Shabti (Arbeiter) | 9 | 9 | 0 | 0 | 100 % |
 | E Spielerfigur | 6 | 6 | 0 | 0 | 100 % |
@@ -24,7 +24,7 @@ Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → **99,4 %** (09.12. 
 | K Audio und Humor | 4 | 4 | 0 | 0 | 100 % |
 | L Onboarding, Steuerung, Optionen | 4 | 4 | 0 | 0 | 100 % |
 | M Markt und Spielerverhalten | 6 | 6 | 0 | 0 | 100 % |
-| **Gesamt** | **83** | **82** | **1** | **0** | **99,4 %** |
+| **Gesamt** | **83** | **81** | **2** | **0** | **98,8 %** |
 
 > **Der letzte halbe Punkt** (H „Synchronisation großer Welten“: Netzbibliothek, Bandbreite, Paketgröße beim Beitritt) ist mit freien Quellen nicht zu schließen: SteamDB- und PCGamingWiki-Technikseiten sperren automatische Abrufe (403), kein Forumsthema und keine Patchnote nennt die Bibliothek, kein Video zeigt einen ungeschnittenen Beitritt in eine große Welt. Schließen ließe er sich nur mit dem Spiel (Paketmitschnitt, DLL-Liste im Installationsordner) – laut Nutzerentscheidung 09.12. wird es nicht gekauft.
 
@@ -49,9 +49,9 @@ Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → **99,4 %** (09.12. 
 | Punkt | Stand | Beleg / was fehlt |
 |---|---|---|
 | Münzformel (Lagenwert × Sorte × Sphinx × Gravur) | ✔ | 02 §0 |
-| Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen; Faktor ×1,25 je Kopie im Video bestätigt (Druckerpresse 300 → 24.000 nach ~20 Stück = 300 · 1,25^19,6; 5K57kWshz3Y 0:35) |
+| Preise, Preisfaktoren, Limits der 80 Bauteile | ✔ | 5 Preisfaktoren fehlen; Fabrikgebäude laut F4llen-Guide (Presse 4.000 +35 %, Wiege 2.500 +40 %, Bagger 3.000 +50 %, Sieb 250 +25 %, Tiegel 1.500 +40 %); Video-Probe: Trymacs „24.000“ für eine Presse = 4.000 · 1,35⁶ ≈ 24.200 = 7. Presse (5K57kWshz3Y 0:35; seine „erste kostete 300“ ist falsch erinnert – korrigiert 10.12., vorher fälschlich ×1,25 abgeleitet) |
 | 102 Upgrades mit Kosten | ✔ | `daten/upgrades.json` |
-| Meilenstein-Boni | ✔ | Runde Steinzahlen (100, 175, 250, 450, 800, 1.000, 3.500, 7.000 …) mit Banner „N BRICKS! · x % · +Münzen for the team“; skaliert je Spieler (100 Steine: solo +80, zu zweit +160); Beispiele solo 800 → 240, 7.000 → 300 |
+| Meilenstein-Boni | ◐ | Runde Steinzahlen (100, 175, 250, 450, 800, 1.000, 3.500, 7.000 …) mit Banner „N BRICKS! · x % · +Münzen for the team“. Belegt: Classic solo 100 → +80 (E2oV5dU2 0:10:53, „I have no friends“), Grand solo 100/250/450 → +160/+240/+320 (F4llen-Guide), Classic 7.000 → +300 (Steam-Screenshot, Spielerzahl unbekannt), 800 → 240 (HMlOe4Uk3bA 0:14:38, unklar). **10.12. herabgestuft:** die frühere Angabe „skaliert je Spieler, zu zweit +160“ war ein Fehlschluss (die 160 stammen aus Grand solo); Koop-Skalierung **offen** |
 | Händler (32 Angebote, Preisfaktor nach Steinen) | ✔ | `daten/haendler.json` |
 | Goldstein-Event | ✔ | 02 §4 |
 | Gemessene Fortschrittskurve | ✔ | Koop gemütlich (Trymacs) + Solo-Speedrun ungeschnitten (Ramses303): Schicht 1 = 45 % der Laufzeit |

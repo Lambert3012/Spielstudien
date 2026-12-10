@@ -40,7 +40,7 @@ Fast jede Station hat eine Handversion mit eigenem Geschicklichkeitsspiel. Die s
 | Tab halten | Spielertafel: befördern, stummschalten, kicken, bannen |
 | 1–3 | Werkzeuggürtel (frei belegbar, Tastensymbole statt Text) |
 
-Gamepad: Menüs bedienbar, volle Controller-Steuerung fehlte bei v0.44 (häufiger Wunsch).
+Gamepad: seit 0.42 jedes Fenster per Controller bedienbar (A/B/Y, LB/RB), Steam-Deck-Voreinstellungen; 0.44 „Xbox controllers fixed“, Gürtel-Tasten frei belegbar. Die Steam-Seite führt keine Controller-Kategorie; wie vollständig die Spielsteuerung per Gamepad ist, ist nicht belegt (korrigiert 10.12., vorher unbelegt „fehlte“).
 
 ## 3. Optionen und Koop-Rahmen
 - Sprachchat aus / Push-to-Talk / Sprachaktivierung, optional **Nähe-Sprachchat**.

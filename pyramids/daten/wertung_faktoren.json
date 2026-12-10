@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Prestige = Rohpunkte × Zeit × Golden Skin × Golden Tip × Platzierung (nur einer) × Mirror Finish. Rohpunkte: Stein 10/25/60/300 (Lehm/poliert/glasiert/Gold), Gravur 3 × Qualität, Ring 500 + 15/45/160 je Feld, Fries 120 je Feld, Frieze Master 250 je Stein, Zebra 2.500 je Schicht, Gilded Cap 7.500. Ränge Classic D 0 / C 300k / B 450k / A 700k / S 1,5 Mio (Grand × 4,52). Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "_hinweis": "Prestige = Rohpunkte × Zeit × Golden Skin × Golden Tip × Platzierung (nur einer) × Mirror Finish. Rohpunkte: Stein 10/25/60/300 (Lehm/poliert/glasiert/Gold), Gravur 3 × Qualität, Außenring-Block poliert/glasiert/golden 15/45/160 + 500 je fertigem Ring, gravierter Außenring-Block 120 (mit Fries-Muster der Druckerpresse 180), Frieze Master 250 je Block der längsten lückenlosen Fries-Reihe einer Lage, Gilded Cap 7.500; „Zebra 2.500 je Schicht“ nur im Fan-Wiki (unbestätigt). Hand-Made: Bänder liefern nur an und zählen nicht; Shabti, Katapulte, Tauben zusammen höchstens 10 %. Monumente und Beten bringen kein Prestige. Zeitfristen (F4llen-Guide): solo Classic 8/16/30 h, Grand 36:12/72:23/135:44 h für ×1,5/×1,25/×1,0; mit n Spielern online beim Krönen Frist = Solo-Frist / √n (4 Spieler: 4/8/15 h); länger ×0,9; die Uhr läuft nur bei offener Welt. Ränge Classic D 0 / C 300k / B 450k / A 700k / S 1,5 Mio (Grand × 4,52). Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
   "spalten": ["name", "typ", "bedingung", "faktor", "bonuspunkte"],
   "faktoren": [
     ["Hand-Made (Artisanal)", "Platzierung", ">=90 % Hand und Trolley", 1.15, 0],
@@ -9,9 +9,9 @@
     ["Golden Skin", "Bonus", "alle Außensteine Gold", 2.0, 100000],
     ["Mirror Finish", "Bonus", "kein Lehmstein außen", 1.1, 40000],
     ["Golden Tip", "Bonus", "oberste 5 Schichten Gold", 1.15, 40000],
-    ["Pharaoh's Rush", "Zeit", "Classic <=4 h, Grand <=18,1 h (4 Spieler; Zeit × (Spieler/4)^0,5)", 1.5, 0],
-    ["Brisk Dynasty", "Zeit", "Classic <=8 h, Grand <=36,2 h", 1.25, 0],
-    ["Right On Schedule", "Zeit", "Classic <=15 h, Grand <=67,9 h", 1.0, 0],
+    ["Pharaoh's Rush", "Zeit", "solo Classic <=8 h, Grand <=36:12 h (n Spieler: /√n, 4 Spieler 4 h / 18:06 h)", 1.5, 0],
+    ["Brisk Dynasty", "Zeit", "solo Classic <=16 h, Grand <=72:23 h (4 Spieler 8 h / 36:12 h)", 1.25, 0],
+    ["Right On Schedule", "Zeit", "solo Classic <=30 h, Grand <=135:44 h (4 Spieler 15 h / 67:52 h)", 1.0, 0],
     ["Took A Dynasty", "Zeit", "länger", 0.9, 0]
   ]
 }

@@ -1,16 +1,16 @@
 {
-  "_hinweis": "End-Awards je Disziplin (zusammen 15.001 Rohpunkte), jeweils an den besten Spieler. Disziplin-Spalte sinngemäß aus dem Namen abgeleitet, nur Punkte und Namen sind belegt. Quelle: Fan-Wiki (Spieldaten v0.44), F4llen-Guide 0.44, Steam-Statistik 07.12.2026; gesammelt im Artefakt 'Pyramiden-Spielanalyse'.",
+  "_hinweis": "End-Awards je Disziplin (zusammen 15.001 Rohpunkte), jeweils an den Spieler mit dem höchsten Wert; entscheiden keinen Ranglistenplatz. Disziplinen wörtlich aus dem F4llen-Guide 0.44 (quellen/g_3841867248.md, Abschnitt 6), korrigiert 10.12.2026 – vorher sinngemäß aus den Namen abgeleitet (The Scribe, Trebuchet Enthusiast, Bazaar Tycoon waren falsch).",
   "spalten": ["award", "punkte", "disziplin"],
   "awards": [
-    ["Chief Architect", 2500, "meiste gesetzte Steine"],
-    ["Midas", 2500, "meiste Goldsteine"],
-    ["The Scribe", 2000, "meiste Gravuren"],
-    ["Mudslinger", 1500, "meister Lehm geschöpft"],
+    ["Chief Architect", 2500, "meiste Blöcke von Hand gesetzt"],
+    ["Midas", 2500, "meiste goldene Blöcke gesetzt"],
+    ["The Scribe", 2000, "beste einzelne Gravur auf der Pyramide"],
+    ["Mudslinger", 1500, "meister Lehm geschaufelt, mindestens 1 kg"],
     ["Middle Manager", 1500, "meiste Shabti angeheuert"],
-    ["Trebuchet Enthusiast", 1500, "meiste Steine per Trebuchet"],
-    ["Best Çaycı", 1500, "meiste servierte Teegläser"],
-    ["Bazaar Tycoon", 1000, "meiste Ausgaben im Basar"],
-    ["Trolley Captain", 1000, "meiste Steine per Trolley"],
-    ["Professional Napper", 1, "wenigste Steine"]
+    ["Trebuchet Enthusiast", 1500, "meiste Katapult-/Tribok-Salven abgefeuert (seit 0.43 auch Shabti- und Wellen-Salven)"],
+    ["Best Çaycı", 1500, "meiste Gläser Tee serviert"],
+    ["Bazaar Tycoon", 1000, "meiste Münzen verdient"],
+    ["Trolley Captain", 1000, "meiste Blöcke per Karren in die Wand gefahren, mindestens 50"],
+    ["Professional Napper", 1, "wenigste Blöcke gesetzt"]
   ]
 }
