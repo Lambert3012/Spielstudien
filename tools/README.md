@@ -57,6 +57,7 @@ Fremde Downloads (Bilder, Videos) immer in einen eigenen, leeren Ordner legen.
 | `matrix_zaehlen.py` | `<07-wissensmatrix.md>` | ✔/◐/✗ je Bereich zählen (Tabellenkopf nie von Hand) |
 | `drossel.py` | `import drossel; drossel.an()` | Prozess schonend (Idle + Kernmaske), mit Gegenprobe |
 | `obsidian_daten.py` | `<daten_ordner> <ziel.md>` | Datentabellen (`daten/*.json`) als Obsidian-Gliederung → Vault `Spielwissen/… – Datentabellen.md` |
+| `obsidian_baum.py` | `genre <ziel_ordner>` | alle Genre-Studien (Studie, Steckbrief, Transkript-Notizen, Bildprotokoll) + Querschnitt/Markt verlustfrei als Gliederung → Vault `Spielwissen/Genre Riesenaufgabe/` (Tabellen → Punkte, Kopf-lose Fortsetzungstabellen erkannt) |
 
 Formelmodelle des Spiels liegen nicht hier, sondern bei der Studie: `pyramids/modell/` (`fabrik_modell.py`,
 `spieler_fit.py`, `shabti_xp_fit.py`).
