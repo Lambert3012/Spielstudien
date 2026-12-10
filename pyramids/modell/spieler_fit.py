@@ -13,8 +13,10 @@ def potenz(punkte):
     return math.exp(my - b * mx), b
 
 
-STAERKE_XP = {1: 100, 13: 457, 82: 1356}           # 82: Steam 3849842257
+STAERKE_XP = {1: 100, 10: 393, 13: 457, 34: 803, 82: 1356}  # 10/34/82: Steam-Screenshot-OCR (Fitnessstudio-Leiste „Stärke Lv…“)
 TEMPO_XP = {6: 153, 131: 688, 999: 1897}           # Steam 3844401681 (FR), 3850216801, 3842685475
+# Tragen (Steine) je Stärke-Stufe; 82: „trägt 75 Ziegel“ minus Segen „Macht des Ramses +33“ = 42
+TRAGEN = {1: 3, 4: 8, 7: 10, 10: 14, 13: 16, 17: 20, 23: 25, 82: 42}
 TOPSPEED = {14: 9.0, 17: 9.2, 131: 11.0, 999: 11.4}  # m/s, Banner „SPEED UP! … top speed“
 
 for name, p in (("Stärke-XP", STAERKE_XP), ("Tempo-XP", TEMPO_XP)):
@@ -34,3 +36,10 @@ err, vmax, c, k = best
 print(f"Höchsttempo: v = {vmax:.2f} − {c:.1f} · L^−{k:.2f}  (max. Abweichung {err:.2f} m/s)",
       {l: round(vmax - c * l ** -k, 2) for l in TOPSPEED})
 print("Summe Tempo-XP bis L999:", f"{sum(potenz(TEMPO_XP)[0] * l ** potenz(TEMPO_XP)[1] for l in range(1, 1000)):,.0f}")
+
+# Tragekurve: Wurzel-Gesetz a + b·√L (kleinste Quadrate)
+xs = [math.sqrt(l) for l in TRAGEN]; ys = list(TRAGEN.values())
+mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs); a = my - b * mx
+print(f"Tragen: {a:.2f} + {b:.2f} · √L  (max. Abweichung {max(abs(a + b * math.sqrt(l) - v) for l, v in TRAGEN.items()):.1f} Steine)",
+      {l: round(a + b * math.sqrt(l), 1) for l in (1, 10, 23, 50, 82, 100, 200)})
