@@ -1,0 +1,632 @@
+{
+ "_hinweis": "Shabti-Daten von https://howtheybuilt.wiki/shabti/ (Fan-Seite, 'Game data v0.44.0'), ausgelesen 10.12.2026 mit Regex aus dem Seitentext; nichts ergänzt.",
+ "stufen": [
+  {
+   "material": "Clay",
+   "chance": "45%",
+   "werte": "2–6",
+   "merkmale": "1–2",
+   "plus_chance": "30%",
+   "preisfaktor": "×1"
+  },
+  {
+   "material": "Faience",
+   "chance": "37%",
+   "werte": "4–8",
+   "merkmale": "1–2",
+   "plus_chance": "55%",
+   "preisfaktor": "×1.5"
+  },
+  {
+   "material": "Lapis",
+   "chance": "14%",
+   "werte": "6–10",
+   "merkmale": "2",
+   "plus_chance": "70%",
+   "preisfaktor": "×2.5"
+  },
+  {
+   "material": "Gold",
+   "chance": "4.0%",
+   "werte": "8–12",
+   "merkmale": "2–3",
+   "plus_chance": "90%",
+   "preisfaktor": "×4"
+  }
+ ],
+ "merkmale": [
+  {
+   "name": "Ox Shoulders",
+   "spitzname": "the Ox",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Carries 2 more bricks (or 300 g more clay) at a Work Post; grinds, cranks, rocks, sifts and reloads 10 % harder",
+   "arbeiten": "Grinding, Cranking, Rocking, Sifting, Firing",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Swift Feet",
+   "spitzname": "the Swift",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Walks 30 % faster; runs wheels and tends the water wheel 15 % faster",
+   "arbeiten": "Running, Mud running, Tending",
+   "schliesst_aus": "Short Legs"
+  },
+  {
+   "name": "Tireless",
+   "spitzname": "Never-Sleeps",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Naps far less often; blows and stokes 10 % harder",
+   "arbeiten": "Blowing, Stoking",
+   "schliesst_aus": "Sun-Dozer"
+  },
+  {
+   "name": "Eats Like a Sparrow",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Eats half rations",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Bread-Belly"
+  },
+  {
+   "name": "Eye of Horus",
+   "spitzname": "Hawk-Eye",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Fires siege engines 25 % faster",
+   "arbeiten": "Firing",
+   "schliesst_aus": "Gun-Shy"
+  },
+  {
+   "name": "Scarab-Kissed",
+   "spitzname": "the Lucky",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Finds 20 % more gold chips at the Sifting Tray and the Rocker Cradle",
+   "arbeiten": "All jobs",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Fine Hands",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Polishes, grinds, stokes and blows 25 % better",
+   "arbeiten": "Polishing, Grinding, Stoking, Blowing",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Sure-Footed",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Never trips; walks ramps 30 % faster",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Butterfingers"
+  },
+  {
+   "name": "Scribe-Taught",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Learns 50 % faster (all XP)",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Thick-Headed"
+  },
+  {
+   "name": "Work-Song Leader",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Every other Shabti at the same workplace works 10 % better",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Grumbler"
+  },
+  {
+   "name": "Featherweight",
+   "spitzname": "",
+   "status": "Retired",
+   "art": "Positive",
+   "wirkung": "Counts as half a Shabti in your arms",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Heavy-Boned"
+  },
+  {
+   "name": "Sun-Dozer",
+   "spitzname": "the Sleepy",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Naps often; blows and stokes 10 % weaker",
+   "arbeiten": "Blowing, Stoking",
+   "schliesst_aus": "Tireless"
+  },
+  {
+   "name": "Bread-Belly",
+   "spitzname": "Bread-Belly",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Eats double rations",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Eats Like a Sparrow"
+  },
+  {
+   "name": "Short Legs",
+   "spitzname": "",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Walks 25 % slower; runs wheels and tends the water wheel 15 % slower",
+   "arbeiten": "Running, Mud running, Tending",
+   "schliesst_aus": "Swift Feet"
+  },
+  {
+   "name": "Gun-Shy",
+   "spitzname": "",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Won't go near a trebuchet or a catapult",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Eye of Horus"
+  },
+  {
+   "name": "Butterfingers",
+   "spitzname": "Butterfingers",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Trips three times as often (the basket spills)",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Sure-Footed"
+  },
+  {
+   "name": "Grumbler",
+   "spitzname": "the Grumbler",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Every other Shabti at the same workplace works 10 % worse",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Work-Song Leader"
+  },
+  {
+   "name": "Heavy-Boned",
+   "spitzname": "",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Cranks and grinds 10 % harder",
+   "arbeiten": "Cranking, Grinding",
+   "schliesst_aus": "Featherweight"
+  },
+  {
+   "name": "Forgetful",
+   "spitzname": "the Forgetful",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Stops every few minutes (\"Where was I?\"); works 8 % worse at machines",
+   "arbeiten": "All jobs",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Afraid of Heights",
+   "spitzname": "",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Refuses workplaces high up; won't build above the third ramp",
+   "arbeiten": "All jobs",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Hates Getting Wet",
+   "spitzname": "",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "40 % worse at the water wheel, the Mud Wheel, the Sifting Tray and the Rocker Cradle; carries less mud",
+   "arbeiten": "Tending, Mud running, Sifting, Rocking",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Thick-Headed",
+   "spitzname": "",
+   "status": "",
+   "art": "Negative",
+   "wirkung": "Learns half as fast (all XP)",
+   "arbeiten": "All jobs",
+   "schliesst_aus": "Scribe-Taught"
+  },
+  {
+   "name": "Pharaoh's Favourite",
+   "spitzname": "",
+   "status": "Trader only",
+   "art": "Positive",
+   "wirkung": "Works 20 % better at everything and eats nothing",
+   "arbeiten": "All jobs",
+   "schliesst_aus": ""
+  },
+  {
+   "name": "Thoth's Hand",
+   "spitzname": "the Scribe",
+   "status": "",
+   "art": "Positive",
+   "wirkung": "Carves twice as fast and a little finer at the Scribe's Bench",
+   "arbeiten": "All jobs",
+   "schliesst_aus": ""
+  }
+ ],
+ "arbeiten": [
+  {
+   "arbeit": "Hauling",
+   "kraft": "50%",
+   "tempo": "50%",
+   "ausdauer": "0.0%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Work Post"
+  },
+  {
+   "arbeit": "Mud carrying",
+   "kraft": "50%",
+   "tempo": "50%",
+   "ausdauer": "0.0%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 0,
+   "plaetze": ""
+  },
+  {
+   "arbeit": "Building",
+   "kraft": "30%",
+   "tempo": "40%",
+   "ausdauer": "0.0%",
+   "geschick": "30%",
+   "anzahl_plaetze": 0,
+   "plaetze": ""
+  },
+  {
+   "arbeit": "Polishing",
+   "kraft": "30%",
+   "tempo": "0.0%",
+   "ausdauer": "0.0%",
+   "geschick": "70%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Polishing Stone"
+  },
+  {
+   "arbeit": "Grinding",
+   "kraft": "70%",
+   "tempo": "30%",
+   "ausdauer": "0.0%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Polishing Wheel"
+  },
+  {
+   "arbeit": "Stoking",
+   "kraft": "20%",
+   "tempo": "0.0%",
+   "ausdauer": "20%",
+   "geschick": "60%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Glaze Kiln"
+  },
+  {
+   "arbeit": "Mud running",
+   "kraft": "0.0%",
+   "tempo": "70%",
+   "ausdauer": "30%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Nile Mud Wheel"
+  },
+  {
+   "arbeit": "Running",
+   "kraft": "0.0%",
+   "tempo": "70%",
+   "ausdauer": "30%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Treadwheel"
+  },
+  {
+   "arbeit": "Cranking",
+   "kraft": "70%",
+   "tempo": "0.0%",
+   "ausdauer": "30%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Hand Crank"
+  },
+  {
+   "arbeit": "Tending",
+   "kraft": "0.0%",
+   "tempo": "70%",
+   "ausdauer": "0.0%",
+   "geschick": "30%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Nile Water Wheel"
+  },
+  {
+   "arbeit": "Rocking",
+   "kraft": "70%",
+   "tempo": "0.0%",
+   "ausdauer": "30%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Rocker Cradle"
+  },
+  {
+   "arbeit": "Sifting",
+   "kraft": "70%",
+   "tempo": "0.0%",
+   "ausdauer": "0.0%",
+   "geschick": "30%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Sifting Tray"
+  },
+  {
+   "arbeit": "Blowing",
+   "kraft": "0.0%",
+   "tempo": "0.0%",
+   "ausdauer": "70%",
+   "geschick": "30%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Goldsmith's Crucible"
+  },
+  {
+   "arbeit": "Firing",
+   "kraft": "20%",
+   "tempo": "50%",
+   "ausdauer": "0.0%",
+   "geschick": "30%",
+   "anzahl_plaetze": 2,
+   "plaetze": "Clay Catapult Brick Trebuchet"
+  },
+  {
+   "arbeit": "Training Speed",
+   "kraft": "0.0%",
+   "tempo": "0.0%",
+   "ausdauer": "0.0%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Treadmill"
+  },
+  {
+   "arbeit": "Training Strength",
+   "kraft": "0.0%",
+   "tempo": "0.0%",
+   "ausdauer": "0.0%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Weight Bench"
+  },
+  {
+   "arbeit": "Praying",
+   "kraft": "0.0%",
+   "tempo": "0.0%",
+   "ausdauer": "40%",
+   "geschick": "60%",
+   "anzahl_plaetze": 5,
+   "plaetze": "Obelisk of Ra Statue of Anubis Temple of Ptah Great Sphinx Colossus of Ramesses"
+  },
+  {
+   "arbeit": "Bearing",
+   "kraft": "60%",
+   "tempo": "0.0%",
+   "ausdauer": "40%",
+   "geschick": "0.0%",
+   "anzahl_plaetze": 1,
+   "plaetze": "Pharaoh's Litter"
+  }
+ ],
+ "arbeitsplaetze": [
+  {
+   "platz": "Polishing Stone",
+   "arbeit": "Polishing",
+   "plaetze": "—",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "3"
+  },
+  {
+   "platz": "Polishing Wheel",
+   "arbeit": "Grinding",
+   "plaetze": "2 – 4 seats",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  },
+  {
+   "platz": "Glaze Kiln",
+   "arbeit": "Stoking",
+   "plaetze": "2 – 3 seats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "+50%",
+   "grundrate": "—"
+  },
+  {
+   "platz": "Nile Mud Wheel",
+   "arbeit": "Mud running",
+   "plaetze": "—",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.75"
+  },
+  {
+   "platz": "Rocker Cradle",
+   "arbeit": "Rocking",
+   "plaetze": "2 – 4 seats",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  },
+  {
+   "platz": "Sifting Tray",
+   "arbeit": "Sifting",
+   "plaetze": "1 – 2 seats",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "0.5"
+  },
+  {
+   "platz": "Goldsmith's Crucible",
+   "arbeit": "Blowing",
+   "plaetze": "2 – 4 seats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.06"
+  },
+  {
+   "platz": "Brick Trebuchet",
+   "arbeit": "Firing",
+   "plaetze": "2 – 4 gunners",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  },
+  {
+   "platz": "Clay Catapult",
+   "arbeit": "Firing",
+   "plaetze": "—",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  },
+  {
+   "platz": "Treadmill",
+   "arbeit": "Training Speed",
+   "plaetze": "1 – 2 trainees",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  },
+  {
+   "platz": "Weight Bench",
+   "arbeit": "Training Strength",
+   "plaetze": "—",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.8"
+  },
+  {
+   "platz": "Hand Crank",
+   "arbeit": "Cranking",
+   "plaetze": "—",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "8"
+  },
+  {
+   "platz": "Treadwheel",
+   "arbeit": "Running",
+   "plaetze": "2 – 3 runners",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "16"
+  },
+  {
+   "platz": "Nile Water Wheel",
+   "arbeit": "Tending",
+   "plaetze": "—",
+   "braucht_antrieb": "No",
+   "crew_bonus": "+25%",
+   "grundrate": "—"
+  },
+  {
+   "platz": "Work Post",
+   "arbeit": "Hauling",
+   "plaetze": "2 – 6 slots",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "—"
+  },
+  {
+   "platz": "Obelisk of Ra",
+   "arbeit": "Praying",
+   "plaetze": "2 – 4 mats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.1"
+  },
+  {
+   "platz": "Statue of Anubis",
+   "arbeit": "Praying",
+   "plaetze": "2 – 4 mats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.1"
+  },
+  {
+   "platz": "Temple of Ptah",
+   "arbeit": "Praying",
+   "plaetze": "2 – 4 mats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.1"
+  },
+  {
+   "platz": "Great Sphinx",
+   "arbeit": "Praying",
+   "plaetze": "2 – 4 mats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.1"
+  },
+  {
+   "platz": "Colossus of Ramesses",
+   "arbeit": "Praying",
+   "plaetze": "2 – 4 mats",
+   "braucht_antrieb": "No",
+   "crew_bonus": "—",
+   "grundrate": "0.1"
+  },
+  {
+   "platz": "Pharaoh's Litter",
+   "arbeit": "Bearing",
+   "plaetze": "1 – 4 bearers",
+   "braucht_antrieb": "Yes",
+   "crew_bonus": "—",
+   "grundrate": "1"
+  }
+ ],
+ "markt": {
+  "text": "Unlocks at 400 bricks Unlock threshold 400 bricks Hire base price 350 coins Hire price growth ×1.18 Reroll base price 40 coins Reroll price growth ×1.5 Tier price multipliers Clay ×1 Faience ×1.5 Lapis ×2.5 Gold ×4 Price of the n-th hire",
+  "formel_kauf": "Grundpreis 350 × 1,18^(schon gekauft) × Materialfaktor, auf 5 Münzen gerundet",
+  "formel_neuwurf": "40 × 1,5^(bezahlte Würfe seit letztem Gratis-Wechsel), auf 5 Münzen gerundet; Händler-Segen 'Merchant's Favour' macht Würfe gratis"
+ },
+ "rationen": "1 coin / min per Shabti Ration interval 30 s Ration upkeep 1 coin / min per Shabti Strike retry interval 5 s Strike toast cooldown 20 s Max stat level Lv 20 Efficiency scaling 60% base · +4.0%/lv (140% at Lv 20) Carry capacity 2–8 Shabti (+1 per 6 Strength)",
+ "sitzabfall": [
+  [
+   "1",
+   "1"
+  ],
+  [
+   "2",
+   "0.6"
+  ],
+  [
+   "3",
+   "0.4"
+  ],
+  [
+   "4",
+   "0.3"
+  ],
+  [
+   "5",
+   "0.25"
+  ],
+  [
+   "6",
+   "0.2"
+  ],
+  [
+   "7",
+   "0.2"
+  ],
+  [
+   "8",
+   "0.2"
+  ]
+ ],
+ "arbeitsposten_modi": "Shabti assigned to a Work Post run one of these three modes. Haul Carry bricks from ready molds, piles and belt ends to the nearest store Mud Carry clay from the pit or a hopper to the molds, sifters, catapults and hoppers that need it Build Carry bricks up the Stone Ramps (or from a crate beside the post on the pyramid) and fill the layer, far side first",
+ "streik_texte": "In-game ration and strike lines shown when team coins cover or miss upkeep. Ration tick float −1 · rations Strike overhead banner ON STRIKE! Workplace strike status On strike — the team wallet can't pay their rations Strike alert toast Your Shabti are ON STRIKE — the team wallet can't pay their rations (1 coins) Strike resolved toast Rations paid — your Shabti are back at work",
+ "legenden": "Historical figures that Gold-tier market rolls and river-trader Shabti can receive, each at most once per roster. Merer His logbook tells of hauling limestone to Giza for the Great Pyramid. Hemiunu Vizier and architect of the Great Pyramid. Imhotep Designer of the Step Pyramid. Amennakht The scribe who wrote down the first known strike. Pay the rations. Sennedjem An artisan of the tomb-builders' village. Ankhhaf Overseer of the king's works. Senenmut Architect of Deir el-Bahari."
+}

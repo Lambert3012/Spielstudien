@@ -41,6 +41,14 @@ def stufen_zeilen(n):
     b = stufen.get(n)
     if not b:
         return
+    text = b["beschreibung"].split(" Buildable ", 1)[-1].strip()
+    if text:
+        w(f"\t\t- Spieltext (englisch): „{text}“")
+    sp = b["spezifikation"]
+    if sp.get("Carry speed"):
+        w(f"\t\t- Beim Umsetzen in der Hand: Gehtempo {sp['Carry speed']} · Verkauf erstattet {sp.get('Sell refund', '?')}")
+    if b.get("erfolge"):
+        w(f"\t\t- Erfolg: {b['erfolge']}")
     a = b["antrieb"]
     if a:
         teile = [ROLLE.get(a.get("Role", ""), a.get("Role", ""))]
@@ -132,6 +140,29 @@ for art, titel in (("+", "positiv"), ("-", "negativ")):
             zus = f" – schließt aus: {aus}" if aus else ""
             note = f" ({a[1:].strip(' ()')})" if len(a) > 1 else ""
             w(f"\t\t- **{n}**{note}: {wirk}{zus}")
+
+# 4b Shabti-Daten aus dem Fan-Wiki
+sw = lade("shabti_wiki")
+w("- **Materialstufen (Fan-Wiki v0.44.0)**: Chance · Werte · Anzahl Merkmale · Chance je Merkmal positiv · Preisfaktor")
+for st in sw["stufen"]:
+    w(f"\t- {st['material']}: {st['chance']} · Stufe {st['werte']} · {st['merkmale']} Merkmale · {st['plus_chance']} positiv · {st['preisfaktor']}")
+w("- **Markt-Formeln**: " + sw["markt"]["formel_kauf"] + "; Neuwurf " + sw["markt"]["formel_neuwurf"] + "; frei ab 400 Steinen")
+w("- **Rationen, Streik, Grenzen**: " + sw["rationen"])
+w("- **Sitzplatz-Abfall** (Crew nach Effizienz sortiert): " + " · ".join(f"Platz {a} ×{zahl(b)}" for a, b in sw["sitzabfall"]))
+w("- **Arbeitsposten-Modi**: " + sw["arbeitsposten_modi"])
+w("- **Alle 18 Arbeitsarten** (Kraft / Tempo / Ausdauer / Geschick → Arbeitsplätze)")
+for a in sw["arbeiten"]:
+    w(f"\t- {a['arbeit']}: {a['kraft']} / {a['tempo']} / {a['ausdauer']} / {a['geschick']}" + (f" → {a['plaetze']}" if a["plaetze"] else ""))
+w("- **21 Arbeitsplätze** (Arbeit · Plätze · braucht Bediener · Crew-Bonus · Grundrate)")
+for a in sw["arbeitsplaetze"]:
+    w(f"\t- {a['platz']}: {a['arbeit']} · {a['plaetze']} · {'ja' if a['braucht_antrieb'] == 'Yes' else 'nein'} · {a['crew_bonus']} · {a['grundrate']}")
+w("- **Merkmale wörtlich (Fan-Wiki)**: Name (Spitzname) – Wirkung – betroffene Arbeiten – schließt aus")
+for t in sw["merkmale"]:
+    zus = f" [{ {'Retired': 'ausgemustert', 'Trader only': 'nur vom Händler'}[t['status']] }]" if t["status"] else ""
+    nick = f" („{t['spitzname']}“)" if t["spitzname"] else ""
+    w(f"\t- {'+' if t['art'] == 'Positive' else '−'} **{t['name']}**{nick}{zus}: {t['wirkung']} – {t['arbeiten']}" + (f" – schließt aus {t['schliesst_aus']}" if t["schliesst_aus"] else ""))
+w("- **Legenden**: " + sw["legenden"])
+w("- **Streik-Texte**: " + sw["streik_texte"])
 
 # 5 Händler
 d = lade("haendler")

@@ -43,3 +43,22 @@ mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
 b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs); a = my - b * mx
 print(f"Tragen: {a:.2f} + {b:.2f} · √L  (max. Abweichung {max(abs(a + b * math.sqrt(l) - v) for l, v in TRAGEN.items()):.1f} Steine)",
       {l: round(a + b * math.sqrt(l), 1) for l in (1, 10, 23, 50, 82, 100, 200)})
+
+
+# --- 10.12.: geschlossene Formeln (Fan-Wiki-Guide + Banner-Scan), gegen alle Messpunkte geprüft ---
+def tempo_formel(L):
+    """Höchsttempo: Grund 6,5 m/s + höchstens 5 m/s, halber Bonus bei L15."""
+    return 6.5 + 5 * L / (L + 15)
+
+
+def lehm_formel(L, eimer_kg):
+    """Lehm-Traglast: Eimer × (1 + 0,15 × Stärke), linear bis Stufe 30."""
+    return eimer_kg * (1 + 0.15 * L)
+
+
+if __name__ == "__main__":
+    for L, v in [(14, 9.0), (17, 9.2), (131, 11.0), (999, 11.4)]:
+        print(f"Tempo L{L}: Formel {tempo_formel(L):.2f} m/s, gemessen {v}")
+    for L, eimer, kg in [(1, 1, 1.2), (3, 1, 1.5), (4, 3, 4.8), (9, 3, 7.1), (17, 3, 11), (10, 8, 20), (14, 8, 25)]:
+        print(f"Lehm L{L} (Eimer {eimer} kg): Formel {lehm_formel(L, eimer):.2f} kg, Banner {kg}")
+    print("Tragen: Steine = 3 + Stärke (Banner L1–L17 exakt)")
