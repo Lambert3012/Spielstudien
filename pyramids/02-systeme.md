@@ -153,6 +153,7 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 - **Qualität** wird als Wort an den Segen gehängt („Zahltagsbier · **Wässrig**“, „Perfect!“) und skaliert Stärke ×0,5–1,25 und Dauer ×0,7–1,3.
 - **„Dein Bauch ist voll“**: höchstens 2 Getränke-Segen gleichzeitig.
 - Unbekannte Mischungen bekommen beim Gießen einen Fantasie-Titel mit dem Untertitel „Geheimnisbrühe“ (z. B. „TAVŞAN KANI“ für Ziegenmilch + Tee) und werden zu Mystery Sludge. Das ist kein eigenes Rezept.
+- **Sechstes Rezept nicht entdeckbar (Fehler, v0.44):** Sarı Kola gibt es nur fertig beim Händler (Kiste 700, „buyOnly“). Laut einem Spieler, der `Assembly-CSharp.dll` las, wird ein Rezept nur in `LunchHearth.ServerFinish` (nach dem Brauen) und `Pantry.OnStartServer` freigeschaltet, nicht beim Kauf oder Trinken → im Rezeptbuch bleibt ein „???“ für immer (Forum 572682981909542301, 10.12.).
 - Tee servieren ist eine Award-Kategorie („Best Çaycı“). *Absicht: Koop-Rolle für Spieler, die nicht bauen wollen; jeder Buff hat einen Witz als Preis.*
 
 ## 12. Ausrüstung und Kleiderschrank

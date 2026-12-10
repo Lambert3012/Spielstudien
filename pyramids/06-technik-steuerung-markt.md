@@ -53,7 +53,7 @@ Gamepad: Menüs bedienbar, volle Controller-Steuerung fehlte bei v0.44 (häufige
 |---|---|
 | Engine | **Unity 6** (6000.4.10f1, aus einer Absturzmeldung), DX12 Standard, `-force-d3d11` als Fallback |
 | Mindestsystem | Win10 64-bit, i3 3 GHz, 4 GB RAM, GTX 960, 2 GB Speicher (Download 441 MB) |
-| Netz | Steam-Lobbys, ein Spieler hostet, Versionsprüfung; häufige Patches ohne Protokollwechsel |
+| Netz | Steam-Lobbys, ein Spieler hostet (Listen-Server, Host-Autorität), Versionsprüfung mit eigener Protokollnummer („0.44.0/p53“); Einzelspiel läuft ebenfalls als lokaler Host. Code-Zitate aus dem Forum (`Pantry.OnStartServer`, `LunchHearth.ServerFinish`) zeigen das NetworkBehaviour-Muster von **Mirror oder FishNet** (10.12., 07 H) |
 | Weltgröße | 23.426 bzw. 105.995 Steine plus Hunderte Maschinen |
 
 **Wie 100.000 Steine gehen:** Die Pyramide ist ein festes Raster (51×51 bzw. 85×85, je Schicht 2 schmaler). Jede Zelle ist ein Slot mit Sorte, Gravur, Qualität. Daraus folgen die Regeln „nur die oberste Schicht ist offen“, „Steine rasten ein“, „blockierte Zelle wird rot“. Gerendert wird mit großer Wahrscheinlichkeit gebündelt (GPU-Instancing); Physik haben nur getragene und fliegende Steine.
@@ -69,6 +69,7 @@ Gamepad: Menüs bedienbar, volle Controller-Steuerung fehlte bei v0.44 (häufige
 
 ## 5. Markt und Spieler-Trichter
 - 5,99 $, Release 13.11.2026, ~77.000 verkaufte Kopien (Schätzung), 96 % positiv. **Spielerzahl stieg in Woche 4** (Spitze 8.416 am 6.12.), Spitzen jeweils am Wochenende, Patches jeweils kurz davor.
+- **Stand 10.12.** (`auswertung/steam_stand_2026-12-10.md`): 3.356 Spieler gleichzeitig an einem Mittwochnachmittag, 1.784 Empfehlungen, kein neuer Patch seit 0.44, Krönungsquote 61,9 % (steigt weiter).
 - Reichweite fast nur über Creator (7,2 Mio. Aufrufe in 104 Videos; DE-Kanäle fast die Hälfte). Offizielle Trailer: je ~3.000 Aufrufe.
 - **Internationale Stichprobe** (08.12., 15 Suchen in 8 Sprachen, `daten/creator_videos.json`): 47 Videos, 30 Kanäle, 2,83 Mio. Aufrufe. Das größte Einzelpaket ist das französische Duo Wankil Studio (1,13 Mio. = 40 %), dann ein russischer Kanal (0,33 Mio.), TheBorgGaming EN (0,22 Mio.), dazu Tamil-, japanische und polnische Kanäle. Drei Kanäle tragen zwei Drittel der Aufrufe. → **Reichweite kommt in Klumpen**: wenige große Koop-Kanäle je Sprachraum (DE: Trymacs 0,68 Mio.; FR: Wankil). Der Koop-Fokus des Spiels passt genau zu Duo- und Gruppenkanälen. Die 23 Sprachen öffnen diese Märkte überhaupt erst.
 - **Die Spielziele sind Videotitel:** „in Gold“, „100 % von Hand“, „Weltrekord“, „alle Erfolge“. Golden Skin und Hand-Made sind eingebaute Video-Aufhänger.

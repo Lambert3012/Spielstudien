@@ -42,7 +42,7 @@ def main(appid, out):
         f.write(f"# Ankündigungen/Patchnotes {g['name']} ({len(items)})\n\n")
         for n in sorted(items, key=lambda x: x["date"]):
             import datetime
-            d = datetime.datetime.utcfromtimestamp(n["date"]).strftime("%Y-%m-%d")
+            d = datetime.datetime.fromtimestamp(n["date"], datetime.timezone.utc).strftime("%Y-%m-%d")
             f.write(f"## {d} – {n['title']}\n\n{strip(n['contents'])}\n\n")
     q = rev["query_summary"]
     pos = round(100 * q["total_positive"] / max(1, q["total_reviews"])) if q["total_positive"] else "?"

@@ -6,7 +6,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 
 | Ordner | Spiel | Stand |
 |---|---|---|
-| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie, Ziel 100 % – Stand 88,0 % (`07-wissensmatrix.md`)**; v0.44, 19 Videos, Review-Auswertung, 43 Frames, Steam-Guide, Patchnotes, 10 Datentabellen (80 Bauteile, 102 Upgrades …) |
+| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie abgeschlossen – 99,4 % (`07-wissensmatrix.md`, 82 ✔ / 1 ◐ / 0 ✗)**; v0.44, 24 Transkripte, Review-Auswertung, Steam-Forum (164 Themen), 1.289 Steam-Screenshots per OCR, 2 Tonspuren (AudioSet), Video-OCR, FPS-Messung, 43 Frames, 5 Guides, Patchnotes, 11 Datentabellen (80 Bauteile, 102 Upgrades …), 3 Formelmodelle (`modell/`). Gesamtwissen als Gliederung im Obsidian-Vault: `Spielwissen/How They Built the Pyramids` |
 | [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“ – Vergleich, Formel, Querschnitt | Genre-Formel, Fortschrittskurven, UI-Muster, Enden |
 | [`genre/moon-sweepers/`](genre/moon-sweepers/00-studie.md) | Moon Sweepers (DragDrop Games) | 3 Komplettläufe, 31 Frames, Studie |
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |
@@ -40,13 +40,16 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
   07-wissensmatrix.md           (nur pyramids) was ist belegt, was fehlt – messbares Kenntnis-%
   08-spielerstimmen.md          (nur pyramids) Steam-Reviews gewichtet: Lob, Kritik, Spielzeit, Käufertypen
   daten/                        maschinenlesbare Tabellen (Bauteile, Werte)
+  modell/                       (nur pyramids) Formelmodelle: Fabrik/Wellenlast, Spieler- und Shabti-XP-Fits
+  auswertung/                   (nur pyramids) kleine Ergebnisse aus Rohdaten (Musikstücke, Steam-Stand) + Anleitung zum Neuerzeugen
   frames/                       Standbilder aus Videos (JPG), Protokoll in notizen/
-  notizen/                      Bildprotokolle je Video
+  notizen/                      Bildprotokolle je Video, Transkript- und Forum-Befunde
   quellen/                      Steam-Daten, Patchnotes, Community-Guides (Rohtext)
   quellen.md                    alle Videos mit IDs
-  transkripte/                  (nicht im Git) automatische YouTube-Untertitel
+  transkripte/, audio/          (nicht im Git) Untertitel, Tonspuren
 transfer/                       was davon in eigene Projekte übernommen wird
-tools/                          Hilfsskripte
+tools/                          Hilfsskripte – Übersicht in tools/README.md
+_steamshots/, _video/, _sb/     (nicht im Git) Rohdaten: Steam-Screenshots + OCR, Videoclips, Storyboards
 ```
 
 ## Methode
@@ -56,5 +59,13 @@ tools/                          Hilfsskripte
 4. Storyboard-Scan (`tools/storyboard.py <video_id> <ordner>`): YouTube-Vorschaubögen laden, Menü-/Kartenbilder per Farbmerkmal finden, dann gezielt springen. Videosuche ohne Browser: `tools/yt_search.py`. Lange Transkripte minutenweise verdichtet: `tools/kompakt.py`.
 5. Frames per Claude in Chrome: Theatermodus, Masthead und Player-Chrome per JS ausblenden, `video.currentTime` setzen, Videobereich zoomen und speichern, PNG → JPG.
 6. Farben per k-Means (PIL + numpy) aus Bildbereichen ohne Facecam.
+7. **Öffentliche Steam-Screenshots** (`tools/steam_screenshots.py`, volle Auflösung `steam_shot_voll.py`) → RapidOCR (`ocr_ordner.py`) → Stichwortsuche (`ocr_suche.py`). Beste Zahlenquelle ohne das Spiel: Tooltips, Profile, Abspann.
+8. **Steam-Forum** ohne Login (`steamcommunity.com/app/<id>/discussions/0/?fp=N`, Suche `/discussions/search/?q=`) – Spielregeln, die nirgends sonst stehen; Rohtexte bleiben außerhalb des Repos.
+9. **Video vermessen:** Kontaktbögen mit Zeitstempel (`video_bogen.py`), Texterkennung über ganze Videos (`video_ocr.py`), Spiel-FPS aus eindeutigen Bildern/s (`video_fps.py`), Standbilder ohne Volldownload (`yt_standbilder.py`).
+10. **Tonspur:** AudioSet-Etiketten je 10 s (`audio_tags.py`), Musikstücke über Tempo/Tonart/Chroma (`audio_stuecke.py`), Sprache per Whisper nur auf Sprachfenstern – jede Etikette per Standbild gegenprüfen.
+11. **Formeln fitten und gegenprüfen:** Eine Formel gilt erst, wenn sie angezeigte Endwerte exakt reproduziert (`pyramids/modell/`).
+12. **Kenntnis messbar machen:** Wissensmatrix (✔ 1 / ◐ ½ / ✗ 0), Zählung per `tools/matrix_zaehlen.py`.
+
+Alle Skripte: [`tools/README.md`](tools/README.md).
 
 Transkripte und Frames sind Analysematerial für die private Studie; die Rechte an Spiel, Videos und Bildern liegen bei den jeweiligen Urhebern.
