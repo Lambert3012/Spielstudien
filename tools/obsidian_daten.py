@@ -133,14 +133,15 @@ for n, p, dis in d["awards"]:
 
 # 8 Erfolge
 d = lade("erfolge")
-w("\n## 8. Steam-Erfolge (18) – Anteil der Besitzer am 08.12.2026\n")
+w("\n## 8. Steam-Erfolge (18) – Anteil der Besitzer am 10.12.2026\n")
+api = d.get("api_namen", {})
 gr = defaultdict(list)
 for e in d["erfolge"]:
     gr[e[2]].append(e)
 for g in gr:
     w(f"- **{g}**")
     for n, bed, _, p in sorted(gr[g], key=lambda x: -x[3]):
-        w(f"\t- **{n}** – {zahl(p)} % – {bed}")
+        w(f"\t- **{n}** – {zahl(p)} % – {bed}" + (f" (`{api[n]}`)" if n in api else ""))
 
 # 9 Creator
 d = lade("creator_videos")

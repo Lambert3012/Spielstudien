@@ -76,6 +76,6 @@ Methode: Tonspur eines Longplays **ohne Kommentar** (Stenwick _LsNi_iQdlE, 4,5 h
 | Bänder verstopfen bei Mischware | Sortierer/Stapler früher, Mischware sichtbar machen |
 | Sonne zwingt in den Schatten | Hitze als Reibung gut, aber nicht im Endspurt |
 | Formen nur leer nachfüllbar | kleine Bedienregeln klar erklären |
-| Training bei Stufe 100 gedeckelt | Deckel ankündigen |
+| frühe Vermutung „Training bei Stufe 100 gedeckelt“ – widerlegt (Tempo Stufe 999 belegt), aber Spieler rechneten mit einem Deckel | Grenzen oder Endlosigkeit klar anzeigen |
 | Verkauf nach 60 s nur 50 % | Rückgabefrist (eingeführt) gut sichtbar |
 | Fremde zerstören Bauten | Gast-Rolle (nachgeliefert) – Rechte von Tag 1 planen |
