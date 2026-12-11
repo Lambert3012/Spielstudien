@@ -28,8 +28,8 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 
 ## Abläufe und Bedienung
 - [x] 11.12. Einstellungen vollständig wörtlich: Sichtfeld 74° (Regler ≈ 60–100°), Maus 1.00x, Gamepad 1.00x, Head bob/Kamerawackeln 100 %, alle Zeilen der 6 Gruppen (Vault §20 „Einstellungen“)
-- [ ] Figur: Beschleunigung, Sprunghöhe in Zahlen
-- [ ] Bauraster-Snapping für Bänder/Wellen
+- [~] 11.12. Figur: Gehtempo 6,5 m/s (+ bis 5 m/s über Tempo-Stufen), Sprung schafft genau 1 Stufe (1,2 m), Schuhe/Getränke ±% belegt; Beschleunigung/Sprungzeit aus Ego-Video nicht messbar (Horizont bewegt sich bei Höhenänderung nicht)
+- [~] 11.12. Bauraster: schon belegt Band 1 Kachel (Rampe 1 × 2 Kacheln, hebt 1,2 m), Monument-Zelle 1,25 × 1,5625 m, Grundflächen der 5 Monumente (x × z × y Blöcke), Merger/Splitter auf bestehende Bänder, R dreht; offen: Drehschritt Strg+R, Kachelmaß der Bänder in m
 
 ## Bleibt offen (nur mit dem Spiel; Spiel wird nicht gekauft)
 - Netzbibliothek Mirror vs. FishNet, Bandbreite
