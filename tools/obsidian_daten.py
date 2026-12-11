@@ -188,6 +188,12 @@ for n, zut, seg, neb, bz, dau, gl, crew in d["rezepte"]:
     else:
         w(f"\t- nur Nebenwirkung: {neb}")
     w(f"\t- Brauzeit {bz} · Dauer {dau} · {gl} Gläser" + (f" · Crew-Bonus {crew}" if crew else ""))
+if d.get("tuning"):
+    w(f"- **Herd-Einstellwerte ({sum(len(g[1]) for g in d['tuning'])}, Spieldaten)** – Quelle: {d['tuning_quelle']}")
+    for gname, werte in d["tuning"]:
+        w(f"\t- **{gname}**")
+        for k, v in werte:
+            w(f"\t\t- {k}: {v}")
 
 # 7 Wertung
 d = lade("wertung_faktoren")
