@@ -27,7 +27,7 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 
 
 ## Abläufe und Bedienung
-- [ ] Kamera-Sichtfeld, Standard-Mausempfindlichkeit
+- [x] 11.12. Einstellungen vollständig wörtlich: Sichtfeld 74° (Regler ≈ 60–100°), Maus 1.00x, Gamepad 1.00x, Head bob/Kamerawackeln 100 %, alle Zeilen der 6 Gruppen (Vault §20 „Einstellungen“)
 - [ ] Figur: Beschleunigung, Sprunghöhe in Zahlen
 - [ ] Bauraster-Snapping für Bänder/Wellen
 
