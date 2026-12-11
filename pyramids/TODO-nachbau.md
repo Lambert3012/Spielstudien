@@ -17,7 +17,7 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [~] Belagerung: Reichweite (Tribok-Salve 63 m, bis 12 Steine), Flugzeit ≈ 1,5 s, Physik nur im Flug, Einrasten ins Raster belegt; Streuung/Bogenhöhe offen
 - [~] 11.12. Awards: Mindestwerte vollständig (Mudslinger ≥ 1 kg, Trolley ≥ 50, Napper nur ab 2 Spielern); Gleichstand-Regel unbelegt
 - [~] 11.12. Wurf (G): Weite 9 m (+3 m je Long-Reach-Stufe bis 21 m), Fangwinkel ±70° → ±170° belegt (Wiki-Upgradetexte); Bogenform/Flugzeit offen
-- [ ] Stärke-XP-Kurve neu fitten (neuer Punkt L4 = 237 passt nicht zu 100·L^0,592) – Trainings-Panel-Scan des Speedruns läuft
+- [x] 11.12. XP-Kurven: Tempo = ceil(40·√(1+2,25·L)) exakt (7/7), Stärke = round(95,79·(L+0,505)^0,6005), L0 60 (8/8); „L1 100“ widerlegt (`modell/spieler_fit.py`)
 
 ## Texte
 - [~] 11.12. UI-Strings: ~90 Texte wörtlich (HUD, Erste Schritte, Kontext-Hinweise, Gym, Hammer, Ende) per `tools/ui_strings.py`, Vault §16; offen: Hauptmenü/Einstellungen/Lobby vollständig

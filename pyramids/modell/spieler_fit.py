@@ -56,7 +56,28 @@ def lehm_formel(L, eimer_kg):
     return eimer_kg * (1 + 0.15 * L)
 
 
+# --- 11.12.: XP je Stufe aus Trainings-Panels („Speed/Strength Lv L · a / b XP“) ---
+# Tempo: exakt an allen 7 Punkten (L0 40 … L999 1.897)
+TEMPO_XP_11 = {0: 40, 6: 153, 7: 164, 8: 175, 14: 229, 131: 688, 999: 1897}
+# Stärke: L0 60 (Fan-Wiki „60 base XP“), L1 122 (2× OCR), L2 166, L4 237 (Speedrun 03NzRQAt0g0), Rest Steam-OCR.
+# Der alte Punkt „L1 100“ kam aus einem Transkript und ist widerlegt.
+STAERKE_XP_11 = {0: 60, 1: 122, 2: 166, 4: 237, 10: 393, 13: 457, 34: 803, 82: 1356}
+
+
+def tempo_xp(L):
+    """XP bis zur nächsten Tempo-Stufe = ceil(40 · √(1 + 2,25·L))."""
+    return math.ceil(40 * math.sqrt(1 + 2.25 * L) - 1e-9)
+
+
+def staerke_xp(L):
+    """XP bis zur nächsten Stärke-Stufe; L ≥ 1: round(95,79 · (L + 0,505)^0,6005) (7/7 exakt), L0 = 60 Sonderwert.
+    Keine runden Konstanten gefunden (Gittersuche ceil/round/floor) – Abweichung höchstens ±1 XP."""
+    return 60 if L == 0 else round(95.79 * (L + 0.505) ** 0.6005)
+
+
 if __name__ == "__main__":
+    print("Tempo-XP:", {L: (tempo_xp(L), v) for L, v in TEMPO_XP_11.items()})
+    print("Stärke-XP:", {L: (staerke_xp(L), v) for L, v in STAERKE_XP_11.items()})
     for L, v in [(14, 9.0), (17, 9.2), (131, 11.0), (999, 11.4)]:
         print(f"Tempo L{L}: Formel {tempo_formel(L):.2f} m/s, gemessen {v}")
     for L, eimer, kg in [(1, 1, 1.2), (3, 1, 1.5), (4, 3, 4.8), (9, 3, 7.1), (17, 3, 11), (10, 8, 20), (14, 8, 25)]:
