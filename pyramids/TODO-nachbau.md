@@ -16,7 +16,7 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [x] 11.12. Goldstein-Event: keine Formwahrscheinlichkeit – zeitgesteuert (ab 200 Steinen alle 150–300 s wird eine *fertige* Form golden, 90 s; Fan-Wiki-Guide); Auswahl unter fertigen Formen vermutlich gleichverteilt
 - [~] Belagerung: Reichweite (Tribok-Salve 63 m, bis 12 Steine), Flugzeit ≈ 1,5 s, Physik nur im Flug, Einrasten ins Raster belegt; Streuung/Bogenhöhe offen
 - [~] 11.12. Awards: Mindestwerte vollständig (Mudslinger ≥ 1 kg, Trolley ≥ 50, Napper nur ab 2 Spielern); Gleichstand-Regel unbelegt
-- [ ] Wurf-Physik (G-Taste): Weite, Bogen
+- [~] 11.12. Wurf (G): Weite 9 m (+3 m je Long-Reach-Stufe bis 21 m), Fangwinkel ±70° → ±170° belegt (Wiki-Upgradetexte); Bogenform/Flugzeit offen
 - [ ] Stärke-XP-Kurve neu fitten (neuer Punkt L4 = 237 passt nicht zu 100·L^0,592) – Trainings-Panel-Scan des Speedruns läuft
 
 ## Texte
