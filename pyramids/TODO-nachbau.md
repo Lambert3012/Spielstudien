@@ -4,6 +4,8 @@ Ziel (Nutzer 10.12.2026): so lange weiterarbeiten, bis ein 1:1-Nachbau *theoreti
 Regeln, Zahlen, Abläufen und Texten. Eigene Assets (Modelle, Klang, Musik) zählen nicht als Wissenslücke.
 Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum + Beleg.
 
+> **Stand 11.12. abends: fertig, soweit ohne das Spiel möglich.** Offene [~]/[ ] Punkte sind aus öffentlichen Quellen ausgeschöpft (die Spielerhitze wird z. B. nirgends als Zahl angezeigt). Schließen ließen sie sich nur mit dem Spiel, das nach Nutzerentscheid vom 09.12. nicht gekauft wird. Für eigene Spiele: `BAUPLAN-3D-Incremental.md` §8.
+
 ## Regeln und Zahlen
 - [x] 11.12. Team-Upgrades (5 Pfade, alle Stufen, Texte) mit Fan-Wiki abgeglichen – waren vollständig; Reichweite korrigiert (Leihen 9 → 21 m, Fangwinkel ±70° → ±170°, Ablegen +6 m)
 - [x] 11.12. Herd-Einstellwerte (43 Spieldaten: Brau-Hitze 30 %/s pusten, −5 %/s, min. 35 %; Gieß-Minispiel; Qualitätsstufen) → `daten/rezepte.json` „tuning“
