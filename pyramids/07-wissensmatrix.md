@@ -5,14 +5,16 @@
 > Grenze: Ich kann das Spiel nicht selbst spielen und sehe keinen Code. „Umsetzung“ bleibt deshalb teilweise Rekonstruktion; solche Punkte sind höchstens ◐, bis ein Prototyp sie bestätigt.
 > Nicht verlässliche Quellen: SEO-„Wiki“-Seiten (howtheybuiltthepyramids.wiki u. ä.) widersprechen sich und enthalten erfundene Werte → nur als Hinweis, nie als Beleg.
 
-## Stand: 09.12.2026 abends (3. Runde abgeschlossen)
+## Stand: 11.12.2026 abends (Nachbau-Tiefe, siehe `TODO-nachbau.md`)
 
 Erste Messung: **70,5 %** (08.12.) → 87,3 % → 95,2 % → 99,4 % (09.12. abends) → 98,8 % (10.12., Prüfdurchgang: Meilenstein-Skalierung als Fehlschluss erkannt und zurückgestuft) → **99,4 %** (10.12. abends: Meilenstein-Formel aus Banner-Scan, Fan-Rechner-Daten mit allen 300 Upgrade-Stufen). Hinzu kamen: Review-Auswertung, Transkripte, Steam-Forum, 1.289 Steam-Screenshots per OCR, Tonspuren (AudioSet-Etiketten, Tonart/Tempo, Whisper), Video-OCR über Menüs/FPS-Overlays, FPS-Messung über eindeutige Bilder/s.
+
+> **11.12.** Die Matrix misst Breite (jeder Punkt belegt). Die Tiefe für einen theoretischen 1:1-Nachbau steht in `TODO-nachbau.md`: Minispiele, XP-Kurven (exakt), Einstellungen, Abspann, Namen geschlossen; nur vier Feinwerte bleiben Schätzung (Fächer-Stapelung, Hitzerate 0,28–0,43/s, Sprung/Beschleunigung, Belagerungs-Streuung). Summenzeile B korrigiert (war seit 10.12. 8/8).
 
 | Bereich | Punkte | ✔ | ◐ | ✗ | Stand |
 |---|---|---|---|---|---|
 | A Ziel, Struktur, Ende | 9 | 9 | 0 | 0 | 100 % |
-| B Wirtschaft und Zahlenkurven | 8 | 7 | 1 | 0 | 93,8 % |
+| B Wirtschaft und Zahlenkurven | 8 | 8 | 0 | 0 | 100 % |
 | C Produktion und Fabrik | 10 | 10 | 0 | 0 | 100 % |
 | D Shabti (Arbeiter) | 9 | 9 | 0 | 0 | 100 % |
 | E Spielerfigur | 6 | 6 | 0 | 0 | 100 % |

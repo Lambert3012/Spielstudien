@@ -163,6 +163,13 @@ for t in sw["merkmale"]:
     w(f"\t- {'+' if t['art'] == 'Positive' else '−'} **{t['name']}**{nick}{zus}: {t['wirkung']} – {t['arbeiten']}" + (f" – schließt aus {t['schliesst_aus']}" if t["schliesst_aus"] else ""))
 w("- **Legenden**: " + sw["legenden"])
 w("- **Streik-Texte**: " + sw["streik_texte"])
+nm = lade("shabti_namen")
+w(f"- **Namen** (Grundname + höchstens ein Zusatz; {nm['_hinweis'].split('. ')[0]})")
+w("\t- Herkunft: " + " · ".join(nm["zusatz_herkunft"]))
+w("\t- Alter: " + " · ".join(nm["zusatz_alter"]))
+w("\t- Beinamen: " + " · ".join(f"{b[0]} ({b[1]})" if isinstance(b, list) and len(b) > 1 and b[1] else (b[0] if isinstance(b, list) else b) for b in nm["zusatz_beiname"]))
+w("\t- Deutsch: " + nm["deutsch"])
+w(f"\t- {len(nm['grundnamen'])} Grundnamen: " + ", ".join(nm["grundnamen"]))
 
 # 5 Händler
 d = lade("haendler")
