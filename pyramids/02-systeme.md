@@ -52,7 +52,7 @@ Nilufer ──Schöpfen──> LEHM (g/kg) ──Form 600 g──> NASSE FORM �
 | Poliert | Polierstein (Maus schrubben, Minispiel) / Polierrad | ×2 | 25 |
 | Glasiert | Glasurofen 3 s/Stein (Stufe 4: 0,9 s) | ×5 | 60 |
 | Gold | Tiegel: Ziegel + 20/16/12 Splitter (normal/poliert/glasiert), Weißglut ab 85 %: 15/12/9 | ×30 | 300 |
-| Graviert | Schreibtisch (Hieroglyphe nachzeichnen; Faktor schlampig ×0,5 · 47 % ×0,9 · 72 % ×1,6 · 100 ×3) oder Druckerpresse (Qualität zufällig zwischen Plattenwert und 100) | ×0,5 bis 3 | 3 × Qualität |
+| Graviert | Schreibtisch (Hieroglyphe nachzeichnen; Faktor schlampig ×0,5 · 47 % ×0,9 · 72 % ×1,6 · 100 ×3; **11.12. gefittet: Faktor = 3^(2·Qualität − 1)**, 9 von 10 Punkten exakt auf 0,1 – Live-Wortstufen sloppy/honest/good/fine/masterful, Ablauf in Vault §4) oder Druckerpresse (Qualität zufällig zwischen Plattenwert und 100) | ×0,5 bis 3 | 3 × Qualität |
 
 - *Absicht:* Jede Stufe **multipliziert** den Wert, sodass Qualität irgendwann wichtiger als Menge wird. Wechsel von „mehr Steine“ zu „bessere Steine“ ist der zweite Spielabschnitt.
 - Gold-Tipp (Spielerwissen): immer glasierte Steine vergolden und Ofen auf Weißglut – senkt Splitter von 20 auf 9.

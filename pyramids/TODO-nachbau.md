@@ -10,7 +10,8 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [x] 11.12. Hantel-Minispiel vermessen (03NzRQAt0g0 3:43–3:55, 60 fps, Nadel/Zonen je Bild → Werte in 02 §7, Vault §7): XP-Formel, Zonen, Zonen-Schrumpfung, Nadeltempo
 - [~] Hitze-Zuwachs je Sekunde in der Sonne – abgeleitet ≈ 0,43/s (Fata Morgana 55 nach ≈ 127 s effektiver Sonne); zweite Messung (Ohnmacht-Zeitpunkt) fehlt
 - [ ] Trockner-Stapelung („more fans stack, less each“) – 1 Beleg (Fächer +300 % + Bastet +50 % → ×4,25, Katze zählt halb). Tooltip-Scan ganzer Videos (`tools/tooltip_scan.py`) läuft
-- [ ] Meißel-Minispiel: Goldband-Breite, Tempo
+- [x] 11.12. Gravur-Minispiel (Schreibtisch): Faktor = 3^(2q−1) gefittet, Live-Wortstufen, Zusatzaufgabe Randlinien, ≈ 20 s je Motiv (_IeH21HMqcY 39:52)
+- [ ] Meißel (Mason's Chisel, Stein ausschlagen): „strike in the gold, then pry it out“ – Goldband/Tempo unvermessen (Nebensache, seit 0.43 gratis)
 - [x] 11.12. Laufband: 3,0 → 14,0 m/s, Beschleunigung 0,26–0,38 m/s², XP = 1 je Meter, Texte, Tempo-Formel per Banner bestätigt (E2oV5dU2-os 6:16, Vault §7)
 - [x] 11.12. Goldstein-Event: keine Formwahrscheinlichkeit – zeitgesteuert (ab 200 Steinen alle 150–300 s wird eine *fertige* Form golden, 90 s; Fan-Wiki-Guide); Auswahl unter fertigen Formen vermutlich gleichverteilt
 - [~] Belagerung: Reichweite (Tribok-Salve 63 m, bis 12 Steine), Flugzeit ≈ 1,5 s, Physik nur im Flug, Einrasten ins Raster belegt; Streuung/Bogenhöhe offen
