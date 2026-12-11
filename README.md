@@ -6,7 +6,7 @@ Analysen von Spielen, die einen Maßstab setzen: Mechaniken mit Zahlen, Pacing, 
 
 | Ordner | Spiel | Stand |
 |---|---|---|
-| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie abgeschlossen – 99,4 % (`07-wissensmatrix.md`, 82 ✔ / 1 ◐ / 0 ✗; Prüfdurchgang 10.12.)**; v0.44, 24 Transkripte, Review-Auswertung, Steam-Forum (164 Themen), 1.289 Steam-Screenshots per OCR, 2 Tonspuren (AudioSet), Video-OCR, FPS-Messung, 43 Frames, 5 Guides, Patchnotes, 11 Datentabellen (80 Bauteile, 102 Upgrades …), 3 Formelmodelle (`modell/`). Gesamtwissen als Gliederung im Obsidian-Vault: `Spielwissen/How They Built the Pyramids` |
+| [`pyramids/`](pyramids/) | How They Built the Pyramids (Pattez Games, 2026) | **Tiefenstudie abgeschlossen** – Breite 99,4 % (`07-wissensmatrix.md`), Nachbau-Tiefe in `TODO-nachbau.md` (11.12.: Minispiele, XP-Kurven exakt, Einstellungen, Texte; nur 4 Feinwerte geschätzt – nur mit dem Spiel klärbar); v0.44 |
 | [`genre/`](genre/00-genre-riesenaufgabe.md) | Genre „Riesenaufgabe“ – Vergleich, Formel, Querschnitt | Genre-Formel, Fortschrittskurven, UI-Muster, Enden |
 | [`genre/moon-sweepers/`](genre/moon-sweepers/00-studie.md) | Moon Sweepers (DragDrop Games) | 3 Komplettläufe, 31 Frames, Studie |
 | [`genre/no-asteroids/`](genre/no-asteroids/00-studie.md) | No Asteroids (Unruled Games) | 4 Läufe, 23 Frames, Studie |

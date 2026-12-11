@@ -125,3 +125,21 @@ Aus der Studie `pyramids/` abgeleitete, themenneutrale Vorlage. Wer damit ein ei
 - [ ] Letztes Gebiet höchstens so schwer, wie die Kurve trägt – Probe: Kann ein Spieler mit dem Stand des vorletzten Gebiets nach ≤ 2 Läufen/30 min Fortschritt sehen?
 - [ ] Endstatistik mit Prozent aller Sammel-Kategorien (x/N) → lädt zu NG+/100 % ein.
 
+
+## 8. Minispiel- und Kurven-Bausteine (aus der Pyramids-Vermessung, 11.12.2026)
+
+Gemessene Formeln als Startwerte für eigene Spiele. Werte frei verändern; die *Bauart* ist das Übertragbare.
+
+| Baustein | Vorbild-Formel / Wert | Warum es sich gut anfühlt |
+|---|---|---|
+| Timing-Minispiel (Stärke) | Nadel pendelt 1,4–2,4 Balken/s; 3 Zonen OK/GOOD/PERFECT (≈ 29 / 19 / 9 % Breite); **Breite × (1 − Combo/16)**; Zone springt nach Treffer an neue Stelle (≈ 0,3 s Pause) | wird mit der Serie schwerer, Fehler kostet nur die Serie |
+| Timing-XP | Round(Basis × (1 + 0,1 × Combo)), Basis 1/2/3 | Serie lohnt sich sichtbar (×1,4 XP im Panel) |
+| Tipp-Minispiel (Tempo) | Band 3 → 14 m/s, 0,26–0,38 m/s² (leicht steigend), Rückfall = runterfallen; **XP = 1 je gelaufenem Meter** | Leistung = Belohnung, keine versteckte Formel |
+| Nachzeichnen (Qualität) | Faktor = **3^(2q − 1)** (0 % ×⅓, 50 % ×1, 100 % ×3); Live-Wortstufen sloppy/honest/good/fine/masterful | unter 50 % schadet es → Sorgfalt zählt; Wort statt Zahl beim Zeichnen |
+| XP je Stufe | Wurzelkurve **ceil(40 · √(1 + 2,25·L))** (Tempo) bzw. ≈ 96 · (L + 0,5)^0,6 (Stärke) | frühe Stufen schnell, Stufe 999 noch erreichbar |
+| Höchsttempo | 6,5 + 5 · L/(L + 15) m/s | sättigt; halber Bonus bei L15 |
+| Boni stapeln | verschiedene Quellen **addieren** (×1 + 3,0 + 0,25), gleiche Quelle mehrfach abgeschwächt (Crew ×1 / +0,6 / +0,4 / +0,3) | Tooltip kann die Rechnung zeigen |
+| Hitze-Reibung | Skala 0–100, Schwellen 55 (Effekt) / 80 (langsamer) / 99,5 (≈ 4 s Ohnmacht, kein Verlust); Zuwachs ≈ 0,3–0,4/s, Schatten −0,45/s | erzwingt kleine Pausen, Strafe als Witz |
+| Einstellungen | Sichtfeld 74° (60–100), Maus 1.00x, Head bob/Kamerawackeln 0–100 %, UI 50–150 % | Standard für Ego-Koop |
+
+Quellen und Messwege: `pyramids/02-systeme.md` §7, `pyramids/modell/spieler_fit.py`, `pyramids/TODO-nachbau.md`.
