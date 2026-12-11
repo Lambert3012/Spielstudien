@@ -7,14 +7,14 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 ## Regeln und Zahlen
 - [x] 11.12. Team-Upgrades (5 Pfade, alle Stufen, Texte) mit Fan-Wiki abgeglichen – waren vollständig; Reichweite korrigiert (Leihen 9 → 21 m, Fangwinkel ±70° → ±170°, Ablegen +6 m)
 - [x] 11.12. Herd-Einstellwerte (43 Spieldaten: Brau-Hitze 30 %/s pusten, −5 %/s, min. 35 %; Gieß-Minispiel; Qualitätsstufen) → `daten/rezepte.json` „tuning“
-- [x] 11.12. Hantel-Minispiel vermessen (03NzRQAt0g0 3:43–3:55, 60 fps, `tools/hantel_messung` im Scratchpad → Werte in 02 §7): XP-Formel, Zonen, Zonen-Schrumpfung, Nadeltempo
+- [x] 11.12. Hantel-Minispiel vermessen (03NzRQAt0g0 3:43–3:55, 60 fps, Nadel/Zonen je Bild → Werte in 02 §7, Vault §7): XP-Formel, Zonen, Zonen-Schrumpfung, Nadeltempo
 - [~] Hitze-Zuwachs je Sekunde in der Sonne – abgeleitet ≈ 0,43/s (Fata Morgana 55 nach ≈ 127 s effektiver Sonne); zweite Messung (Ohnmacht-Zeitpunkt) fehlt
 - [ ] Trockner-Stapelung („more fans stack, less each“) – 1 Beleg (Fächer +300 % + Bastet +50 % → ×4,25, Katze zählt halb). Tooltip-Scan ganzer Videos (`tools/tooltip_scan.py`) läuft
 - [ ] Meißel-Minispiel: Goldband-Breite, Tempo
 - [ ] Laufband-Minispiel: Beschleunigung des Bandes, Abwurfgrenze
-- [ ] Goldstein-Event: Wahrscheinlichkeit je Form
-- [ ] Belagerung: Flugbahn/Streuung Tribok, Katapult, Palmenschleuder
-- [ ] Award-Messgrößen im Detail (Gleichstand, Mindestwerte)
+- [x] 11.12. Goldstein-Event: keine Formwahrscheinlichkeit – zeitgesteuert (ab 200 Steinen alle 150–300 s wird eine *fertige* Form golden, 90 s; Fan-Wiki-Guide); Auswahl unter fertigen Formen vermutlich gleichverteilt
+- [~] Belagerung: Reichweite (Tribok-Salve 63 m, bis 12 Steine), Flugzeit ≈ 1,5 s, Physik nur im Flug, Einrasten ins Raster belegt; Streuung/Bogenhöhe offen
+- [~] 11.12. Awards: Mindestwerte vollständig (Mudslinger ≥ 1 kg, Trolley ≥ 50, Napper nur ab 2 Spielern); Gleichstand-Regel unbelegt
 - [ ] Wurf-Physik (G-Taste): Weite, Bogen
 - [ ] Stärke-XP-Kurve neu fitten (neuer Punkt L4 = 237 passt nicht zu 100·L^0,592) – Trainings-Panel-Scan des Speedruns läuft
 
