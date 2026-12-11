@@ -11,7 +11,7 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [~] Hitze-Zuwachs je Sekunde in der Sonne – abgeleitet ≈ 0,43/s (Fata Morgana 55 nach ≈ 127 s effektiver Sonne); zweite Messung (Ohnmacht-Zeitpunkt) fehlt
 - [ ] Trockner-Stapelung („more fans stack, less each“) – 1 Beleg (Fächer +300 % + Bastet +50 % → ×4,25, Katze zählt halb). Tooltip-Scan ganzer Videos (`tools/tooltip_scan.py`) läuft
 - [ ] Meißel-Minispiel: Goldband-Breite, Tempo
-- [ ] Laufband-Minispiel: Beschleunigung des Bandes, Abwurfgrenze
+- [x] 11.12. Laufband: 3,0 → 14,0 m/s, Beschleunigung 0,26–0,38 m/s², XP = 1 je Meter, Texte, Tempo-Formel per Banner bestätigt (E2oV5dU2-os 6:16, Vault §7)
 - [x] 11.12. Goldstein-Event: keine Formwahrscheinlichkeit – zeitgesteuert (ab 200 Steinen alle 150–300 s wird eine *fertige* Form golden, 90 s; Fan-Wiki-Guide); Auswahl unter fertigen Formen vermutlich gleichverteilt
 - [~] Belagerung: Reichweite (Tribok-Salve 63 m, bis 12 Steine), Flugzeit ≈ 1,5 s, Physik nur im Flug, Einrasten ins Raster belegt; Streuung/Bogenhöhe offen
 - [~] 11.12. Awards: Mindestwerte vollständig (Mudslinger ≥ 1 kg, Trolley ≥ 50, Napper nur ab 2 Spielern); Gleichstand-Regel unbelegt
