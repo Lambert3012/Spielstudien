@@ -1,0 +1,28 @@
+{
+  "_hinweis": "Shabti-Namen aus Abspann-, Profil- und Banner-OCR (Steam-Screenshots + Video-Menü-OCR, 11.12.2026). Aufbau: Grundname + optional EIN Zusatz. Vom Spieler umbenannte Figuren (Spaßnamen) sind ausgefiltert. Schreibweise nach OCR bereinigt; Liste ist eine Stichprobe (~95 Grundnamen), nicht der vollständige Pool.",
+  "zusatz_herkunft": ["of Giza", "of Thebes", "of Memphis", "of Abydos", "of Elephantine"],
+  "zusatz_alter": ["the Younger", "the Elder"],
+  "zusatz_beiname": [
+    ["the Swift", "passt zu Swift Feet (Abspann: „Swift of foot, light of lunch.“)"],
+    ["the Ox", "passt zu Ox Shoulders"],
+    ["Hawk-Eye", "passt zu Eye of Horus"],
+    ["the Lucky", "Glück (Abspann: „Lucky. Annoyingly lucky.“)"],
+    ["the Forgetful", "passt zu Forgetful"],
+    ["the Scribe", "passt zu Scribe-Taught"],
+    ["Mud-Toes", "vermutlich Lehm-/Schöpf-Merkmal"],
+    ["the Brickmaker", "häufig, ohne erkennbares Merkmal"],
+    ["the Great", "1 Beleg (Kabal the Great) – evtl. Spielername"]
+  ],
+  "deutsch": "Im deutschen Spiel bleiben Namen englisch, nur „of“ → „von“ (Niankhkhnum von Abydos).",
+  "grundnamen": [
+    "Amennakht", "Ankhet", "Ankhhotep", "Ankhmose", "Ankhre", "Ankhu", "Baketamun", "Bakkau", "Djedi", "Djedib", "Djedsen",
+    "Hapet", "Hapib", "Hemiunu", "Henut", "Hesy", "Hetepmeri", "Hetepsen", "Huy", "Ibhotep", "Ibkau", "Imhotep", "Ipi",
+    "Iti", "Iuti", "Kaef", "Kai", "Kaib", "Kameri", "Kawab", "Kha", "Khnumef", "Khnummose", "Khnumnakht", "Merankh",
+    "Merhotep", "Merib", "Mereruka", "Merkau", "Mersen", "Meryt", "Mutnofret", "Nakht", "Nakhtankh", "Nakhthotep",
+    "Nebamun", "Nebet", "Nebi", "Nebre", "Neferi", "Neferib", "Neferkau", "Nefermeri", "Neferu", "Nefret", "Niankhkhnum",
+    "Pashedu", "Ptahankh", "Ptahhotep", "Ptahib", "Ptahmeri", "Ptahmose", "Ptahnefer", "Ptahre", "Rahotep", "Renenet",
+    "Renhotep", "Renre", "Saankh", "Sakau", "Satamun", "Senbi", "Seneb", "Senef", "Senenmut", "Senhotep", "Senib",
+    "Senka", "Senmeri", "Sennedjem", "Sennefer", "Senre", "Sobekankh", "Sobeku", "Sobekmose", "Tabes", "Takhat",
+    "Tamit", "Tiy", "Tjeti", "Useri", "Userib", "Usernakht", "Usernefer", "Wadjmose", "Webkhet", "Weni"
+  ]
+}

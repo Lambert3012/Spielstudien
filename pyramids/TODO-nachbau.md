@@ -16,14 +16,14 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [ ] Belagerung: Flugbahn/Streuung Tribok, Katapult, Palmenschleuder
 - [ ] Award-Messgrößen im Detail (Gleichstand, Mindestwerte)
 - [ ] Wurf-Physik (G-Taste): Weite, Bogen
+- [ ] Stärke-XP-Kurve neu fitten (neuer Punkt L4 = 237 passt nicht zu 100·L^0,592) – Trainings-Panel-Scan des Speedruns läuft
 
 ## Texte
-- [ ] Vollständige UI-Stringtabelle (Menüs, Einstellungen, Hinweise) – Video-OCR der Menüs zusammenführen
+- [~] 11.12. UI-Strings: ~90 Texte wörtlich (HUD, Erste Schritte, Kontext-Hinweise, Gym, Hammer, Ende) per `tools/ui_strings.py`, Vault §16; offen: Hauptmenü/Einstellungen/Lobby vollständig
 - [x] 11.12. Abspann: 27 Witzzeilen + Aufbau + 4 Schlusszeilen (`tools/abspann_zeilen.py` → `auswertung/abspann_zeilen.tsv`, Vault §13); ~9 Merkmalssätze noch unbelegt
-- [ ] Shabti-Tätigkeitssätze („NOW“-Zeile) vollständig
-- [ ] Shabti-Namensliste
+- [~] 11.12. NOW-Zeile: 3 Vorlagen belegt (Markt, „Working at the ‹Platz› · ‹%›“, „In ‹Spieler›'s arms“); Streik/Gym/untätig offen
+- [x] 11.12. Shabti-Namen: Generator (Grundname + 1 Zusatz) + ~95 Grundnamen → `daten/shabti_namen.json`
 
-- [ ] Stärke-XP-Kurve neu fitten (neuer Punkt L4 = 237 passt nicht zu 100·L^0,592) – Trainings-Panel-Scan des Speedruns läuft
 
 ## Abläufe und Bedienung
 - [ ] Kamera-Sichtfeld, Standard-Mausempfindlichkeit
