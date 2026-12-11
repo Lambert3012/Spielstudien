@@ -13,7 +13,7 @@ def potenz(punkte):
     return math.exp(my - b * mx), b
 
 
-STAERKE_XP = {1: 100, 10: 393, 13: 457, 34: 803, 82: 1356}  # 10/34/82: Steam-Screenshot-OCR (Fitnessstudio-Leiste „Stärke Lv…“)
+STAERKE_XP = {1: 122, 10: 393, 13: 457, 34: 803, 82: 1356}  # 10/34/82: Steam-Screenshot-OCR; L1 122 (11.12., früher fälschlich 100) – alter Potenzfit, exakt siehe unten
 TEMPO_XP = {6: 153, 131: 688, 999: 1897}           # Steam 3844401681 (FR), 3850216801, 3842685475
 # Tragen (Steine) je Stärke-Stufe; 82: „trägt 75 Ziegel“ minus Segen „Macht des Ramses +33“ = 42
 TRAGEN = {1: 3, 4: 8, 7: 10, 10: 14, 13: 16, 17: 20, 23: 25, 82: 42}
@@ -21,7 +21,7 @@ TOPSPEED = {14: 9.0, 17: 9.2, 131: 11.0, 999: 11.4}  # m/s, Banner „SPEED UP! 
 
 for name, p in (("Stärke-XP", STAERKE_XP), ("Tempo-XP", TEMPO_XP)):
     a, b = potenz(p)
-    print(f"{name}: {a:.1f} · L^{b:.3f}  ->", {l: round(a * l ** b) for l in p})
+    print(f"{name} (alter Potenzfit, überholt – exakt: tempo_xp/staerke_xp): {a:.1f} · L^{b:.3f}  ->", {l: round(a * l ** b) for l in p})
 
 # Höchsttempo sättigt: v = vmax − c · L^−k, grob per Gitter
 best = None

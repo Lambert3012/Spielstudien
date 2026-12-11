@@ -4,7 +4,7 @@
   "upgrades": [
     ["Greased Rollers", "Team", 3, 400, 6900, "+75 % Bandtempo"],
     ["Gym Gear", "Team", 5, 60, 47900, "×50 Trainings-XP"],
-    ["Long Reach", "Team", 4, 300, 17500, "+12 m Wurf, +6 m Reichweite"],
+    ["Long Reach", "Team", 4, 300, 17500, "+12 m Wurf (9 → 21 m), Fangwinkel ±170°, +6 m Ablegen"],
     ["Shabti Spells", "Team", 3, 600, 12100, "+75 % Tempo und Traglast"],
     ["Sun-Drying Lore", "Team", 5, 200, 38000, "+100 % Trocknung"],
     ["Clay Bucket", "Persönlich", 6, 35, 297000, "Pharaoh's Golden Urn (50 kg)"],

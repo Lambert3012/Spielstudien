@@ -85,3 +85,54 @@ Dazu kommen Banner (Steinzahl/Höhe) als Belohnung, nicht als Hinweis. Es gibt *
 4. Gesperrtes zeigen, mit Abstand in Zahlen.
 5. Teamausgaben öffentlich im Feed (Name + Betrag).
 6. Maschinen erklären sich selbst: Durchsatz, Engpass, nächstes sinnvolles Upgrade.
+
+## Wörtliche Texte (aus dem Vault übernommen, 11.12.2026)
+
+Quelle: Vault-Baum „How They Built the Pyramids“; gleicher Wortlaut, damit Repo und Vault vollständig übereinstimmen.
+
+### UI-Strings
+- **UI-Strings (englisch, wörtlich; Stichprobe 11.12.)** – aus allen OCR-Quellen per `tools/ui_strings.py` gesammelt (nur Texte, die in ≥ 2 unabhängigen Bildern/Videos stehen; 1.000 Kandidaten, Rohliste `pyramids/auswertung/ui_strings_kandidaten.tsv`), OCR-Fehler von Hand bereinigt. Platzhalter in ‹ ›.
+    - **HUD oben**: „‹n› / 23,426 bricks · ‹p›%“ · „Layer ‹n› of 26 · ‹a› / ‹b› · bricks worth ‹w› · ground level“ (später „· ‹h› m up“) · „BLESSINGS“ · „IN SHADE“ · „Rested“.
+    - **Erste-Schritte-Liste** „YOUR FIRST BRICK“: „Pour it into a mold“ · „Blow on it to dry faster“ · „Collect the brick“ · „Place it on the pyramid“ · „Train once at the gym“.
+    - **Kontext-Hinweise am Werkzeug/Ziel** (jeweils mit Taste)
+        - „Take out your clay bowl to scoop clay“ · „Take out your clay bowl to pour“ · „Your clay bowl is out“ · „Your clay bowl is full – pour it into a mold“ (mit Eimer: „clay bucket“).
+        - „Scoop clay from a clay pile [LMB] ‹g› g / ‹max› g“ · „Scoop clay ‹a› / ‹b› kg“ · „Needs clay – scoop it at the river“ · „Needs clay“.
+        - „Pour it into a mold [LMB]“ · „Pour ‹g› g → mold ‹a› g / 600 g“ · „Clay ‹a› g / 600 g“.
+        - „Blow on it to dry faster [hold RMB] ‹p›%“ · „Here: no drying help“ · „Ready · 1 brick“ · „Collect brick“ · „Pick up ‹n› bricks“ · „Pick up ‹i› of ‹n› bricks“.
+        - „Place it on the pyramid's current layer [LMB]“ · „Place (‹n› left)“ · „Place from the trolley (‹n› left)“ · „place on the pyramid · drop one · hold: drop all“ · „Stack full (‹a› / ‹b›) – place bricks first“.
+        - „HOLD Pick up“ · „Put down“ · „Something's in the way“ · „Carrying · ‹Objekt›“.
+        - „Starter clay mold: it can be taken down once …“ · „‹Name› is training here“.
+    - **Gym**: „Strength ‹L› +1: carry ‹n› bricks · ‹kg› kg clay“ · „Speed ‹L› +1: top speed ‹v› m/s“ · „Carry 3 kg of clay, scoop 375 g“ · „SPEED UP!“ · „GOOD SET!“ · „Speed Lv ‹L› · ‹a› / ‹b› XP“.
+    - **Bau-Modus (Hammer)**: Kopf „THE BUILDER'S HAMMER · BUILT WHERE YOU AIM · PAID FROM THE TEAM WALLET“ · „pick a blueprint“ · Fußzeile „RMB blueprints · MMB pick · hold Q demolish · hold E move“ (Taste als Tastenkappe, OCR liest meist „O“, einmal „Q“; deutsches Bild älterer Version: „G abreißen“) · beim Setzen „[LMB] place · [R] rotate · hold [Q] pack up“ · Karten „Unlocks at ‹n› bricks“ · Basar-Kopf „… paid from the team wallet. Hover a card to read about it.“ · „Talk before you spend!“.
+    - **TAB**: „Hold [Tab] to see who's carrying the team (and …)“.
+    - **Druckerpresse/Gravur**: „Drawn by the Printing Press · ‹n› min ago“ · „quality ‹p›%“.
+    - **Ende**: „THE GREAT PYRAMID IS COMPLETE!“ · „PACK UP THE CAMP“ · „‹n› things left“ · „Crown the pyramid“ · „TO THE SUMMIT · ‹a›/‹b›“ · Karte „Crowned by“ · „Crowned on“ · „Built in“ · „‹n› bricks · ‹h› h ‹m› min of building“ · „#‹n› in the world · #‹m› fastest“ · „Grand Pyramid: #‹n› in the world · #‹m› fastest“ · „[F12] Save card“ · „Combos“ · „Carvings“ · „(They never came back for the receipt.)“.
+    - Lücke: Lobby-Texte fehlen; Einstellungsfenster seit 11.12. vollständig wörtlich (Abschnitt 18), Hauptmenü-Knöpfe in Abschnitt 18.
+
+### Einstellungsfenster
+- **Fenster wörtlich (11.12., `_video/menue/einst.jpg`)**: Titel „SETTINGS“, eine Bildlaufliste, unten „RESET TO DEFAULTS“ | „BACK“ (gold). Pausemenü-Knopf „SETTINGS“ neben „CONTROLS“.
+    - LANGUAGE: „Language“ (Aufklappliste).
+    - CONTROLS: „Keys and buttons“ [SHOW CONTROLS] · „Mouse sensitivity“ **1.00x** · „Invert mouse Y“ (Kästchen, aus) · „Gamepad look speed“ **1.00x**.
+    - CAMERA: „Field of view“ **74°** · „Head bob“ **100 %** · „Camera shake“ **100 %**.
+    - VOICE CHAT: „Voice chat“ (Off …) · „Push-to-talk key“ „Hold [V] to talk“ · „Activation sensitivity“ **−40 dB** · „Your microphone“ (Pegel; aus: „Voice chat is off (Settings → VOICE CHAT)“) · „Microphone“ · „Mic volume“ 100 % · „Voice volume (others)“ bis 200 % · „Proximity voice (fades with distance)“ ✓.
+    - VIDEO: „Display mode“ (Borderless window …) · „Resolution“ · „V-Sync“ ✓ · „Frame rate limit“ (144, ausgegraut bei V-Sync) · „Graphics quality“ (Medium …).
+    - INTERFACE: „Show player names“ ✓ · „Hide player names (hieroglyphs)“ · „Custom Shabti voices“ ✓ · „UI scale“ · „Show building ranges“ (While building …) · „Tutorial“ [REPLAY TUTORIAL].
+    - **Reglerbereiche aus der Knopfposition geschätzt** (Regler 182 px): Sichtfeld 74° bei 36 % → **60–100°** · Maus 1.00x bei 32 % → etwa 0,1–3,0x · UI-Skalierung 72 % bei 23 % → **50–150 %** · Mikro 100 % bei 49 % → 0–200 % · Aktivierung −40 dB bei 34 % → **−60…0 dB** · Head bob und Kamerawackeln stehen am Anschlag → 0–100 %.
+
+### Abspann
+- **Aufbau „STARRING (your Shabti)“** (11.12., 26 Abspann-Screenshots in 6 Sprachen, `tools/abspann_zeilen.py` → `pyramids/auswertung/abspann_zeilen.tsv`)
+    - Bis zu 5 Shabti, sortiert nach Stufe (höchste zuerst): „Name – Sorte · Level N“ und darunter **eine** Witzzeile.
+    - Danach „ALSO STARRING“ mit den übrigen Namen in einer Zeile, getrennt durch „·“.
+    - Ohne viele Shabti: Statistikzeile „1 Shabti on the crew · 1 hired at the market“.
+    - Schlusszeilen wörtlich: „Built by hand. Mostly.“ · „No pharaohs were consulted.“ · „The Shabti have been returned to their packaging.“ · Spieltitel.
+
+### Gravur-Ablauf
+- **Ablauf vermessen** (_IeH21HMqcY 39:52–40:15, 2 Bilder/s): Fenster „Carve the ‹Motiv›“ (Sun of Ra, Nile Water, Ankh …), Startzeile „Not carved yet · Scribe's hand 0 %“; Zusatzaufgabe „Also cut the two long border lines along the TOP and BOTTOM edge, edge to edge“ → danach „Still to cut: the long border line along the BOTTOM edge“. Live-Wertung wechselt beim Zeichnen: „×0.8 · sloppy work“ → „×0.9 · honest work“ → „×1.2 · good work“ → „×1.8 · fine work“ → „×2.9 · masterful“. Abschluss „CARVED! · Scribe's hand 99 % · masterful“, sofort nächstes Motiv aus dem Eingangskorb („Next brick from the in-tray – a new glyph to trace“). Erste Gravur löst Erfolg „Scribe – Carve your first engraving at a Scribe's Bench.“ aus. Ein Motiv dauert ≈ 20 s.
+
+### Laufband-Panel
+- **Vermessen 11.12.** (E2oV5dU2-os 6:16–7:26, 1080p, Panel-OCR alle 0,5 s, 4 Läufe)
+    - Band startet bei **3,0 m/s**, Deckel **14,0 m/s**; Beschleunigung steigt leicht mit dem Tempo: ≈ 0,26 m/s² bei 3–4 m/s, ≈ 0,32 bei 4–6 m/s, ≈ 0,38 bei 10–12 m/s → von 3 auf 14 m/s in ≈ 35 s.
+    - **XP = 1 je gelaufenem Meter** (XP/s = Bandtempo: 30 XP in 6 s bei Ø 5,05 m/s, 14 XP/s bei 14 m/s); Trainingsverstärker multiplizieren.
+    - Panel: „BELT · ‹v› m/s“, Leiste mit Positionsmarke (rot am rechten Ende = Absturz), „[Space] / [Q] hop off“, „TAP W FAST! (or W/S)“, Warnung rot „SLIPPING! TAP FASTER!“, unten „Speed Lv ‹L› · ‹a› / ‹b› XP“, rechts Sitzungssumme „+‹n› XP“. Großes Uhr-Tachometer vor der Kamera.
+    - Stufenaufstieg: Banner „SPEED UP!“ + „Level 14 · top speed 8.9 m/s“ – bestätigt Tempo = 6,5 + 5·L/(L+15) exakt.
+    - Tempo-XP je Stufe neu belegt: L0 **40**, L6 153, L7 164, L8 175, L14 229 – alle exakt nach ceil(40 · √(1 + 2,25·L)) (siehe XP-Kurven).
