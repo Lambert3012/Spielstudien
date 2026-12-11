@@ -8,7 +8,7 @@ Quelle der Liste: Vault-Abschnitt 23 „Nachbau-Prüfung“. Abhaken mit Datum +
 - [x] 11.12. Team-Upgrades (5 Pfade, alle Stufen, Texte) mit Fan-Wiki abgeglichen – waren vollständig; Reichweite korrigiert (Leihen 9 → 21 m, Fangwinkel ±70° → ±170°, Ablegen +6 m)
 - [x] 11.12. Herd-Einstellwerte (43 Spieldaten: Brau-Hitze 30 %/s pusten, −5 %/s, min. 35 %; Gieß-Minispiel; Qualitätsstufen) → `daten/rezepte.json` „tuning“
 - [x] 11.12. Hantel-Minispiel vermessen (03NzRQAt0g0 3:43–3:55, 60 fps, Nadel/Zonen je Bild → Werte in 02 §7, Vault §7): XP-Formel, Zonen, Zonen-Schrumpfung, Nadeltempo
-- [~] Hitze-Zuwachs je Sekunde in der Sonne – abgeleitet ≈ 0,43/s (Fata Morgana 55 nach ≈ 127 s effektiver Sonne); zweite Messung (Ohnmacht-Zeitpunkt) fehlt
+- [~] 11.12. Hitze-Zuwachs: zweite Messung (_IeH21HMqcY 36:00–43:13, Schatten-OCR je Sekunde, Ohnmacht 43:13) → r ≤ 0,28–0,31/s; widerspricht der ersten (≈ 0,43/s) → Zuwachs vermutlich nicht konstant (Rested −20 %, Tätigkeit?). Nachbau-Annahme 0,35/s, im Vault als Annahme markiert
 - [~] 11.12. Trockner-Stapelung: verschiedene Quellen addieren (belegt); „+300 %“ war ein Einzelfächer Stufe IV, kein Stapel; Grundtempo 4 %/s bestätigt. Abschwächung mehrerer Fächer unbeziffert → Annahme Crew-Abfallkurve (×1, +0,6, +0,4, +0,3), im Vault als Annahme markiert
 - [x] 11.12. Gravur-Minispiel (Schreibtisch): Faktor = 3^(2q−1) gefittet, Live-Wortstufen, Zusatzaufgabe Randlinien, ≈ 20 s je Motiv (_IeH21HMqcY 39:52)
 - [ ] Meißel (Mason's Chisel, Stein ausschlagen): „strike in the gold, then pry it out“ – Goldband/Tempo unvermessen (Nebensache, seit 0.43 gratis)

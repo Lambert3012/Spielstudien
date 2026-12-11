@@ -60,6 +60,11 @@ Fremde Downloads (Bilder, Videos) immer in einen eigenen, leeren Ordner legen.
 | `obsidian_baum.py` | `genre <ziel_ordner>` | alle Genre-Studien (Studie, Steckbrief, Transkript-Notizen, Bildprotokoll) + Querschnitt/Markt verlustfrei als Gliederung → Vault `Spielwissen/Genre Riesenaufgabe/` (Tabellen → Punkte, Kopf-lose Fortsetzungstabellen erkannt) |
 | `banner_scan.py` | `<video_id> <ziel.tsv> <arbeitsordner>` | ganzes YouTube-Video (480p) Bild für Bild nach orangen Spiel-Bannern durchsuchen, Titel + 3× vergrößerte Unterzeile per OCR, Ausschnitte speichern; gedrosselt (4 Threads, Idle) – Quelle der Meilenstein-/Schichtbonus- und Trageformeln |
 | `wiki_bauteile.py` | `<html_ordner> <ziel.json>` | Bauteilseiten von howtheybuilt.wiki → `daten/bauteile_stufen.json` (Spezifikation, Antrieb, alle Upgrade-Stufen mit Einzelpreisen) |
+| `tooltip_scan.py` | `<video_id> <ziel.tsv> "<regex>" <arbeitsordner>` | ganzes Video (720p) je Sekunde: dunkle Tooltip-Fläche in der Bildmitte → OCR, Zeilen mit Regex-Treffer behalten (Trocknungsketten, Hitze …) |
+| `ui_strings.py` | – | englische UI-Texte aus allen OCR-Tabellen sammeln (≥ 2 Quellen), mit Vault abgleichen → `pyramids/auswertung/ui_strings_kandidaten.tsv` |
+| `abspann_zeilen.py` | – | Shabti-Witzzeilen des Abspanns aus `_steamshots/ocr.tsv` (Spracherkennung, Stufen-Muster) → `pyramids/auswertung/abspann_zeilen.tsv` |
+| `hitze_verlauf.py` | `<video.mp4> <start_s> <ende_s> <ziel.tsv>` | je Sekunde „IN SHADE“-Marke (OCR oben rechts) + Orangeanteil Rand/Mitte → Schatten-/Sonnensekunden |
+| `hitze_rate.py` | `<hitze.tsv> <ohnmacht_s>` | Obergrenze der Hitzerate aus Sonne/Schatten bis zur Ohnmacht |
 
 Formelmodelle des Spiels liegen nicht hier, sondern bei der Studie: `pyramids/modell/` (`fabrik_modell.py`,
 `spieler_fit.py`, `shabti_xp_fit.py`).
